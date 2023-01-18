@@ -2,28 +2,21 @@
 
 Land Use Modelling is the process of modelling the transformation of [[land use]] and [Land cover](https://en.wikipedia.org/wiki/Land_cover) in time.
 
-Related concepts: [Land Use Change Dynamics](https://en.wikipedia.org/wiki/Land_change_modeling), Dynamic Land use/cover simulation, [Land Use and Transport Interaction] (LUTI).
+Related concepts: [Land Use Change Dynamics](https://en.wikipedia.org/wiki/Land_change_modeling), Dynamic Land use/cover simulation, [[Land Use and Transport Interaction]] (LUTI).
 
-The [[GeoDMS]] was initially developed to support Land Use Modelling.
+The [GeoDMS](https://github.com/ObjectVision/GeoDMS/wiki) was initially developed to support Land Use Modelling.
 
 ## conceptual
 
-In land use modelling claims at regional/national level are usually
-allocated to grid cells. Different [Allocation](Allocation "wikilink")
-methods are in use.
+In land use modelling claims at regional/national level are usually allocated to grid cells. Different [[Allocation]] methods are in use.
 
-Driving factors at the grid cell level influence possible transitions
-between different [land use types](Land_Use_Types "wikilink").
-[Accessibility](Accessibility "wikilink") is in many models an
-important driving factor.
+Driving factors at the grid cell level influence possible transitions between different [[land use types]]. [[Accessibility]] is in many models an important driving factor.
 
 ## frameworks
 
-The following two frameworks are in development and use to support land
-use modelling:
-
--   [Ruimtescanner](Ruimtescanner "wikilink")
--   [Luisa](Luisa "wikilink")
+The following two frameworks are in development and use to support land use modelling:
+-   [[Ruimtescanner]]
+-   [[Luisa]]
 
 ## articles
 
