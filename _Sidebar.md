@@ -10,4 +10,4 @@
     - [[Continuous allocation]]
 - [[Literature about land use modelling]]
 - [[Applications]]
-- [[Land Use Scanner Student Edition]]
+- [[Land Use Scanner demo version]]
