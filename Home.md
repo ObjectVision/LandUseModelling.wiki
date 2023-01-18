@@ -1,13 +1,8 @@
 [[Images/LanduseModelling.png]]
 
-Land Use Modelling is the process of modelling the transformation of
-[Land Use](Land_Use "wikilink") and [Land
-Cover](wikipedia:Land_cover "wikilink") in time.
+Land Use Modelling is the process of modelling the transformation of [[Land Use]] and [Land Cover](wikipedia:Land_cover "wikilink") in time.
 
-Related concepts: [Land Use Change
-Dynamics](wikipedia:Land_change_modeling "wikilink"), Dynamic Land
-use/cover simulation, [Land Use and Transport
-Interaction](Land_Use_and_Transport_Interaction "wikilink") (LUTI).
+Related concepts: [Land Use Change Dynamics](wikipedia:Land_change_modeling "wikilink"), Dynamic Land use/cover simulation, [Land Use and Transport Interaction] (LUTI).
 
 The [GeoDMS](GeoDMS "wikilink") was initially developed to support Land
 Use Modelling.
