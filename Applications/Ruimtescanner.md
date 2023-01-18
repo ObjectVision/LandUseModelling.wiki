@@ -2,7 +2,7 @@
 
 ## introduction
 
-The Land Use Scanner (in Dutch: Ruimtescanner) is a framework for [[Land Use Modelling]], based on the [[GeoDMS]] software.
+The Land Use Scanner (in Dutch: Ruimtescanner) is a framework for [[land use modelling|home]], based on the [[GeoDMS|ObjectVision/GeoDMS/wiki]] software.
 
 In the last twenty years it is (in) use(d) for various spatial planning projects, mainly in the Netherlands. The framework is also used in applications in Belgium, Germany, Suriname, Honduras, Bangladesh.
 
