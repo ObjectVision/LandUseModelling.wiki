@@ -1,4 +1,4 @@
-[[images/LanduseModelling.png]]
+[[Images/LanduseModelling.png]]
 
 Land Use Modelling is the process of modelling the transformation of
 [Land Use](Land_Use "wikilink") and [Land
