@@ -1,5 +1,7 @@
 (File:LanduseModelling.png "wikilink")
 
+![](impages/LanduseModelling.png)
+
 Land Use Modelling is the process of modelling the transformation of
 [Land Use](Land_Use "wikilink") and [Land
 Cover](wikipedia:Land_cover "wikilink") in time.
