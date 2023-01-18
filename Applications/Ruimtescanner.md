@@ -8,7 +8,7 @@ In the last twenty years it is (in) use(d) for various spatial planning projects
 
 ## characteristics
 
--   The Ruimtescanner was initially developed at a 500 meter [gridcell](https://github.com/ObjectVision/GeoDMS/wiki/Grid-data) level (approximately 193.000 cells). Recent versions calculate mainly a 100 meter grid level (approximately 3.300.000 cells).
+-   The Ruimtescanner was initially developed at a 500 meter [gridcell](https://github.com/ObjectVision/GeoDMS/wiki/Grid-data) level (approximately 193.000 cells). Recent versions calculate mainly at a 25 or 100 meter grid level (approximately 144 million or 9 million cells).
 -   The Ruimtescanner works with claims at different regional levels (corop, province, agricultural region).
 
 ## allocation
@@ -22,7 +22,7 @@ We developed the Ruimtescanner together with the Netherland Environmental Assess
 
 ## demo
 
-A demo version of the Land Use Scanner can be downloaded from this [repository](https://github.com/ObjectVision/LandUseModelling/archive/refs/heads/main.zip).
+A demo version of the Land Use Scanner can be downloaded from this [repository](https://github.com/ObjectVision/LandUseModelling/archive/refs/heads/main.zip). For more info see the documentation in this wiki about this [[Land Use Scanner Demo | demo version]]. 
 
 ## variants
 Over the decades, many versions of the Land Use Scanner have been developed, such as:
