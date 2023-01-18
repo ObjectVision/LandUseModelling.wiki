@@ -15,7 +15,7 @@ Driving factors at the grid cell level influence possible transitions between di
 ## frameworks
 
 The following two frameworks are in development and use to support land use modelling:
--   [[test/Ruimtescanner.md]]
+-   [[{test}Ruimtescanner]]
 -   [[Luisa]]
 
 ## articles
