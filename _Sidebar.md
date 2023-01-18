@@ -1,4 +1,4 @@
-[[images/logo_ov.png]]
+![](https://github.com/ObjectVision/GeoDMS/wiki/images/logo_ov.png)
 
 [[Home]]
 
