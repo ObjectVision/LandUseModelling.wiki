@@ -1,6 +1,9 @@
 ![](https://github.com/ObjectVision/GeoDMS/wiki/images/logo_ov.png)
 
 [[Home]]
-
-- [[Software|Software]]
-  * [Releases](https://github.com/ObjectVision/GeoDMS/releases "wikilink")
+- [[Theory of land use modelling]]
+ * [[Land use]]
+ * [[Land use types]]
+ * [[Allocation]]
+- [[Literature about land use modelling]]
+- [[Applications]]
