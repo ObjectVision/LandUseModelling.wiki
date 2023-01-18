@@ -2,13 +2,13 @@
 
 ## introduction
 
-The Land Use Scanner (in Dutch: Ruimtescanner) is a framework for [[land use modelling|home]], based on the [[GeoDMS|GeoDMS/wiki]] software.
+The Land Use Scanner (in Dutch: Ruimtescanner) is a framework for [[land use modelling|home]], based on the [GeoDMS](https://github.com/ObjectVision/GeoDMS/wiki) software.
 
 In the last twenty years it is (in) use(d) for various spatial planning projects, mainly in the Netherlands. The framework is also used in applications in Belgium, Germany, Suriname, Honduras, Bangladesh.
 
 ## characteristics
 
--   The Ruimtescanner was initially developed at a 500 meter [[gridcell | Grid-Data]] level (approximately 193.000 cells). Recent versions calculate mainly a 100 meter grid level (approximately 3.300.000 cells).
+-   The Ruimtescanner was initially developed at a 500 meter [[gridcell | Grid Data]] level (approximately 193.000 cells). Recent versions calculate mainly a 100 meter grid level (approximately 3.300.000 cells).
 -   The Ruimtescanner works with claims at different regional levels (corop, province, agricultural region).
 
 ## allocation
