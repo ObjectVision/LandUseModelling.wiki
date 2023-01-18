@@ -2,7 +2,7 @@
 
 [[Home]]
 - [[Theory of land use modelling]]
- * [[Land use]]
+  - [[Land use]]
  * [[Land use types]]
  * [[Allocation]]
 - [[Literature about land use modelling]]
