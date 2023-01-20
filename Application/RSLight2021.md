@@ -1,6 +1,6 @@
 RSLight2021 is een vereenvoudiging van [[Ruimtescanner L in formules]].
 
-[[Systeem documentatie]]
+[[RSLight Systeem documentatie]]
 
 Hierbij korte beschrijving van de allocatieprocedure. De opzet hier van is gestuurd door de wens om een bepaalde volgorde van regio-indelingen en sectoren toe te passen en daarbinnen de sub-sectoren op basis van de meest geschikte aanwijzingen eerst toewijzen (greedy algoritme). De hiernavolgende beschrijving is eerst algoritmisch van aard, en er zal aanvullend een duiding gepoogd worden.
 

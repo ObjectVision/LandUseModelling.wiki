@@ -1,6 +1,6 @@
 Mathematical description of the Ruimtescanner L, which is a simplicifation of [[Ruimtescanner XL]]
 
-See also: [Transformation Potential II].
+See also: [[Transformation Potential II]].
 
 # indices
 
