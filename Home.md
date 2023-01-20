@@ -12,12 +12,6 @@ In land use modelling claims at regional/national level are usually allocated to
 
 Driving factors at the grid cell level influence possible transitions between different [[land use types]]. [[Accessibility]] is in many models an important driving factor.
 
-## applications
-
-The following applications are/were in development and are used to support land use modelling:
--   [[Ruimtescanner]]
--   [[Luisa]]
-
 ## articles
 
 |                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
