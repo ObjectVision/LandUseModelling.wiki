@@ -26,12 +26,13 @@ A demo version of the Land Use Scanner can be downloaded from this [repository](
 
 ## variants
 Over the decades, many versions of the Land Use Scanner have been developed, such as:
--   [[RSLight2021]]
--   [[Ruimtescanner L | Ruimtescanner_L_in_formules]]
--   [[Ruimtescanner XL]] (Dutch) differentiates change decisions/events into the layers:
-1.  Land structure and infrastructure
-2.  Building and land development
-3.  usage of buildings and land (by households, companies, farming, etc.).
+- [[RSLight]]
+- [[RSLight2021]]
+- [[Ruimtescanner XL]] (Dutch) differentiates change decisions/events into the layers:
+   1.  Land structure and infrastructure
+   2.  Building and land development
+   3.  usage of buildings and land (by households, companies, farming, etc.).
+- [[Transformation Potential II]]
 
 ## links
 
