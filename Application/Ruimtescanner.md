@@ -22,7 +22,7 @@ We developed the Ruimtescanner together with the Netherland Environmental Assess
 
 ## demo
 
-A demo version of the Land Use Scanner can be downloaded from this [repository](https://github.com/ObjectVision/LandUseModelling/archive/refs/heads/main.zip). For more info see the documentation in this wiki about this [[demo version | Land Use Scanner Demo]]. 
+A demo version of the Land Use Scanner can be downloaded from this [repository](https://github.com/ObjectVision/LandUseModelling/archive/refs/heads/main.zip). For more info see the documentation in this wiki about this [[demo version |Land-Use-Scanner---demo-version]]. 
 
 ## variants
 Over the decades, many versions of the Land Use Scanner have been developed, such as:
