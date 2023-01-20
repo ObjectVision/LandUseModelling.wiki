@@ -7,3 +7,6 @@ There are many applications that make use of the concepts of land use modelling,
    - [[Transformation Potential II]]
 - [[2UP]]
 - [[LUISA]]
+   - [[LUISA-BEES]]
+   - [[LUISA Africa]]
+   - [[VALUISA]]
