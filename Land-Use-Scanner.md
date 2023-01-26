@@ -1,4 +1,4 @@
-## The Land Use Scanner model - Applications, model development, downloads, and exercises
+## Introduction
 
 VU University Amsterdam has a long-standing experience in integrated land use modelling. Research is done in both a national and an international context. Applications include studies into the future of agriculture in the Netherlands, deforestation in Surinam, climate impacts and adaptation measures. Most of this research was carried out for and with an operational land use model that integrates urban and non-urban types of land use, the Land Use Scanner.
 
