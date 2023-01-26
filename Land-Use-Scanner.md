@@ -1,6 +1,6 @@
 ## Introduction
 
-VU University Amsterdam has a long-standing experience in integrated land use modelling. Research is done in both a national and an international context. Applications include studies into the future of agriculture in the Netherlands, deforestation in Surinam, climate impacts and adaptation measures. Most of this research was carried out for and with an operational land use model that integrates urban and non-urban types of land use, the Land Use Scanner.
+VU University Amsterdam and Object Vison have a long-standing experience in integrated land use modelling. Research is done in both a national and an international context. Applications include studies into the future of agriculture in the Netherlands, deforestation in Surinam, climate impacts and adaptation measures. Most of this research was carried out for and with an operational land use model that integrates urban and non-urban types of land use, the Land Use Scanner.
 
 This integrated GIS-based land use model was first developed in close co-operation with the Netherlands Environmental Assessment Agency (PBL), Geodan and the Agricultural Economics Research Institute (LEI). It has been under constant development since its conception, and most recently by the Netherlands Environmental Assessment Agency (PBL) and Object Vision for several urbanisation studies (e.g. <a href="https://www.pbl.nl/publicaties/grote-opgaven-in-een-beperkte-ruimte">PBL, 2021</a>).
 
