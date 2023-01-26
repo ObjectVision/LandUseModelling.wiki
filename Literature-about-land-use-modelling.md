@@ -221,7 +221,7 @@ Remarks: Describes the simulation of future land use and its possible environmen
 
 [Mubareka, S., Koomen, E., Estreguil, C., Lavalle, C., Development of a composite index of urban compactness for land use modelling applications, Landscape and Urban Planning, 103 (3-4), pp.303-317, 2011.](http://dx.doi.org/10.1016/j.landurbplan.2011.08.012)
 
-[Lavalle, C., Baranzelli, C., Batista e Silva, F., Mubareka, S., Rocha Gomes, C., Koomen, E., Hilferink, M., A High Resolution Land use/cover Modelling Framework for Europe: introducing the EU-ClueScanner100 model, in: Murgante, B., Gervasi, O., Iglesias, A., Taniar, D., Apduhan, B.O. (eds.), Computational Science and Its Applications - ICCSA 2011, Part I, Lecture Notes in Computer Science, Springer-Verlag, Berlin-Heidelberg, 2011.](http://www.springer.com/computer/communication+networks/book/978-3-642-21886-6)
+[Lavalle, C., Baranzelli, C., Batista e Silva, F., Mubareka, S., Rocha Gomes, C., Koomen, E., Hilferink, M., A High Resolution Land use/cover Modelling Framework for Europe: introducing the EU-ClueScanner100 model, in: Murgante, B., Gervasi, O., Iglesias, A., Taniar, D., Apduhan, B.O. (eds.), Computational Science and Its Applications - ICCSA 2011, Part I, Lecture Notes in Computer Science, Springer-Verlag, Berlin-Heidelberg, 2011.](https://doi.org/10.1007/978-3-642-21928-3_5)
 
 Koomen, E., Improvement of the land allocation in the EUClueScanner100 model, Final Report to the European Commission, Joint Research Centre, Vrije Universiteit, Amsterdam, 2011.
 
