@@ -209,7 +209,7 @@ Remarks: Describes the simulation of future land use and its possible environmen
 
 # International Applications
 
-Koomen, E., Bemmel, M.S. van, Huystee, J. van, Andree, B.P.J., Ferdinand, P.A., Rijn, F. van. (2023) An integrated global model of local urban development and population change. Computers, Environment and Urban Systems 100: 101935. 
+[Koomen, E., Bemmel, M.S. van, Huystee, J. van, Andree, B.P.J., Ferdinand, P.A., Rijn, F. van. (2023) An integrated global model of local urban development and population change. Computers, Environment and Urban Systems 100: 101935. ](https://doi.org/10.1016/j.compenvurbsys.2022.101935)
 
 [Batista, F., Lavalle, C., Koomen, E., A procedure to obtain a refined European land use/cover map, Journal of Land Use Science, 8 (3), pp.255-283, 2013.](http://dx.doi.org/10.1080/1747423X.2012.667450)
 
