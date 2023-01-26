@@ -22,14 +22,15 @@ The total of the additional demand and the present area for each land-use functi
 ## Model Characteristics
 
 Some general, characteristic features of Land Use Scanner are:
-   |   
--- | --
-Grid based | The model describes for all grids in a system the relative proportions of land to be used for a number of land use types. Model specification and software allow large numbers of grids. The present model version covering the Netherlands uses 100 by 100 meter grid cells.
-Integrated | The model provides an integration framework for sector-specific data bases and policy proposals by confronting these inputs in a spatial-analytical context.
-Exhaustive | The model is exhaustive in the sense that all grids in a spatial unit (in most cases a country) are considered. All types of land use are explicitly considered; thus there are no remaining categories left untreated. The model can be formulated in such a way that transfers of wet grids (sea, lakes) into land are allowed.
-Dynamic | The model deals with changes in land use taking into account present land use patterns. The suitabilities of the grids for certain types of land use are not assumed constant, but may change as the result of changes in land use in the course of time. Recent applications distinguish up to three time steps in simulation.
-Satellite structure | The model is driven by forecasts at a national or regional level in terms of variables such as population, agricultural production, infrastructure, etc.
-Policy oriented | Several types of sector-specific policies have strong spatial implications. Land Use Scanner makes these implications explicit. The model helps solving questions referring to the types of grids in which major policy conflicts can be expected to emerge. It can also be used to investigate the implications of sector-specific and macro policies for human settlement and land use patterns.
+
+|   |   |
+|---|---|
+|Grid based | The model describes for all grids in a system the relative proportions of land to be used for a number of land use types. Model specification and software allow large numbers of grids. The present model version covering the Netherlands uses 100 by 100 meter grid cells.|
+|Integrated | The model provides an integration framework for sector-specific data bases and policy proposals by confronting these inputs in a spatial-analytical context.|
+|Exhaustive | The model is exhaustive in the sense that all grids in a spatial unit (in most cases a country) are considered. All types of land use are explicitly considered; thus there are no remaining categories left untreated. The model can be formulated in such a way that transfers of wet grids (sea, lakes) into land are allowed.|
+|Dynamic | The model deals with changes in land use taking into account present land use patterns. The suitabilities of the grids for certain types of land use are not assumed constant, but may change as the result of changes in land use in the course of time. Recent applications distinguish up to three time steps in simulation.|
+|Satellite structure | The model is driven by forecasts at a national or regional level in terms of variables such as population, agricultural production, infrastructure, etc.|
+|Policy oriented | Several types of sector-specific policies have strong spatial implications. Land Use Scanner makes these implications explicit. The model helps solving questions referring to the types of grids in which major policy conflicts can be expected to emerge. It can also be used to investigate the implications of sector-specific and macro policies for human settlement and land use patterns.|
 
 The property of integration means that the Land Use Scanner can function as a tool to improve communication between analysts working in various fields of land use (for example urban functions versus agriculture versus natural land use). The model also helps to improve consistency between projections made in these fields. Thus a potential use of the Land Use Scanner is that is does not only function as a modelling tool, but also as a communication tool between analysts in various policy fields.
 
