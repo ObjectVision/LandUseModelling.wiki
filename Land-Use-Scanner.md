@@ -11,11 +11,7 @@ This website provides more information on the outline and characteristics of the
 ## Model Outline
 The Land Use Scanner is a GIS-based model that produces simulations of future land use, based on the integration of sector-specific inputs from dedicated models. The model is based on demand-supply interaction for land, with sectors competing for allocation within suitability and policy constraints. It uses a comparatively static approach that simulates a future state, in a limited number of time steps. Recent applications simulate land-use patterns in three subsequent time steps, whereas initial applications used only one or two.
 
-![](https://spinlab.vu.nl/wp-content/uploads/2016/04/140710_figuur1_4_550px-300x240.jpg)
-
-<html>
-<src="https://spinlab.vu.nl/wp-content/uploads/2016/04/140710_figuur1_4_550px-300x240.jpg" alt="140710_figuur1_4_550px" width="458" height="366" align="right"/>
-</html>
+<img align="right" width="458" height="366" src="https://spinlab.vu.nl/wp-content/uploads/2016/04/140710_figuur1_4_550px-300x240.jpg">
 
 Unlike many other land-use models the objective of the Land Use Scanner is not to forecast the dimension of land-use change but rather to integrate and allocate future land-use demand from different sector-specific models or experts. The next figure presents the basic structure of the Land Use Scanner model.
 
