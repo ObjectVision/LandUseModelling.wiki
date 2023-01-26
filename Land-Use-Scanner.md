@@ -8,7 +8,7 @@ The [GeoDMS framework[(https://github.com/ObjectVision/GeoDMS) underlying Land U
 
 This website provides more information on the outline and characteristics of the model. A fully functional demonstration version of the model can be downloaded here.
 
-# Model Outline
+## Model Outline
 The Land Use Scanner is a GIS-based model that produces simulations of future land use, based on the integration of sector-specific inputs from dedicated models. The model is based on demand-supply interaction for land, with sectors competing for allocation within suitability and policy constraints. It uses a comparatively static approach that simulates a future state, in a limited number of time steps. Recent applications simulate land-use patterns in three subsequent time steps, whereas initial applications used only one or two.
 
 Unlike many other land-use models the objective of the Land Use Scanner is not to forecast the 
@@ -20,10 +20,11 @@ External regional projections of land-use change, which are usually referred to 
 
 The total of the additional demand and the present area for each land-use function is allocated to individual grid-cells based on the suitability of the cell. The definition of local suitability may incorporate a large number of spatial datasets referring to the following aspects that are discussed below: current land use, physical properties, operative policies and market forces generally expressed in distance relations to nearby land-use functions.
 
-# Model Characteristics
+## Model Characteristics
+
 Some general, characteristic features of Land Use Scanner are:
 
-Grid based | The model describes for all grids in a system the relative proportions of land to be used for a number of land use types. Model specification and software allow large numbers of grids. The present model version covering the Netherlands uses 100 by 100 meter grid cells.
+Grid based | The model describes for all grids in a system the relative proportions of land to be used for a number of land use types. Model specification and software allow large numbers of grids. The present model version covering the Netherlands uses 100 by 100 meter grid cells.******
 -- | --
 Integrated | The model provides an integration framework for sector-specific data bases and policy proposals by confronting these inputs in a spatial-analytical context.
 Exhaustive | The model is exhaustive in the sense that all grids in a spatial unit (in most cases a country) are considered. All types of land use are explicitly considered; thus there are no remaining categories left untreated. The model can be formulated in such a way that transfers of wet grids (sea, lakes) into land are allowed.
