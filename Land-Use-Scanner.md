@@ -13,6 +13,8 @@ The Land Use Scanner is a GIS-based model that produces simulations of future la
 
 ![](https://spinlab.vu.nl/wp-content/uploads/2016/04/140710_figuur1_4_550px-300x240.jpg)
 
+<img class="wp-image-98 alignright" src="https://spinlab.vu.nl/wp-content/uploads/2016/04/140710_figuur1_4_550px-300x240.jpg" alt="140710_figuur1_4_550px" width="458" height="366" />
+
 Unlike many other land-use models the objective of the Land Use Scanner is not to forecast the dimension of land-use change but rather to integrate and allocate future land-use demand from different sector-specific models or experts. The next figure presents the basic structure of the Land Use Scanner model.
 
 External regional projections of land-use change, which are usually referred to as demand or claims, are used as input for the model. These are land-use type specific and can be derived from, for example, sector-specific models of specialised institutes. The predicted land-use changes are considered as an additional demand for the different land-use types as compared with the present area in use for each land-use type.
@@ -42,5 +44,3 @@ Over the decades, many versions of the Land Use Scanner have been developed, suc
    2.  Building and land development
    3.  usage of buildings and land (by households, companies, farming, etc.).
 - [[Transformation Potential II]]
-
-
