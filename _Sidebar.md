@@ -1,6 +1,6 @@
 ![](https://github.com/ObjectVision/GeoDMS/wiki/images/logo_ov.png)
 
-[[Home]]
+[[Land use modelling|Home]]
 - [[Theory of land use modelling]]
   * [[Land use]]
   * [[Land use types]]
