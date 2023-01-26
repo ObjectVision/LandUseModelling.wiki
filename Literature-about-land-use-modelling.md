@@ -1,6 +1,6 @@
 Some articles mentioning land use models using the GeoDMS.
 
-
+# Land Use Scanner documentation
 
 |                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -11,7 +11,7 @@ Some articles mentioning land use models using the GeoDMS.
 | [[Images/200px-NL_Nater_-_Ruimtescanner.png]] | Nederland Later, Tweede Duurzaamheidsverkenning, deel Fysieke leefomgeving Nederland, PBL, 2007 <https://www.pbl.nl/publicaties/Duurzaamheidsverkenning2Nederlandlater>                                                                                                                                                                                                                                                                                                               |
 
 
-# Land Use Scanner documentation
+## Full list of land use scanner documentation
 
 [Claassens, J., Hilferink, M. T. A., Rijken, B. C., & Koomen, E., The financial feasibility of residential development options in the existing city. Spinlab Research Memorandum; SL-15, Vrije Universiteit Amsterdam, Amsterdam, 2019.](https://research.vu.nl/en/publications/the-financial-feasibility-of-residential-development-options-in-t)
 
