@@ -2,12 +2,16 @@ Some articles mentioning land use models using the GeoDMS.
 
 
 
+|                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [[Images/RIVM.png]]                                                   | [De Ruimtescanner, geïntegreerd ruimtelijk informatiesysteem voor de simulatie van toekomstig ruimtegebruik](https://www.rivm.nl/bibliotheek/rapporten/711901002.html), *augustus 1997*                                                                                                                                                                                                                                                                                               |
+| [[Images/SpringerVerlag.png]]                                    | [Land Use Scanner: an integrated GIS-based model for long term projections of land use in urban and rural area](http://www.objectvision.nl/media/GeoDMS/doc/Land%20Use%20Scanner.pdf) *Hilferink, M. & P. Rietveld (1998), Tinbergen Institute discussion paper TI 98-108/3 Amsterdam/Rotterdam. Also published in: Journal of Geographical Systems, 1(2): 155-177, 1999. This paper describes the structure of the Land Use Scanner, with emphasis on its mathematical formulation.* |
+| [[Images/100px-LUM_cover.jpg]]                                  | [Land-Use Modelling in Planning Practice](http://www.objectvision.nl/media/GeoDMS/doc/Land%20Use%20Modelling.pdf), *edited by Koomen, Eric & Borsboom-van Beurden, Judith., 2011*                                                                                                                                                                                                                                                                                                     |
+| [[Images/NGS242.jpg]]                                                    | *Ruimtescanner, Nederlandse Geografische Studies, NGS 242, Nederlandse Geografische Studies.*                                                                                                                                                                                                                                                                                                                                                                                         |
+| [[Images/200px-NL_Nater_-_Ruimtescanner.png]] | Nederland Later, Tweede Duurzaamheidsverkenning, deel Fysieke leefomgeving Nederland, PBL, 2007 <https://www.pbl.nl/publicaties/Duurzaamheidsverkenning2Nederlandlater>                                                                                                                                                                                                                                                                                                               |
 
-This site contains all SPINlab's Land Use Scanner publications. Other recent output for individual authors can be found at https://research.vu.nl/
 
-Land Use Scanner documentation
-
-[Back to top](https://github.com/ObjectVision/LandUseModelling/wiki/Literature-about-land-use-modelling/_edit#top)
+# Land Use Scanner documentation
 
 [Claassens, J., Hilferink, M. T. A., Rijken, B. C., & Koomen, E., The financial feasibility of residential development options in the existing city. Spinlab Research Memorandum; SL-15, Vrije Universiteit Amsterdam, Amsterdam, 2019.](https://research.vu.nl/en/publications/the-financial-feasibility-of-residential-development-options-in-t)
 
@@ -82,9 +86,7 @@ Remarks: This paper describes the structure of the Land Use Scanner, with emphas
 
 
 
-Dutch Applications
-
-[Back to top](https://github.com/ObjectVision/LandUseModelling/wiki/Literature-about-land-use-modelling/_edit#top)
+# Dutch Applications
 
 [Claassens, J. Koomen, E., Rijken, B. (2020) Linking socio-economic and biophysical dynamics in spatial planning (2020). Chapter 25 in Geertman, S., and Stillwell, J.C.H. (eds.) Handbook on Planning Support Science. Edward Elgar Publishers:383-396.](http://10.0.16.241/9781788971089.00036)
 
@@ -205,9 +207,7 @@ Remarks: Describes the simulation of future land use and its possible environmen
 
 
 
-International Applications
-
-[Back to top](https://github.com/ObjectVision/LandUseModelling/wiki/Literature-about-land-use-modelling/_edit#top)
+# International Applications
 
 Koomen, E., Bemmel, M.S. van, Huystee, J. van, Andree, B.P.J., Ferdinand, P.A., Rijn, F. van. (2023) An integrated global model of local urban development and population change. Computers, Environment and Urban Systems 100: 101935. 
 
@@ -259,9 +259,7 @@ Buurman, J.J.G., Wagtendonk, A., EuroScanner: Land use simulation in Europe, in:
 
 
 
-Other Applications
-
-[Back to top](https://github.com/ObjectVision/LandUseModelling/wiki/Literature-about-land-use-modelling/_edit#top)
+# Other Applications
 
 [De Kleijn, M., Beijaard, F., Koomen, E., Van Lanen, R. (2018) Simulating past land use patterns: The impact of the Romans on the Lower-Rhine delta in the first century AD. Journal of Archaeological Science: Reports 20: 244-256.](https://doi.org/10.1016/j.jasrep.2018.04.006)
 
@@ -276,25 +274,3 @@ Other Applications
 [Koomen, E., Jacobs-Crisioni, C.G.W., Ruimtegebruiksimulatie in de regionale beleidspraktijk, Rooilijn, 44 (4), pp.284-291, 2011.](http://www.rooilijn.nl/)
 
 [Jolly, C.A.G., Ruimtegebruiksmodellen. Een studie naar de impact van wegen in relatie tot verandering in de ruimte in Suriname, Bachelor thesis Earth and Economics, VU University, Amsterdam, 2010.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Final_ChristiaanJolly1707736.pdf)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-|                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [[Images/RIVM.png]]                                                   | [De Ruimtescanner, geïntegreerd ruimtelijk informatiesysteem voor de simulatie van toekomstig ruimtegebruik](https://www.rivm.nl/bibliotheek/rapporten/711901002.html), *augustus 1997*                                                                                                                                                                                                                                                                                               |
-| [[Images/SpringerVerlag.png]]                                    | [Land Use Scanner: an integrated GIS-based model for long term projections of land use in urban and rural area](http://www.objectvision.nl/media/GeoDMS/doc/Land%20Use%20Scanner.pdf) *Hilferink, M. & P. Rietveld (1998), Tinbergen Institute discussion paper TI 98-108/3 Amsterdam/Rotterdam. Also published in: Journal of Geographical Systems, 1(2): 155-177, 1999. This paper describes the structure of the Land Use Scanner, with emphasis on its mathematical formulation.* |
-| [[Images/100px-LUM_cover.jpg]]                                  | [Land-Use Modelling in Planning Practice](http://www.objectvision.nl/media/GeoDMS/doc/Land%20Use%20Modelling.pdf), *edited by Koomen, Eric & Borsboom-van Beurden, Judith., 2011*                                                                                                                                                                                                                                                                                                     |
-| [[Images/NGS242.jpg]]                                                    | *Ruimtescanner, Nederlandse Geografische Studies, NGS 242, Nederlandse Geografische Studies.*                                                                                                                                                                                                                                                                                                                                                                                         |
-| [[Images/200px-NL_Nater_-_Ruimtescanner.png]] | Nederland Later, Tweede Duurzaamheidsverkenning, deel Fysieke leefomgeving Nederland, PBL, 2007 <https://www.pbl.nl/publicaties/Duurzaamheidsverkenning2Nederlandlater>                                                                                                                                                                                                                                                                                                               |
