@@ -34,12 +34,7 @@ Policy oriented | Several types of sector-specific policies have strong spatial 
 
 The property of integration means that the Land Use Scanner can function as a tool to improve communication between analysts working in various fields of land use (for example urban functions versus agriculture versus natural land use). The model also helps to improve consistency between projections made in these fields. Thus a potential use of the Land Use Scanner is that is does not only function as a modelling tool, but also as a communication tool between analysts in various policy fields.
 
-## allocation
-
-1.   a [[logit based model | Continuous Allocation]] to calculate probabilities of future land use. This method uses an [Iterative Proportional Fitting](https://en.wikipedia.org/wiki/Iterative_proportional_fitting) procedure to make the allocated land use fit with the given regional land use claims.
-2.   a [[discrete allocation method | Discrete Allocation]] that generates an allocation with maximum total suitability within the constraints of the regional land use claims. This method uses a scaling algorithm for the [[Semi Assignment Problem]].
-
-## variants
+## Variants
 Over the decades, many versions of the Land Use Scanner have been developed, such as:
 - [[RSLight]]
 - [[RSLight2021]]
