@@ -1,7 +1,7 @@
 There are many applications that make use of the concepts of land use modelling, such as:
 - [[Land Use Scanner]]
    - [[RSlight2021]]
-     - [[Ruimtescanner L in formules]]
+   - [[RuimteScanner L|Ruimtescanner L in formules]]
    - [[Ruimtescanner XL]]
      - [[Ruimtescanner XL in formules]]
    - [[Transformation Potential II]]
