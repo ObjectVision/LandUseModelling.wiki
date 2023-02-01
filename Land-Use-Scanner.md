@@ -6,13 +6,12 @@ Land Use Scanner is a geographical information system (GIS)-based model, develop
 
 One of the main strengths of the model is the option to generate ‘what-if’ type simulations to explore different future scenarios or policy interventions and to visualise and communicate expected outcomes. It can do so more or less interactively. As such, the model is not merely a modelling tool, but more importantly, a communication tool stretching different domains that connects analysts with policy makers (Koomen et al., 2011a). See, for example, future land-use projections in Flanders (De Moel et al., 2012), simulations of residential land use in the Elbe River Basin (Hoymann, 2010), assessments of flood risk along the river Rhine (Te Linde et al., 2011), and climate adaptation measures in the European Union (Verburg et al., 2012).  
 
+<img align="right" width="600"  src="https://user-images.githubusercontent.com/48675272/216036118-61287b96-3f54-473c-bb30-ce849057f10e.jpg">
+
 Furthermore, note that Land Use Scanner in most applications relies strongly on external model results as inputs, while its outputs are regularly used in dedicated impact assessment models. The model is used, for example, in all land-use related impact assessment studies by PBL Netherlands Environmental Assessment Agency that study, for example, future flood risk scenarios (Rijken et al., 2013) and potential urban transformation processes (van Duinen et al., 2016). Moreover, the Joint Resource Centre of the European Commission uses a very similar approach in their ‘Land-Use-based Integrated Sustainability Assessment’ (LUISA) modelling platform, which is based on Land Use Scanner (EC-JRC, 2016; Lavalle et al., 2011). Figure 1 provides for a graphical depiction of the structural design of the Land Use Scanner modelling framework. 
 
 The model integrates the best available knowledge and insights from the various fields involved. The output from impact models can be iteratively incorporated in Land Use Scanner to, for example, update local suitability or regional land demand, or both. Another feature of the model is that it integrates developments in all types of land use, making it different from the many models that mostly focus on developments in urban land use, e.g., UrbanSim by Waddell (2002) or SLEUTH by Clarke et al. (1997) or rural types of use, e.g., ProLand by Möller and Kuhlmann (1999). In most applications, Land Use Scanner simulates transitions from one distinct type of use to another, while UrbanSim, for example, also models changes within specific land-use classes and their function. Land Use Scanner is thus better equipped to simulate more drastic transitional processes, whereas UrbanSim can be used, for example, to model more gradual transformation processes such as locational choices of households within urban areas. To some extent, these differences can be classified as focussing on land cover and land function respectively, as was discussed extensively by (Jacobs-Crisioni et al., 2017). This distinction will be further blurred, however, as ongoing model development work results in a Land Use Scanner version that incorporates more economic logic and better replicates the land market (Borsboom-van Beurden and Zondag, 2011; Koomen et al., 2015). 
 
-![Figure 25 1]()
-
-<img align="right" width="500"  src="https://user-images.githubusercontent.com/48675272/216036118-61287b96-3f54-473c-bb30-ce849057f10e.jpg">
 
 ## development
 This integrated GIS-based land use model was first developed in close co-operation with the Netherlands Environmental Assessment Agency (PBL), Geodan and the Agricultural Economics Research Institute (LEI). It has been under constant development since its conception, and most recently by the Netherlands Environmental Assessment Agency (PBL) and Object Vision for several urbanisation studies (e.g. <a href="https://www.pbl.nl/publicaties/grote-opgaven-in-een-beperkte-ruimte">PBL, 2021</a>).
@@ -20,29 +19,6 @@ This integrated GIS-based land use model was first developed in close co-operati
 The [GeoDMS framework](https://github.com/ObjectVision/GeoDMS) underlying Land Use Scanner is developed and maintained by the [Object Vision](www.objectvision.nl) company and also applied in other spatially explicit models. Examples include a land-use modelling framework for the European Commission that covers all member states of the European Union at a 100-metres resolution ([Lavalle, et al., 2011](https://doi.org/10.1007/978-3-642-21928-3_5)) and the 2UP model that simulates urban development and population change around the globe ([Koomen, et al., 2023](https://doi.org/10.1016/j.compenvurbsys.2022.101935)). A full account of the original Land Use Scanner is provided by [Hilferink and Rietveld (1999)](https://spinlab.vu.nl/wp-content/uploads/2016/09/RS97MB2_BEWERKT.pdf), whereas recent applications are documented in a book by [Koomen and Borsboom-van Beurden (2011)](http://10.1007/978-94-007-1822-7).
 
 This website provides more information on the outline and characteristics of the model. A fully functional demonstration version of the model can be downloaded here.
-
-
-
-Unlike many other land-use models the objective of the Land Use Scanner is not to forecast the dimension of land-use change but rather to integrate and allocate future land-use demand from different sector-specific models or experts. The next figure presents the basic structure of the Land Use Scanner model.
-
-External regional projections of land-use change, which are usually referred to as demand or claims, are used as input for the model. These are land-use type specific and can be derived from, for example, sector-specific models of specialised institutes. The predicted land-use changes are considered as an additional demand for the different land-use types as compared with the present area in use for each land-use type.
-
-The total of the additional demand and the present area for each land-use function is allocated to individual grid-cells based on the suitability of the cell. The definition of local suitability may incorporate a large number of spatial datasets referring to the following aspects that are discussed below: current land use, physical properties, operative policies and market forces generally expressed in distance relations to nearby land-use functions.
-
-## Model Characteristics
-
-Some general, characteristic features of Land Use Scanner are:
-
-|   |   |
-|---|---|
-|Grid based | The model describes for all grids in a system the relative proportions of land to be used for a number of land use types. Model specification and software allow large numbers of grids. The present model version covering the Netherlands uses 100 by 100 meter grid cells.|
-|Integrated | The model provides an integration framework for sector-specific data bases and policy proposals by confronting these inputs in a spatial-analytical context.|
-|Exhaustive | The model is exhaustive in the sense that all grids in a spatial unit (in most cases a country) are considered. All types of land use are explicitly considered; thus there are no remaining categories left untreated. The model can be formulated in such a way that transfers of wet grids (sea, lakes) into land are allowed.|
-|Dynamic | The model deals with changes in land use taking into account present land use patterns. The suitabilities of the grids for certain types of land use are not assumed constant, but may change as the result of changes in land use in the course of time. Recent applications distinguish up to three time steps in simulation.|
-|Satellite structure | The model is driven by forecasts at a national or regional level in terms of variables such as population, agricultural production, infrastructure, etc.|
-|Policy oriented | Several types of sector-specific policies have strong spatial implications. Land Use Scanner makes these implications explicit. The model helps solving questions referring to the types of grids in which major policy conflicts can be expected to emerge. It can also be used to investigate the implications of sector-specific and macro policies for human settlement and land use patterns.|
-
-The property of integration means that the Land Use Scanner can function as a tool to improve communication between analysts working in various fields of land use (for example urban functions versus agriculture versus natural land use). The model also helps to improve consistency between projections made in these fields. Thus a potential use of the Land Use Scanner is that is does not only function as a modelling tool, but also as a communication tool between analysts in various policy fields.
 
 ## Variants
 Over the decades, many versions of the Land Use Scanner have been developed, such as:
