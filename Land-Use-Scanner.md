@@ -32,45 +32,45 @@ Over the decades, many versions of the Land Use Scanner have been developed, suc
 
 ## bibliography
 
-Borsboom-van Beurden, J. A. M., & Zondag, B. (2011). Developing a new, market-based land-use model. In E. Koomen & J. Borsboom-van Beurden (Eds.), Land-use modeling in planning practice (pp. 191-209). Dordrecht: Springer. 
+* Borsboom-van Beurden, J. A. M., & Zondag, B. (2011). Developing a new, market-based land-use model. In E. Koomen & J. Borsboom-van Beurden (Eds.), Land-use modeling in planning practice (pp. 191-209). Dordrecht: Springer. 
 
-Clarke, K. C., Hoppen, S., & Gaydos, L. (1997). A Self-Modifying Cellular Automaton Model of Historical Urbanization in the San Francisco Bay Area. Environment and Planning B: Planning and Design, 24(2), 247-261.  
+* Clarke, K. C., Hoppen, S., & Gaydos, L. (1997). A Self-Modifying Cellular Automaton Model of Historical Urbanization in the San Francisco Bay Area. Environment and Planning B: Planning and Design, 24(2), 247-261.  
 
-De Moel, H., Koks, E. E., Dekkers, J. E. C., Lassche, M. R., & Bouwer, L. M. (2012). Methods for future land-use projections for Flanders. Amsterdam, The Netherlands: Institute for Environmental Studies Vrije Universiteit Amsterdam. 
+* De Moel, H., Koks, E. E., Dekkers, J. E. C., Lassche, M. R., & Bouwer, L. M. (2012). Methods for future land-use projections for Flanders. Amsterdam, The Netherlands: Institute for Environmental Studies Vrije Universiteit Amsterdam. 
 
-EC-JRC. (2016). LUISA Territorial Modelling Platform. Retrieved from https://ec.europa.eu/jrc/en/luisa 
+* EC-JRC. (2016). LUISA Territorial Modelling Platform. Retrieved from https://ec.europa.eu/jrc/en/luisa 
 
-Hilferink, M., & Rietveld, P. (1999). Land Use Scanner: An integrated GIS based model for long term projections of land use in urban and rural areas. Journal of Geographical Systems, 1(2), 155-177.  
+* Hilferink, M., & Rietveld, P. (1999). Land Use Scanner: An integrated GIS based model for long term projections of land use in urban and rural areas. Journal of Geographical Systems, 1(2), 155-177.  
 
-Hoymann, J. (2010). Spatial allocation of future residential land use in the Elbe River Basin. Environment and Planning B: Planning and Design, 37(5), 911-928.  
+* Hoymann, J. (2010). Spatial allocation of future residential land use in the Elbe River Basin. Environment and Planning B: Planning and Design, 37(5), 911-928.  
 
-Jacobs-Crisioni, C., Diogo, V., & Baranzelli, C. (2017). Bridging the gap between function and cover in spatially explicit land-use models: The LUISA approach. Paper presented at the AGILE 2017: 20th conference on geo-information science, Wageningen. 
+* Jacobs-Crisioni, C., Diogo, V., & Baranzelli, C. (2017). Bridging the gap between function and cover in spatially explicit land-use models: The LUISA approach. Paper presented at the AGILE 2017: 20th conference on geo-information science, Wageningen. 
 
-Koomen, E., Diogo, V., Dekkers, J. E. C., & Rietveld, P. (2015). A utility-based suitability framework for integrated local scale land-use modelling. Computers, Environment and Urban Systems, 50, 1-14.  
+* Koomen, E., Diogo, V., Dekkers, J. E. C., & Rietveld, P. (2015). A utility-based suitability framework for integrated local scale land-use modelling. Computers, Environment and Urban Systems, 50, 1-14.  
 
-Koomen, E., Hilferink, M., & Borsboom-van Beurden, J. (2011a). Introducing Land Use Scanner. In E. Koomen & J. Borsboom-van Beurden (Eds.), Land-use modeling in planning practice (pp. 3-21). Dordrecht: Springer. 
+* Koomen, E., Hilferink, M., & Borsboom-van Beurden, J. (2011a). Introducing Land Use Scanner. In E. Koomen & J. Borsboom-van Beurden (Eds.), Land-use modeling in planning practice (pp. 3-21). Dordrecht: Springer. 
 
-Koomen, E., Koekoek, A., & Dijk, E. (2011b). Simulating Land-use Change in a Regional Planning Context. Applied Spatial Analysis and Policy, 4(4), 223-247.  
+* Koomen, E., Koekoek, A., & Dijk, E. (2011b). Simulating Land-use Change in a Regional Planning Context. Applied Spatial Analysis and Policy, 4(4), 223-247.  
 
-Koomen, E., Loonen, W., & Hilferink, M. (2008). Climate-change adaptations in land-use planning; a scenario-based approach. In L. Bernard, A. Friis-Christensen, & H. Pundt (Eds.), The European Information Society; Taking Geoinformation Science One Step Further (pp. 261-282). Berlin: Springer. 
+* Koomen, E., Loonen, W., & Hilferink, M. (2008). Climate-change adaptations in land-use planning; a scenario-based approach. In L. Bernard, A. Friis-Christensen, & H. Pundt (Eds.), The European Information Society; Taking Geoinformation Science One Step Further (pp. 261-282). Berlin: Springer. 
 
-Koomen, E., Opdam, P., & Steingröver, E. (2012). Adapting complex multi-level landscape systems to climate change. Landscape ecology, 27(4), 469-471.  
+* Koomen, E., Opdam, P., & Steingröver, E. (2012). Adapting complex multi-level landscape systems to climate change. Landscape ecology, 27(4), 469-471.  
 
-Lavalle, C., Baranzelli, C., Batista e Silva, F., Mubareka, S., Rocha Gomes, C., Koomen, E., & Hilferink, M. (2011). A High Resolution Land use/cover Modelling Framework for Europe: introducing the EU-ClueScanner100 model. In B. Murgante, O. Gervasi, A. Iglesias, D. Taniar, & B. O. Apduhan (Eds.), Computational Science and Its Applications - ICCSA 2011, Part I, Lecture Notes in Computer Science vol. 6782 (pp. 60-75). Berlin: Springer-Verlag. 
+* Lavalle, C., Baranzelli, C., Batista e Silva, F., Mubareka, S., Rocha Gomes, C., Koomen, E., & Hilferink, M. (2011). A High Resolution Land use/cover Modelling Framework for Europe: introducing the EU-ClueScanner100 model. In B. Murgante, O. Gervasi, A. Iglesias, D. Taniar, & B. O. Apduhan (Eds.), Computational Science and Its Applications - ICCSA 2011, Part I, Lecture Notes in Computer Science vol. 6782 (pp. 60-75). Berlin: Springer-Verlag. 
 
-McFadden, D. (1978). Modelling the choice of residential location. In A. Karlqvist, L. Lundqvist, S. F., & J. W. Weibull (Eds.), Spatial Interaction Theory and Planning Models (pp. 75-96). Amsterdam: North Holland Publishers. 
+* McFadden, D. (1978). Modelling the choice of residential location. In A. Karlqvist, L. Lundqvist, S. F., & J. W. Weibull (Eds.), Spatial Interaction Theory and Planning Models (pp. 75-96). Amsterdam: North Holland Publishers. 
 
-Möller, D., & Kuhlmann, F. (1999). ProLand: A new approach to generate and evaluate land use options. Paper presented at the IX European Congress of Agricultural Economists, Warsaw, Poland. 
+* Möller, D., & Kuhlmann, F. (1999). ProLand: A new approach to generate and evaluate land use options. Paper presented at the IX European Congress of Agricultural Economists, Warsaw, Poland. 
 
-Rijken, B., Bouwman, A., Van Hinsberg, A., Van Bemmel, B., Van den Born, G. J., Polman, N., Lindenhof, V., & Rijk, P. (2013). Regionalisering en kwantificering verhaallijnen Deltascenario's 2012. Technisch achtergrondrapport. Den Haag: P. v. d. L. L. W. UR. 
+* Rijken, B., Bouwman, A., Van Hinsberg, A., Van Bemmel, B., Van den Born, G. J., Polman, N., Lindenhof, V., & Rijk, P. (2013). Regionalisering en kwantificering verhaallijnen Deltascenario's 2012. Technisch achtergrondrapport. Den Haag: P. v. d. L. L. W. UR. 
 
-Te Linde, A. H., Bubeck, P., Dekkers, J. E. C., De Moel, H., & Aerts, J. C. J. H. (2011). Future flood risk estimates along the river Rhine. Natural Hazards and Earth System Sciences, 11(2), 459-473.  
+* Te Linde, A. H., Bubeck, P., Dekkers, J. E. C., De Moel, H., & Aerts, J. C. J. H. (2011). Future flood risk estimates along the river Rhine. Natural Hazards and Earth System Sciences, 11(2), 459-473.  
 
-van Duinen, L., Rijken, B., & Buitelaar, E. (2016). Transformatiepotentie: woningbouwmogelijkheden in de bestaande stad. Den Haag, Nederland: Uitgeverij PBL. 
+* van Duinen, L., Rijken, B., & Buitelaar, E. (2016). Transformatiepotentie: woningbouwmogelijkheden in de bestaande stad. Den Haag, Nederland: Uitgeverij PBL. 
 
-Verburg, P. H., Koomen, E., Hilferink, M., Pérez-Soba, M., & Lesschen, J. P. (2012). An assessment of the impact of climate adaptation measures to reduce flood risk on ecosystem services. Landscape ecology, 27(4), 473-486.  
+* Verburg, P. H., Koomen, E., Hilferink, M., Pérez-Soba, M., & Lesschen, J. P. (2012). An assessment of the impact of climate adaptation measures to reduce flood risk on ecosystem services. Landscape ecology, 27(4), 473-486.  
 
-Waddell, P. (2002). Urbansim: modelling urban development for land use. Journal of the American Planning Association, 68(3), 297-314.  
+* Waddell, P. (2002). Urbansim: modelling urban development for land use. Journal of the American Planning Association, 68(3), 297-314.  
 
 
  
