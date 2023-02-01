@@ -2,8 +2,6 @@
 
 [[Land use modelling|Home]]
 - [[Theory of land use modelling]]
-  * [[Land use]]
-  * [[Land use types]]
   * [[Allocation]]
     - [[Suitability]]
     - [[Discrete allocation]]
