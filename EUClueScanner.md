@@ -1,7 +1,6 @@
 ## introduction
 The EU-ClueScanner model is part of a multi-model framework that aims to produce policy-relevant information related to land-use change. 
-Client: DG-ENV and JRC-Ispra
-Predecessor of [[LUISA]].
+Client: EC-DG-ENV and EC-JRC-B3. Predecessor of [[LUISA]].
 
 ![image](https://user-images.githubusercontent.com/2284361/216066366-dbd304ec-df33-4f1e-9bac-698c7f5178ac.png)
 
