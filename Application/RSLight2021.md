@@ -1,4 +1,4 @@
-RSLight2021 is een vereenvoudiging van [[Ruimtescanner L in formules]].
+RSLight2021 is een vereenvoudiging van [[Ruimtescanner L in formules|Ruimtescanner L (RSL)]].
 
 This project is commissioned by [PBL](http://www.pbl.nl/) and aims to built a tool to simulate residential development and business land uses. The model is based on earlier [Land Use Scanner](https://github.com/ObjectVision/LandUseModelling/wiki/Land_Use_Scanner) versions such as [Kansen voor Duurzame Verstedelijking](https://github.com/ObjectVision/LandUseModelling/wiki/Kansen_voor_Duurzame_Verstedelijking) and [Transformatie Potentie 2](https://github.com/ObjectVision/LandUseModelling/wiki/Transformatie_Potentie_2). Whereas that focussed only on residential function and green areas. The project started in september 2020.
 
