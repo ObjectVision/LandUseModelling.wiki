@@ -20,9 +20,8 @@ The [GeoDMS framework](https://github.com/ObjectVision/GeoDMS) underlying Land U
 
 This website provides more information on the outline and characteristics of the model. A fully functional demonstration version of the model can be downloaded here.
 
-## Variants
+## variants
 Over the decades, many versions of the Land Use Scanner have been developed, such as:
-- [[RSLight]]
 - [[RSLight2021]]
 - [[Ruimtescanner XL]] (Dutch) differentiates change decisions/events into the layers:
    1.  Land structure and infrastructure
