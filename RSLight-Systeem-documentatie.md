@@ -7,8 +7,7 @@ Deze pagina's beschrijven de data en mechanismen van het RSLight 2021 model, dat
 
 In deze container worden enkel ReadOnly bron bestanden ingelezen.
 
-Voor verdere uitwijding over de onderdelen hierin, ga verder naar het
-hoofd artikel [SourceData](RSLight:SourceData "wikilink").
+Voor verdere uitwijding over de onderdelen hierin, ga verder naar het hoofd artikel [SourceData](RSLight:SourceData "wikilink").
 
 ## PrivData
 
