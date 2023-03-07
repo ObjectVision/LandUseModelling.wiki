@@ -56,7 +56,7 @@ $\\sideset{^t}{_i}S$, taking into account a spatially explicit maximum
 population density $\\sideset{^t}{_i}{MD}$.
 
 -   $\\sideset{^t}{_i}{MD} := \\max\\left(\\sqrt{\\sum\\limits_{j \\in W(i)} \\left( \\sideset{^{t-1}}{_i}P \\over A_i \\right)^2 \\cdot \\sideset{^t}{_i}X \\cdot {dd}_{ij} \\over \\sum\\limits_{j \\in W(i)} \\sideset{^t}{_i}X \\cdot {dd}_{ij}}, \\sum\\limits_c { I^i_c \\cdot {\\sum\\limits_i \\sideset{^{t-1}}{_i}P \\cdot \\sideset{^t}{_i}X \\cdot I^i_c \\over \\sum\\limits_i A_i \\cdot \\sideset{^t}{_i}X \\cdot I^i_c} } \\right)$
--   *d**d*<sub>*i**j*</sub>: distance decay function.
+-   *dd*<sub>*ij*</sub>: distance decay function.
 -   *W*(*i*): A window around land unit *i* such that
     *d**d*<sub>*i**j*</sub> ≠ 0 ⟹ *j* ∈ *W*(*i*).
 
