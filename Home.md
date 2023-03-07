@@ -10,5 +10,5 @@ The [GeoDMS](https://github.com/ObjectVision/GeoDMS/wiki) was initially develope
 
 In land use modelling claims at regional/national level are usually allocated to grid cells. Different [[allocation]] methods are in use.
 
-Driving factors at the grid cell level influence possible transitions between different [[land use types]]. [[Accessibility]] is in many models an important driving factor.
+Driving factors at the grid cell level influence possible transitions between different [[land use types]]. [Accessibility](https://github.com/ObjectVision/AccessibilityModelling/wiki) is in many models an important driving factor.
 
