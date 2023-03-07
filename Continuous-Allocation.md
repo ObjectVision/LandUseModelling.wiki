@@ -25,7 +25,7 @@ note that
 <!-- -->
 
 - ln *X*<sub>*ij*</sub> = ln *a*<sub>*i*</sub> + ln *b*<sub>*j*</sub> + *βS*<sub>*i**j*</sub>
-- *β**S*<sub>*ij*</sub> = ln *X*<sub>*ij*</sub> − ln *a*<sub>*i*</sub> − ln *b*<sub>*j*</sub>
+- *βS*<sub>*ij*</sub> = ln *X*<sub>*ij*</sub> − ln *a*<sub>*i*</sub> − ln *b*<sub>*j*</sub>
 
 # shadow price interpretation
 
