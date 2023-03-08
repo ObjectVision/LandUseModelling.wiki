@@ -4,7 +4,7 @@ as:
 
 [Neighbourhood Potential](https://github.com/ObjectVision/GeoDMS/wiki/Neighbourhood-Potential) (the [convolution](https://github.com/ObjectVision/GeoDMS/wiki/Convolution) of a specific land use type with a specific [kernel](https://github.com/ObjectVision/GeoDMS/wiki/Kernel) defining a [distance decay](https://en.wikipedia.org/wiki/Distance_decay) divided by the MeanEnrichment for that type and kernel (and zero if MeanEnrichment is zero).
 
-MeanEnrichment of a [[land use type]] and kernel is defined as the sum of the occurrence of a land use type divided by the sum of the potential to any land use using the same kernel, AKA the potential potential.
+MeanEnrichment of a [[land use type|Land Use Types]] and kernel is defined as the sum of the occurrence of a land use type divided by the sum of the potential to any land use using the same kernel, AKA the potential potential.
 
 Or mathematically:
 
