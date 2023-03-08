@@ -2,8 +2,7 @@ Neighbourhood Enrichment (aka NE) of *x* in *R* using kernel *K* is defined (in 
 context of (dyna-)[Clue](https://www.environmentalgeography.nl/site/data-models/data/clue-model/))
 as:
 
-[Neighbourhood Potential](Neighbourhood_Potential "wikilink") (the [convolution](convolution "wikilink") of a specific land use type with
-a specific [kernel](kernel "wikilink") defining a [distance decay](wikipedia:Distance_decay "wikilink")) divided by the MeanEnrichment for that type and kernel (and zero if MeanEnrichment is zero).
+[[Neighbourhood Potential]] (the [convolution](convolution "wikilink") of a specific land use type with a specific [kernel](kernel "wikilink") defining a [distance decay](wikipedia:Distance_decay "wikilink")) divided by the MeanEnrichment for that type and kernel (and zero if MeanEnrichment is zero).
 
 MeanEnrichment of a [Land Use Type](Land_Use_Type "wikilink") and [Kernel](Kernel "wikilink") is defined as the sum of the occurrence of a [Land Use Type](Land_Use_Type "wikilink") divided by the sum of the potential to any land use using the same [Kernel](Kernel "wikilink"), AKA the potential potential.
 
