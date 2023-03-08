@@ -15,6 +15,6 @@ When applied iteratively and by incorporation of dynamic neighbourhood enrichmen
 In the GeoDms, discrete allocation can be done with the function: [discrete alloc](https://github.com/ObjectVision/GeoDMS/wiki/Function-discrete-alloc).
 
 In [[Luisa]], the suitabilities for discrete allocation are called _transition potentials_ and there are three [[ModelTraits]] for calculating them:
-- [[Mnl100]](the default and mostly used)
+- [[Mnl100]] (the default and mostly used)
 - [[Split100]]
 - [[Linear100]]
