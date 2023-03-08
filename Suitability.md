@@ -17,5 +17,5 @@ In the context of [[Land Use Modelling|Home]]:
     - [[neighbourhood enrichment]] or [neighbourhood potential](https://github.com/ObjectVision/GeoDMS/wiki/Neighbourhood-Potential) (AKA [convolution](https://github.com/ObjectVision/GeoDMS/wiki/Convolution)).
 - transition costs of destruction and reconstruction (usually represted as one time costs, which forces a modeler to think on [[annualisation]] or [[capitalisation]]
 - location specific subsidies and/or taxes
-- spatial planning restrictions (sometimes taken separately in Allow maps).
+- spatial planning restrictions (sometimes taken separately in _Allow maps_).
 - physical restrictions on transition (which are sometimes time dependent).
