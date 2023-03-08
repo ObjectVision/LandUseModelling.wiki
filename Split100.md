@@ -1,6 +1,6 @@
 The transition potential calculation variant Split100 differs from [[Mnl100]] by the replacement of the Multi Nomimal Logit transformation of *S*<sub>*i*</sub>*j* and *N*<sub>*i*</sub>*jt* respectively by a binomial logit transformation .
 
-*SuitabilityLogit*<sub>*ij*</sub> is defined by `Rules/SuitabilityLogitExpr` as the logit of *v*<sub>*ij*</sub>.
+*SuitabilityLogit*<sub>*ij*</sub> is defined by Rules/SuitabilityLogitExpr as the logit of *v*<sub>*ij*</sub>.
 
 And furthermore
 
