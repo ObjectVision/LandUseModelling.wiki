@@ -3,9 +3,9 @@
 - The allocation is [[discrete|Discrete Allocation]] when each [[unit of land|Land Unit]] is allocated to only one out of a limited set of [[Land Use Types]].
 - The allocation is [[continuous|Continuous Allocation]] when each unit of land can have any non-negative amount of land use for each type up to a fixed total.
 
-If the intensity of land use is spatially variant and/or different land use types don't exclude each other (Multi Functional Land Use and/or land functions are (partially) abandoned, one needs [[Quantitative Allocation]].
+If the intensity of land use is spatially variant and/or different land use types don't exclude each other (Multi Functional Land Use and/or land functions are (partially) abandoned, one needs Quantitative Allocation.
 
-Both allocations require a [[Suitability]] for each allocation alternative (thus, for each [[Land Use Types]] there is a map that assigns a [[Suitability]] to each Land Unit.
+Both allocations require a [[suitability]] for each allocation alternative (thus, for each [[Land Use Types]] there is a map that assigns a [[suitability]] to each Land Unit.
 
 Furthermore, one can define restrictions per land use type on the total amount of allocated land.
 
