@@ -1,4 +1,3 @@
-## introduction
 VU University Amsterdam and Object Vison have a long-standing experience in integrated land use modelling. Research is done in both a [[national|Literature-about-land-use-modelling#land-use-scanner-documentation]] and an [[international|Literature-about-land-use-modelling#international-applications]] context. Applications include studies into the future of agriculture in the Netherlands, deforestation in Surinam, climate impacts and adaptation measures. Most of this research was carried out for and with an operational land use model that integrates urban and non-urban types of land use, the Land Use Scanner.
 
 ## model outline
@@ -25,9 +24,9 @@ This website provides more information on the outline and characteristics of the
 Over the decades, many versions of the Land Use Scanner have been developed, such as:
 - [[RSLight2021]]
 - [[Ruimtescanner XL]] (Dutch) differentiates change decisions/events into the layers:
-   1.  Land structure and infrastructure
-   2.  Building and land development
-   3.  usage of buildings and land (by households, companies, farming, etc.).
+   1. Land structure and infrastructure
+   2. Building and land development
+   3. usage of buildings and land (by households, companies, farming, etc.).
 - [[Transformation Potential II]]
 
 ## bibliography
