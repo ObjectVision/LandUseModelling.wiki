@@ -16,7 +16,7 @@ Thus, The resulting Transition Potential *TP*<sub>*ijt*</sub> for allocatable la
 
 *S*<sub>*ij*</sub><sup>*L*</sup> is defined by Rules/SuitabilityLogitExpr as $exp(v_{ij}) \\over {1 + \\exp(v_{ij})}$
 
-*v*<sub>*ij*</sub> is defined by `Rules/SuitabilityExpExpr` as min_elem(MakeDefined(SuitabilityData_ij, -1000000.0), 80.0) which means that undefined SuitabilityData is replaced by a very negative value and very positive values are capped to a maximum of 80 to prevent numeric overflows in the [exponential function](http://en.wikipedia.org/wiki/Exponential_function).
+*v*<sub>*ij*</sub> is defined by Rules/SuitabilityExpExpr as min_elem(MakeDefined(SuitabilityData_ij, -1000000.0), 80.0) which means that undefined SuitabilityData is replaced by a very negative value and very positive values are capped to a maximum of 80 to prevent numeric overflows in the [exponential function](http://en.wikipedia.org/wiki/Exponential_function).
 
 SuitabilityData_ij is defined by _alloc1.txt_ as a linear combination of factor map data.
 
