@@ -1,13 +1,13 @@
 Suitability (aka Transition Potential, Utility, or [[Land Use]] Value) is a combination of factors that express the added value of [[allocating | Allocation]] a resource to a purpose.
 
 In the context of [[Land Use Modelling|Home]]:
-- resources are usually [[Land Units]], often organised as a grid of raster-cells.
-- purposes are usually [[Land Use Types]]
+- resources are usually [[land units|land unit]], often organised as a grid of raster-cells.
+- purposes are usually [[land use types]]
 - the added value is expressed as:
 
 1. ratio (which relates to the use of the pseudonym Transition Potential) or
-2. monetary unit of Yield per [[Land Unit]] or area per unit of duration (say: [EUR*m^-2*year^-1]) or
-3. the capitalized value thereof (say: [EUR*m^-2]).
+2. monetary unit of Yield per [[land unit]] or area per unit of duration (say: EUR*m^-2*year^-1]) or
+3. the capitalized value thereof (say: EUR*m^-2).
 
 - suitability is operationalized as a set of value maps, one for each Land Use Type.
 
