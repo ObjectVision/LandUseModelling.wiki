@@ -18,8 +18,7 @@ thus:
 
 $NE_i(x,R,K) := {SUM(R) \\over SUM(x)} \\times {NP_i(x, K) \\over  NP_i(R, K)}$
 
-Note that if no values are cut off at the raster boundaries, then ∑*C**o**n**v**o**l**u**t**i**o**n*(*v*,*K*) = ∑*v* × ∑*K*, from which follows that
-
-1. the unit of $\\sum\\limits_i NP_i(v, K)$ is equal to the unit of the $\\sum\\limits_i v$ multiplied with the unit of $\\sum\\limits_i K$
-2. the unit of ***NP***<sub>***i***</sub>(***x***,***K***) is equal to the unit of x multiplied with the unit of SUM(K)
-3. the unit of ***NE***<sub>***i***</sub>(***x***,***R***,***K***) is 1.
+Note that if no values are cut off at the raster boundaries, then ∑Convolution(***v***,***K***) = ∑***v*** × ∑***K****, from which follows that:
+   1. the unit of $\\sum\\limits_i NP_i(v, K)$ is equal to the unit of the $\\sum\\limits_i v$ multiplied with the unit of $\\sum\\limits_i K$
+   2. the unit of ***NP***<sub>***i***</sub>(***x***,***K***) is equal to the unit of x multiplied with the unit of SUM(K)
+   3. the unit of ***NE***<sub>***i***</sub>(***x***,***R***,***K***) is 1.
