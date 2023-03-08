@@ -8,7 +8,7 @@ And furthermore
 
 For the rest, all definitions are equal to those for [[Mnl100]].
 
-Split100 most closely resembles the calculation of transition potentials in DynaClue, especially when [Neighbourhood Enrichment](Neighbourhood_Enrichment "wikilink") would be reactivated. The definitions of [Mnl100](Mnl100 "wikilink") and [Linear100](Linear100 "wikilink") more closely reproduce what has been estimated by the logistic regressions on suitability factors and neighbourhood enrichment or potential.
+Split100 most closely resembles the calculation of transition potentials in DynaClue, especially when [[Neighbourhood Enrichment]] would be reactivated. The definitions of [[Mnl100]] and [[Linear100]] more closely reproduce what has been estimated by the logistic regressions on suitability factors and neighbourhood enrichment or potential.
 
 Thus, The resulting Transition Potential *TP*<sub>*ijt*</sub> for allocatable land unit *i*, allocatable land use type *j* and time step *t* is defined as
 - if not *Allow*<sub>*ijt*</sub> then − 5[*EUR*/*m*<sup>2</sup>]
