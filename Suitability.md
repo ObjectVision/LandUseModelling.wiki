@@ -14,7 +14,7 @@ In the context of [[Land Use Modelling|Home]]:
 - physical factors, such as soil type that determine the annual yield of specific production plans.
 - locational factors (usually taken as positive, representing interaction value, although a more physical interpretation related to negative costs of transportation and travel would make sense too).
     - [accessibility](https://github.com/ObjectVision/AccessibilityModelling/wiki) measures
-    - [[neighbourhood enrichment]] or [[neighbourhood potential]] (AKA [[convolution]]).
+    - [[neighbourhood enrichment]] or [neighbourhood potential](https://github.com/ObjectVision/GeoDMS/wiki/Neighbourhood-Potential) (AKA [convolution](https://github.com/ObjectVision/GeoDMS/wiki/Convolution)).
 - transition costs of destruction and reconstruction (usually represted as one time costs, which forces a modeler to think on [[annualisation]] or [[capitalisation]]
 - location specific subsidies and/or taxes
 - spatial planning restrictions (sometimes taken separately in Allow maps).
