@@ -8,11 +8,11 @@ MeanEnrichment of a [[land use type]] and kernel is defined as the sum of the oc
 
 Or mathematically:
 
-$$ \\begin{align} NE_i(x,R,K) &:= {NP_i(x, K) \\over ME_i(x,R,K)} \\\\
+$$ \\begin{align} NE_rc(x,R,K) &:= {NP_rc(x, K) \\over ME_i(x,R,K)} \\\\
 \\\\ ME_i(x,R,K) &:= {{SUM(x) / SUM(R)} \\over NP_i(R, K)} \\\\
 \\end{align} $$
 
-with ***NP***(***v***,***K***) defined as the convolution of *v* using kernel *K*.
+with ***NP<sub>rc</sup>***(***v***,***K***) defined as the convolution of *v* using kernel *K*.
 
 thus:
 
