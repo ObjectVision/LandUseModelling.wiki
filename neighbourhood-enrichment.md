@@ -2,9 +2,9 @@ Neighbourhood Enrichment (aka NE) of *x* in *R* using kernel *K* is defined (in 
 context of (dyna-)[Clue](https://www.environmentalgeography.nl/site/data-models/data/clue-model/))
 as:
 
-[[Neighbourhood Potential]] (the [convolution](convolution "wikilink") of a specific land use type with a specific [kernel](kernel "wikilink") defining a [distance decay](wikipedia:Distance_decay "wikilink")) divided by the MeanEnrichment for that type and kernel (and zero if MeanEnrichment is zero).
+[[Neighbourhood Potential]] (the [convolution](https://github.com/ObjectVision/GeoDMS/wiki/Convolution) of a specific land use type with a specific [kernel](https://github.com/ObjectVision/GeoDMS/wiki/Kernel) defining a [distance decay](https://en.wikipedia.org/wiki/Distance_decay) divided by the MeanEnrichment for that type and kernel (and zero if MeanEnrichment is zero).
 
-MeanEnrichment of a [Land Use Type](Land_Use_Type "wikilink") and [Kernel](Kernel "wikilink") is defined as the sum of the occurrence of a [Land Use Type](Land_Use_Type "wikilink") divided by the sum of the potential to any land use using the same [Kernel](Kernel "wikilink"), AKA the potential potential.
+MeanEnrichment of a [[land use type]] and kernel is defined as the sum of the occurrence of a land use type divided by the sum of the potential to any land use using the same kernel, AKA the potential potential.
 
 Or mathematically:
 
@@ -12,8 +12,7 @@ $$ \\begin{align} NE_i(x,R,K) &:= {NP_i(x, K) \\over ME_i(x,R,K)} \\\\
 \\\\ ME_i(x,R,K) &:= {{SUM(x) / SUM(R)} \\over NP_i(R, K)} \\\\
 \\end{align} $$
 
-with *N**P*(*v*,*K*) defined as the
-[Convolution](Convolution "wikilink") of *v* using kernel *K*.
+with ***NP***(***v***,***K***) defined as the convolution of *v* using kernel *K*.
 
 thus:
 
