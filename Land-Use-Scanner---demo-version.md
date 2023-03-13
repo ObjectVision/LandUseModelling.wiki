@@ -5,3 +5,6 @@ The demo version can be used to study how a land use simulation model can be set
 Full versions of the land use scanner (the source data and model configuration data) are maintained by the [PBL Netherlands Environmental Assessment Agency](http://www.pbl.nl/en).
 
 Furthermore, the [[EUClueScanner]] contains working models for each of the EU Countries. The required source data and model configuration data) are maintained by the [Institute for Environment and Sustainability (IES) of the JRC-Ispra](http://ies.jrc.ec.europa.eu/).
+
+## download
+The LUS demo can be downloaded here.
