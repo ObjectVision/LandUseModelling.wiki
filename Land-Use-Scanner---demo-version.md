@@ -7,4 +7,4 @@ Full versions of the land use scanner (the source data and model configuration d
 Furthermore, the [[EUClueScanner]] contains working models for each of the EU Countries. The required source data and model configuration data) are maintained by the [Institute for Environment and Sustainability (IES) of the JRC-Ispra](http://ies.jrc.ec.europa.eu/).
 
 ## download
-The LUS demo can be downloaded [here](https://github.com/ObjectVision/LandUseModelling).
+The LUS demo can be downloaded [here](https://github.com/ObjectVision/LandUseModelling). Activate the green Code tool, use the url to make a GIT clone or just download the code as zip file and unzip this file in a project folder like: D:\prj\LUS_demo.
