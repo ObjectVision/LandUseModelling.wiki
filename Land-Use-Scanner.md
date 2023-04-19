@@ -22,7 +22,7 @@ This website provides more information on the outline and characteristics of the
 
 ## variants
 Over the decades, many versions of the Land Use Scanner have been developed, such as:
-- [[RSLight2021]]
+- [[RSLight2021]]: used for the [Ruimtelijke verkenningen 2023](https://www.pbl.nl/publicaties/ruimtelijke-verkenning-2023-vier-scenarios-voor-de-inrichting-van-nederland-in-2050), and [Grote opgaven in een beperkte ruimte](https://www.pbl.nl/publicaties/grote-opgaven-in-een-beperkte-ruimte)
 - [[Ruimtescanner XL]] (Dutch) differentiates change decisions/events into the layers:
    1. Land structure and infrastructure
    2. Building and land development
