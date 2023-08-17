@@ -15,22 +15,21 @@ of land use that has the highest suitability, taking into account regional land-
 
 Mathematically the allocation problem can be formulated as:
 
-$\max \sum\limits\_{ij}{X_{ij} S_{ij}}$
+- $\max \sum\limits\_{ij}{X_{ij} S_{ij}}$
 
 
 subject to:
 
-$X_{ij} \\ge 0$ for each $i$ and $j$;  
-$\sum\limits\_{j}{X_{ij}} = 1$ for each $c$;  
-$L_jr \\le \\sum\\limits_{i}{X_{ij}} \\le H_jr$ for each $j$ and $r$ for which claims are specified;  
+- $X_{ij} \\ge 0$ for each $i$ and $j$;  
+- $\sum\limits\_{j}{X_{ij}} = 1$ for each $c$;  
+- $L_jr \\le \\sum\\limits_{i}{X_{ij}} \\le H_jr$ for each $j$ and $r$ for which claims are specified;  
 
 in which:
 
-$X_{ij}$ is the amount of land allocated to cell c to be used for land-use type j;  
-$S_{ij}$ is the suitability of cell $i$ for land-use type $j$;  
-$L_jr$ is the minimum claim for land-use type $j$ in region $r$; and  
-$H_jr$ is the maximum claim for land-use type $j$ in region $r$.
-
+- $X_{ij}$ is the amount of land allocated to cell c to be used for land-use type j;  
+- $S_{ij}$ is the suitability of cell $i$ for land-use type $j$;  
+- $L_jr$ is the minimum claim for land-use type $j$ in region $r$; and  
+- $H_jr$ is the maximum claim for land-use type $j$ in region $r$.
 
 The regions for which the claims are specified may partially overlap, but for each land-use type $j$, a grid cell $i$ can only be related to one pair of minimum and maximum claims. Since all of these constraints relate $X_{ij}$ to one minimum claim, one maximum claim (which cannot be both binding) and one grid cell with a capacity of 1 ha, it follows that if all minimum and maximum claims are integers and that feasible solutions exist, the set of optimal solutions is not empty and lies between basic solutions in which each $X_{ij}$ is either 0 or 1 ha.
 
