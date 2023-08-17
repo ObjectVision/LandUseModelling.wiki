@@ -41,7 +41,7 @@ Continuous [[allocation]] in the context of the GeoDMS is solving the following 
 
 subject to:
 
-- for each claim $j$: $L_j \\le \\sum\\limits_{i}{X_{ij}} \\le H_jr$
+- $L_jr \\le \\sum\\limits_{i}{X_{ij}} \\le H_jr$ for each $j$ and $r$ for which claims are specified;  
     - with $b_j \< 1$ only if $H_jr$ is binding
     - and $b_j \> 1$ only if $L_jr$ is binding
 - and for each land unit $i$: $\\sum\\limits_{j}{X_{ij}} = L_{i}$
