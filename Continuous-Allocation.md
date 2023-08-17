@@ -1,4 +1,4 @@
-# specification
+# problem formulation
 
 *the following text comes from [Koomen & Borsboom-van Beurden (2011)](http://library.oapen.org/handle/20.500.12657/34538)*
 
@@ -33,12 +33,7 @@ all probabilities are below the threshold value. The application of a threshold 
 
 For the visualisation of results, the simulation outcomes are normally aggregated and simplified in such a way that each cell portrays the single dominant category among a number of major categories. This simplification has, however, a substantial influence on the apparent results and may lead to a serious over-representation of some categories and an under-representation of others. To prevent the above-mentioned issues, which are related to the translation and visualisation of the probability-related outcomes, an allocation algorithm was introduced that deals with homogenous cells – see the description of the discrete model in the following paragraphs.
 
-
-***
-
-***
-
-
+# specification
 
 Continuous [[Allocation]] in the context of the GeoDMS is solving the following equation given the [[Suitabilities]] *S*<sub>*i**j*</sub> for each [[Land Use Type]] *j* and [[Land Unit]] *i*: *X*<sub>*ij*</sub> := *a*<sub>*i*</sub>*b*<sub>*j*</sub>*e*<sup>*βS*<sub>*i**j*</sub></sup> subject to
 
