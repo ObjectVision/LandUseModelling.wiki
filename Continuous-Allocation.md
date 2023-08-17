@@ -69,8 +69,8 @@ note that
 
 # shadow price interpretation
 
- − $β^{−1} * ln(a_i)$ can be interpreted as the shadow price of land unit $i$, thus very suitable land units have a high price.
- − $β^{−1} * ln(b_j)$ can be interpreted as the shadow price of Claim $j$: taxation or subsidy of the claimed land may be required to get the allocation not to exceed the maximum claim, nor remain below the minimum claim respectively.
+- $β^{−1}  ln(a_i)$ can be interpreted as the shadow price of land unit $i$, thus very suitable land units have a high price.
+- $β^{−1}  ln(b_j)$ can be interpreted as the shadow price of Claim $j$: taxation or subsidy of the claimed land may be required to get the allocation not to exceed the maximum claim, nor remain below the minimum claim respectively.
 
 # entropy maximization
 
@@ -85,13 +85,13 @@ $βS_{ij} = ln(X_{ij}) − ln(a_i) − ln(b_j)$
 
 # usage
 
-Continuous Allocation (aka probabilistic allocation) is used to find the allocation of land use to land units that fits best to the suitability maps when endogenous interactions are disregarded, but some form of beta dependent entropy is allowed.
+Continuous allocation (aka probabilistic allocation) is used to find the allocation of land use to land units that fit best to the suitability maps when endogenous interactions are disregarded, but some form of beta-dependent entropy is allowed.
 
-Given suitabilities *S*<sub>*ij*</sub> for land unit *i* and land use type *j*, the share of land of unit *i* allocated to type *j* is usually defined by the logit transformation ${\\exp(\\beta S_{ij})}\\over{\\sum\\limits{k}\\exp(\\beta S_{ik})}$.
+Given suitabilities $S_{ij}$ for land unit $i$ and land use type $j$, the share of land of unit $i$ allocated to type $j$ is usually defined by the logit transformation ${\\exp(\\beta S_{ij})}\\over{\\sum\\limits{k}\\exp(\\beta S_{ik})}$.
 
 This solution can be considered as the expected amount of land use for each type when the actual suitabilities are assumed to have a Weibull distributed error term and the land users with the highest suitability always get to use the land unit.
 
-In the GeoDms, continuous allocation can be implemented by using the loop or for_each operator. Earlier version of the Land Use Scanner, applied only continuous allocation. Later versions also included [[Discrete Allocation]].
+In the GeoDms, continuous allocation can be implemented by using the loop or for_each operator. An earlier version of the Land Use Scanner applied only continuous allocation. Later versions also included [[discrete allocation]].
 
 # bibliography
 
