@@ -47,7 +47,7 @@ Continuous [[allocation]] in the context of the GeoDMS is solving the following 
 
 Compare this with [[discrete allocation]].
 
-When *L*<sub>*i*</sub> = 1 for each land unit i, we call this a [[probabilistic allocation]] problem. When *ClaimMin*<sub>*j*</sub> = *ClaimMax*<sub>*j*</sub>, we call this an [[iterative proportional fitting]] problem.
+When *L*<sub>*i*</sub> = 1 for each land unit i, we call this a probabilistic allocation problem. When *ClaimMin*<sub>*j*</sub> = *ClaimMax*<sub>*j*</sub>, we call this an [iterative proportional fitting](https://github.com/ObjectVision/GeoDMS/wiki/Iterative-proportional-fitting) problem.
 
 # corollaries
 
