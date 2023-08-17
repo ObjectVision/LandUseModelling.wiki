@@ -35,56 +35,53 @@ For the visualisation of results, the simulation outcomes are normally aggregate
 
 # specification
 
-Continuous [[allocation]] in the context of the GeoDMS is solving the following equation given the [[suitability]] $S_{ij}$ for each [[land use type]] $j$ and [[land unit]] $i$: 
+Continuous [[allocation]] in the context of the GeoDMS is solving the following equation given the [[suitability]] $S_{ij}$ for each land use type $j$ and [[land unit]] $i$: 
 
 - $X_{ij} := a_i * b_j * e^{S_{ij}}$
 
 subject to:
 
-- $L_jr \\le \\sum\\limits_{i}{X_{ij}} \\le H_jr$ for each $j$ and $r$ for which claims are specified;  
-    - with $b_j \< 1$ only if $H_jr$ is binding
-    - and $b_j \> 1$ only if $L_jr$ is binding
+- $L_{jr} \\le \\sum\\limits_{i}{X_{ij}} \\le H_{jr}$ for each $j$ and $r$ for which claims are specified;  
+    - with $b_j \< 1$ only if $H_{jr}$ is binding
+    - and $b_j \> 1$ only if $L_{jr}$ is binding
 - and for each land unit $i$: $\\sum\\limits_{j}{X_{ij}} = L_{i}$
 
 in which:
 
 - $X_{ij}$ is the amount of land allocated to cell $i$ to be used for land-use type $j$;  
 - $S_{ij}$ is the suitability of cell $i$ for land-use type $j$;  
-- $L_jr$ is the minimum claim for land-use type $j$ in region $r$; and  
-- $H_jr$ is the maximum claim for land-use type $j$ in region $r$.
+- $L_{jr}$ is the minimum claim for land-use type $j$ in region $r$; and  
+- $H_{jr}$ is the maximum claim for land-use type $j$ in region $r$.
 
 Compare this with [[discrete allocation]].
 
-When *L*<sub>*i*</sub> = 1 for each land unit i, we call this a probabilistic allocation problem. When *ClaimMin*<sub>*j*</sub> = *ClaimMax*<sub>*j*</sub>, we call this an [iterative proportional fitting](https://github.com/ObjectVision/GeoDMS/wiki/Iterative-proportional-fitting) problem.
+When $L_i = 1$ for each land unit $i$, we call this a probabilistic allocation problem. When $L_{jr} = H_{jr}$, we call this an [iterative proportional fitting](https://github.com/ObjectVision/GeoDMS/wiki/Iterative-proportional-fitting) problem.
 
 # corollaries
 
 note that
-- from substituting *x*<sub>*i**j*</sub> in the land unit restriction it follows that $a_i = L_i / \\sum\\limits_{j}{b_j e^{\\beta S_{ij}}}$
+- from substituting $X_{ij}$ in the land unit restriction it follows that $a_i = L_i / \\sum\\limits_{j}{b_j e^{\\beta S_{ij}}}$
 - and similarly,
-    - if *ClaimMax*<sub>*j*</sub> is binding then $b_j \~=\~ ClaimMax_{j} / \\sum\\limits_{i}{a_i e^{\\beta S_{ij}}}$
-    - if *ClaimMin*<sub>*j*</sub> is binding then $b_j \~=\~ ClaimMin_{j} / \\sum\\limits_{i}{a_i e^{\\beta S_{ij}}}$
-
-<!-- -->
-
-- ln *X*<sub>*ij*</sub> = ln *a*<sub>*i*</sub> + ln *b*<sub>*j*</sub> + *βS*<sub>*i**j*</sub>
-- *βS*<sub>*ij*</sub> = ln *X*<sub>*ij*</sub> − ln *a*<sub>*i*</sub> − ln *b*<sub>*j*</sub>
+    - if $H_{jr}$ is binding then $b_j = H_{jr} / \\sum\\limits_{i}{a_i e^{\\beta S_{ij}}}$
+    - if $L_{jr}$ is binding then $b_j = L_{jr} / \\sum\\limits_{i}{a_i e^{\\beta S_{ij}}}$
+- $ln(X_{ij}) = ln(a_i) + ln(b_j) + βS_{ij}$
+- $βS_{ij} = ln(X_{ij}) − ln(a_i) − ln(b_j)$
 
 # shadow price interpretation
 
- − *β*<sup>−1</sup>ln *a*<sub>*i*</sub> can be interpreted as the shadow price of land unit i, thus very suitable land units have a high price.
- − *β*<sup>−1</sup>ln *b*<sub>*j*</sub> can be interpreted as the shadow price of Claim j: taxation or subsidy of the claimed land may be required to get the allocation not to exceed the maximum claim, nor remain below the minimum claim respectively.
+ − $β^{−1} * ln(a_i)$ can be interpreted as the shadow price of land unit $i$, thus very suitable land units have a high price.
+ − $β^{−1} * ln(b_j)$ can be interpreted as the shadow price of Claim $j$: taxation or subsidy of the claimed land may be required to get the allocation not to exceed the maximum claim, nor remain below the minimum claim respectively.
 
 # entropy maximization
 
-The solution *X*<sub>*ij*</sub> maximizes the following entropic quantity:
+The solution $X_{ij}$ maximizes the following entropic quantity:
 
 $E := \\sum\\limits_{ij}{X_{ij} (1 + \\beta S_{ij})} - X_{ij} \\ln X_{ij}$ subject to the same restrictions.
 
-This is shown by the fact that ∂*E*/∂*X*<sub>*i**j*</sub> = *βS*<sub>*ij*</sub> − ln *X*<sub>*ij*</sub> and the KKT condition ∂*E*/∂*X*<sub>*ij*</sub> + ln *a*<sub>*i*</sub> + ln *b*<sub>*j*</sub> = 0
+This is shown by the fact that $∂E/∂X_{ij} = βS_{ij} − ln(X_{ij})$ and the KKT condition $∂E/∂X_{ij} + ln(a_i) + ln(b_j) = 0$
 
 implies that
-*βS*<sub>*ij*</sub> = ln *X*<sub>*ij*</sub> − ln *a*<sub>*i*</sub> − *lnb*<sub>*j*</sub>
+$βS_{ij} = ln(X_{ij}) − ln(a_i) − ln(b_j)$
 
 # usage
 
