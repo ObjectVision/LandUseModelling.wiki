@@ -1,6 +1,6 @@
-Discrete allocation is the [[allocation]] of resources (f.e. land units) to a set of categories (f.e. land use categories) based on the suitability of each resources for each category and restrictions on the number of resources that should be allocated to a category.
+Discrete allocation is the [[allocation]] of resources (f.e. land units) to a set of categories (f.e. land use types) based on the suitability of each resource for each category and restrictions on the number of resources that should be allocated to a category.
 
-In the context of the GeoDMS and its applications, it is defined as finding the *X*<sub>*ij*</sub> \>  = 0 for each land unit *i* and land use type *j* that solves the following [[semi assignment problem]] for given suitabilities *S*<sub>*ij*</sub>:
+In the context of the GeoDMS and its applications, it is defined as finding the *X*<sub>*ij*</sub> \>  = 0 for each resource *i* and category *j* that solves the following [[semi assignment problem]] for given suitabilities *S*<sub>*ij*</sub>:
 
 $\max \sum\limits\_{ij}{X\_{ij} S\_{ij}}$ subject to each claim *j*: $ClaimMin_j \\le \\sum\\limits_{i}{X_{ij}} \\le ClaimMax_j$ and for each land unit *i*: $\\sum\\limits_{j}{X_{ij}} = 1$
 
