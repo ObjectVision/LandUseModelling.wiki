@@ -42,6 +42,10 @@ The constraints that are applied in the new discrete allocation model are equal 
 
 *end text from [Koomen & Borsboom-van Beurden (2011)](http://library.oapen.org/handle/20.500.12657/34538)*
 
+## implementation in GeoDMS
+
+In GeoDMS, the [[disc alloc]] function is an operalisation of the algorithm of ([Tokuyama & Nakano, 1995](https://doi.org/10.1137/S0097539792236729)), in combination with xxx from Engelen?? An extended by Maarten Hilferink to incorporate xxx.
+
 ## additional notes
 
 If there are only two land use types, only the difference between the two suitability maps matters, and one can use the [nth element](https://github.com/ObjectVision/GeoDMS/wiki/Nth_element) or [rth element](https://github.com/ObjectVision/GeoDMS/wiki/rth_element) function for the allocation (or use the weighted variants to implement quantitative allocation).
