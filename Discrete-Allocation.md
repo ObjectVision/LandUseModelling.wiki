@@ -1,3 +1,9 @@
+## introduction
+
+Discrete allocation is the [[allocation]] of resources (f.e. land units) to a set of categories (f.e. land use types) based on the suitability of each resource for each category and restrictions on the number of resources that should be allocated to a category.
+
+## algorithm
+
 The algorithm finds the optimal allocation of land use for the given specified demand and suitability definition. This new approach is referred to as the discrete model as it uses a discrete description of land use per cell: each cell is assigned only one type of land use from the total range of possible land-use types. Nowadays, the Land Use Scanner model has a flexible structure that allows for the selection of five different resolutions, ranging from 100 to 10,000 m, as well as the choice of using the discrete or continuous model, thus providing a total of 10 basic model variations. The discrete allocation model allocates equal units of land (cells) to those types
 of land use that has the highest suitability, taking into account regional land-use demand. This discrete allocation problem is solved through a form of linear programming, the solution of which is considered optimal when the sum of all suitability values corresponding to the allocated land use is maximal. The allocation is subject to the following constraints:
 
@@ -37,6 +43,7 @@ The constraints that are applied in the new discrete allocation model are equal 
 
 
 
+***
 
 
 
@@ -45,7 +52,8 @@ The constraints that are applied in the new discrete allocation model are equal 
 
 
 
-Discrete allocation is the [[allocation]] of resources (f.e. land units) to a set of categories (f.e. land use types) based on the suitability of each resource for each category and restrictions on the number of resources that should be allocated to a category.
+
+
 
 In the context of the GeoDMS and its applications, it is defined as finding the $X_{ij} \\ge 0$ for each resource *i* and category *j* that solves the following [[semi assignment problem]] for given suitabilities $S_{ij}$ :
 
