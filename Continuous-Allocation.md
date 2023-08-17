@@ -77,7 +77,7 @@ note that
 
 The solution $X_{ij}$ maximizes the following entropic quantity:
 
-$E := \\sum\\limits_{ij}{X_{ij} (1 + \\beta S_{ij})} - X_{ij} \\ln X_{ij}$ subject to the same restrictions.
+$E := \\sum\\limits_{ij}{X_{ij} (1 + \\beta S_{ij})} - X_{ij} \\ln(X_{ij})$ subject to the same restrictions.
 
 This is shown by the fact that ${∂E \\over ∂X_{ij}} = βS_{ij} − ln(X_{ij})$ and the KKT condition ${∂E \\over ∂X_{ij}} + ln(a_i) + ln(b_j) = 0$
 
