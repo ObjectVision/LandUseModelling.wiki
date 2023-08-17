@@ -37,14 +37,21 @@ For the visualisation of results, the simulation outcomes are normally aggregate
 
 Continuous [[allocation]] in the context of the GeoDMS is solving the following equation given the [[suitability]] $S_{ij}$ for each [[land use type]] $j$ and [[land unit]] $i$: 
 
-- $X_{ij} := a_i * b_j * e^{βS_{ij}} 
+- $X_{ij} := a_i * b_j * e^{S_{ij}}$
 
 subject to:
 
-- for each claim $j$: $L_j \\le \\sum\\limits_{i}{X_{ij}} \\le H_j$
-    - with $b_j \< 1$ only if ClaimMax is binding
-    - and $b_j \> 1$ only if ClaimMin is binding
+- for each claim $j$: $L_j \\le \\sum\\limits_{i}{X_{ij}} \\le H_jr$
+    - with $b_j \< 1$ only if $H_jr$ is binding
+    - and $b_j \> 1$ only if $L_jr$ is binding
 - and for each land unit $i$: $\\sum\\limits_{j}{X_{ij}} = L_{i}$
+
+in which:
+
+- $X_{ij}$ is the amount of land allocated to cell $i$ to be used for land-use type $j$;  
+- $S_{ij}$ is the suitability of cell $i$ for land-use type $j$;  
+- $L_jr$ is the minimum claim for land-use type $j$ in region $r$; and  
+- $H_jr$ is the maximum claim for land-use type $j$ in region $r$.
 
 Compare this with [[discrete allocation]].
 
