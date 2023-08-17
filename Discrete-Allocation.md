@@ -4,6 +4,8 @@ Discrete allocation is the [[allocation]] of resources (f.e. land units) to a se
 
 ## algorithm
 
+`text from Koomen, E., & Borsboom-van Beurden, J. (Eds.). (2011). Land-use modelling in planning practice. Heidelberg: Springer.`
+
 The algorithm finds the optimal allocation of land use for the given specified demand and suitability definition. This new approach is referred to as the discrete model as it uses a discrete description of land use per cell: each cell is assigned only one type of land use from the total range of possible land-use types. Nowadays, the Land Use Scanner model has a flexible structure that allows for the selection of five different resolutions, ranging from 100 to 10,000 m, as well as the choice of using the discrete or continuous model, thus providing a total of 10 basic model variations. The discrete allocation model allocates equal units of land (cells) to those types
 of land use that has the highest suitability, taking into account regional land-use demand. This discrete allocation problem is solved through a form of linear programming, the solution of which is considered optimal when the sum of all suitability values corresponding to the allocated land use is maximal. The allocation is subject to the following constraints:
 
