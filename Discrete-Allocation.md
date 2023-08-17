@@ -44,7 +44,7 @@ The constraints that are applied in the new discrete allocation model are equal 
 
 ## implementation in GeoDMS
 
-In GeoDMS, the [discrete alloc](https://github.com/ObjectVision/GeoDMS/wiki/Function-discrete-alloc) function is an operalisation of the algorithm of ([Tokuyama & Nakano, 1995](https://doi.org/10.1137/S0097539792236729)), in combination with xxx from Engelen?? An extended by Maarten Hilferink to incorporate xxx.
+In GeoDMS, the [discrete alloc](https://github.com/ObjectVision/GeoDMS/wiki/Function-discrete-alloc) function is implemented according to the scaling ideas described in ([Tokuyama & Nakano, 1995](https://doi.org/10.1137/S0097539792236729)), where degenerated cases have been handled by virtual perturbation as described in ([Edelsbrunner & Mücke, 1990](https://arxiv.org/abs/math/9410209)) with perturbation $S_{ij}\left(\epsilon\right) := S_{ij} + \epsilon \cdot i \cdot j $, as described under "SMALL PERTURBATIONS" in [DiscrAlloc.cpp](https://github.com/ObjectVision/GeoDMS/blob/main/geo/dll/src/DiscrAlloc.cpp).
 
 ## additional notes
 
