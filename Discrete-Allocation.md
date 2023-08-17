@@ -4,7 +4,7 @@ Discrete allocation is the [[allocation]] of resources (f.e. land units) to a se
 
 ## algorithm
 
-text from [Koomen & Borsboom-van Beurden (2011)](http://library.oapen.org/handle/20.500.12657/34538)
+*text from [Koomen & Borsboom-van Beurden (2011)](http://library.oapen.org/handle/20.500.12657/34538)*
 
 The algorithm finds the optimal allocation of land use for the given specified demand and suitability definition. This new approach is referred to as the discrete model as it uses a discrete description of land use per cell: each cell is assigned only one type of land use from the total range of possible land-use types. Nowadays, the Land Use Scanner model has a flexible structure that allows for the selection of five different resolutions, ranging from 100 to 10,000 m, as well as the choice of using the discrete or continuous model, thus providing a total of 10 basic model variations. The discrete allocation model allocates equal units of land (cells) to those types
 of land use that has the highest suitability, taking into account regional land-use demand. This discrete allocation problem is solved through a form of linear programming, the solution of which is considered optimal when the sum of all suitability values corresponding to the allocated land use is maximal. The allocation is subject to the following constraints:
@@ -40,7 +40,7 @@ sample. After each optimisation, the sample is enlarged and the shadow prices in
 
 The constraints that are applied in the new discrete allocation model are equal to the demand and supply balancing factors applied in the original, continuous version of the model. In fact, all the extensions to the original continuous model related to the fixed location of certain land-use types, the use of regional claims, the incorporation of minimum/maximum claims, and the monetary scaling of the suitability maps also apply to the discrete model. Similar to the original model, the applied optimisation algorithm of the discrete model aims to find shadow prices for the regional demand constraints that increase or decrease the suitability values, such that the allocation based on the adjusted suitability values corresponds to the regional claims. The main difference between the discrete model from the continuous model is that each cell only has one land-use type allocated; meaning that for each land-use type the share of allocated land is zero or one. From a theoretical perspective, the models are, however, equivalent if the scaling parameter that defines the importance of the suitability values becomes infinitely large. In that case the continuous model would also strictly follow the suitability definition in the allocation and would produce homogenous cells. This procedure is, however, theoretical and cannot be applied in the calculations due to computational limitations. A more extensive discussion of the two available algorithms and an assessment of their performance is described in a separate report on calibration ([Loonen & Koomen, 2009](https://hdl.handle.net/1871/32619)).
 
-end text from [Koomen & Borsboom-van Beurden (2011)](http://library.oapen.org/handle/20.500.12657/34538)
+*end text from [Koomen & Borsboom-van Beurden (2011)](http://library.oapen.org/handle/20.500.12657/34538)*
 
 ## additional notes
 
