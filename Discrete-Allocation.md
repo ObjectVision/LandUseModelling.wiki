@@ -6,7 +6,7 @@ $\max \sum\limits\_{ij}{X\_{ij} S\_{ij}}$ subject to each claim *j*: $ClaimMin_j
 
 Thus *X*<sub>*ij*</sub> represents whether land unit i is allocated to land use type j and only one single allocation per land unit is allowed.
 
-
+If there are only two land use types, only the difference between the two suitability maps matters, and one can use the [nth element](https://github.com/ObjectVision/GeoDMS/wiki/Nth_element) or [rth element](https://github.com/ObjectVision/GeoDMS/wiki/rth_element) function for the allocation (or use the weighted variants to implement quantitative allocation).
 
 Discrete allocation can also be used to aggregate a discrete map (aka [Downsampling](http://en.wikipedia.org/wiki/Downsampling)) to larger zones or raster-cells while keeping the total area's constant or within bounds by using the amount of each land use type in or near an aggregate unit as suitability for that type and the total areas as claims (rounded down as minimum claim and rounded up as maximum claim). 
 
