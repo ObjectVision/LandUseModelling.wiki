@@ -40,27 +40,9 @@ sample. After each optimisation, the sample is enlarged and the shadow prices in
 
 The constraints that are applied in the new discrete allocation model are equal to the demand and supply balancing factors applied in the original, continuous version of the model. In fact, all the extensions to the original continuous model related to the fixed location of certain land-use types, the use of regional claims, the incorporation of minimum/maximum claims, and the monetary scaling of the suitability maps also apply to the discrete model. Similar to the original model, the applied optimisation algorithm of the discrete model aims to find shadow prices for the regional demand constraints that increase or decrease the suitability values, such that the allocation based on the adjusted suitability values corresponds to the regional claims. The main difference between the discrete model from the continuous model is that each cell only has one land-use type allocated; meaning that for each land-use type the share of allocated land is zero or one. From a theoretical perspective, the models are, however, equivalent if the scaling parameter that defines the importance of the suitability values becomes infinitely large. In that case the continuous model would also strictly follow the suitability definition in the allocation and would produce homogenous cells. This procedure is, however, theoretical and cannot be applied in the calculations due to computational limitations. A more extensive discussion of the two available algorithms and an assessment of their performance is described in a separate report on calibration ([Loonen & Koomen, 2009](https://hdl.handle.net/1871/32619)).
 
+end text from [Koomen & Borsboom-van Beurden (2011)](http://library.oapen.org/handle/20.500.12657/34538)
 
-
-
-
-***
-
-
-
-
-
-
-
-
-
-
-
-In the context of the GeoDMS and its applications, it is defined as finding the $X_{ij} \\ge 0$ for each resource *i* and category *j* that solves the following [[semi assignment problem]] for given suitabilities $S_{ij}$ :
-
-$\max \sum\limits\_{ij}{X_{ij} S_{ij}}$ subject to each claim *j*: $ClaimMin_j \\le \\sum\\limits_{i}{X_{ij}} \\le ClaimMax_j$ and for each land unit *i*: $\\sum\\limits_{j}{X_{ij}} = 1$
-
-Thus *X*<sub>*ij*</sub> represents whether land unit i is allocated to land use type j and only one single allocation per land unit is allowed.
+## additional notes
 
 If there are only two land use types, only the difference between the two suitability maps matters, and one can use the [nth element](https://github.com/ObjectVision/GeoDMS/wiki/Nth_element) or [rth element](https://github.com/ObjectVision/GeoDMS/wiki/rth_element) function for the allocation (or use the weighted variants to implement quantitative allocation).
 
