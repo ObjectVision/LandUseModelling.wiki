@@ -50,8 +50,9 @@ in which:
 
 - $X_{ij}$ is the amount of land allocated to cell $i$ to be used for land-use type $j$;  
 - $S_{ij}$ is the suitability of cell $i$ for land-use type $j$;  
-- $L_{jr}$ is the minimum claim for land-use type $j$ in region $r$; and  
-- $H_{jr}$ is the maximum claim for land-use type $j$ in region $r$.
+- $L_{jr}$ is the minimum claim for land-use type $j$ in region $r$;  
+- $H_{jr}$ is the maximum claim for land-use type $j$ in region $r$; and
+- $L_i$ is ?? for cell $i$
 
 Compare this with [[discrete allocation]].
 
