@@ -35,7 +35,7 @@ For the visualisation of results, the simulation outcomes are normally aggregate
 
 # specification
 
-Continuous [[Allocation]] in the context of the GeoDMS is solving the following equation given the [[Suitabilities]] *S*<sub>*i**j*</sub> for each [[Land Use Type]] *j* and [[Land Unit]] *i*: *X*<sub>*ij*</sub> := *a*<sub>*i*</sub>*b*<sub>*j*</sub>*e*<sup>*βS*<sub>*i**j*</sub></sup> subject to
+Continuous [[allocation]] in the context of the GeoDMS is solving the following equation given the [[suitability]] *S*<sub>*i**j*</sub> for each [[land use type]] *j* and [[land unit]] *i*: *X*<sub>*ij*</sub> := *a*<sub>*i*</sub>*b*<sub>*j*</sub>*e*<sup>*βS*<sub>*i**j*</sub></sup> subject to
 
 - for each claim j: $ClaimMin_j \\le \\sum\\limits_{i}{X_{ij}} \\le ClaimMax_j$
     - with *b*<sub>*j*</sub> \< 1 only if ClaimMax is binding
@@ -45,9 +45,9 @@ Continuous [[Allocation]] in the context of the GeoDMS is solving the following 
 
 - and for each land unit i: $\\sum\\limits_{j}{X_{ij}} = L_{i}$
 
-Compare this with [[Discrete Allocation]].
+Compare this with [[discrete allocation]].
 
-When *L*<sub>*i*</sub> = 1 for each land unit i, we call this a [[Probabilistic Allocation]] problem. When *ClaimMin*<sub>*j*</sub> = *ClaimMax*<sub>*j*</sub>, we call this an [[iterative proportional fitting]] problem.
+When *L*<sub>*i*</sub> = 1 for each land unit i, we call this a [[probabilistic allocation]] problem. When *ClaimMin*<sub>*j*</sub> = *ClaimMax*<sub>*j*</sub>, we call this an [[iterative proportional fitting]] problem.
 
 # corollaries
 
