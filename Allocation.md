@@ -1,6 +1,6 @@
-[[Land Use]] allocation is the process of the assignment of land resources to various usage purposes. Land-use allocation is the primary driver of [[land use change]].
+[[Land use]] allocation is the process of the assignment of land resources to various usage purposes. Land-use allocation is the primary driver of [[land use change]].
 
-- The allocation is [[discrete|Discrete Allocation]] when each [[unit of land|Land Unit]] is allocated to only one out of a limited set of [[Land Use Types]].
+- The allocation is [[discrete|Discrete Allocation]] when each [[unit of land|land unit]] is allocated to only one out of a limited set of [[land use types]].
 - The allocation is [[continuous|Continuous Allocation]] when each unit of land can have any non-negative amount of land use for each type up to a fixed total.
 
 If the intensity of land use is spatially variant and/or different land use types don't exclude each other (multi-functional land use and/or land functions are (partially) abandoned), one needs quantitative allocation.
