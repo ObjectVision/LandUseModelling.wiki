@@ -44,7 +44,7 @@ The constraints that are applied in the new discrete allocation model are equal 
 
 ## implementation in GeoDMS
 
-In GeoDMS, the [[disc alloc]] function is an operalisation of the algorithm of ([Tokuyama & Nakano, 1995](https://doi.org/10.1137/S0097539792236729)), in combination with xxx from Engelen?? An extended by Maarten Hilferink to incorporate xxx.
+In GeoDMS, the [discrete alloc](https://github.com/ObjectVision/GeoDMS/wiki/Function-discrete-alloc) function is an operalisation of the algorithm of ([Tokuyama & Nakano, 1995](https://doi.org/10.1137/S0097539792236729)), in combination with xxx from Engelen?? An extended by Maarten Hilferink to incorporate xxx.
 
 ## additional notes
 
@@ -54,7 +54,6 @@ Discrete allocation can also be used to aggregate a discrete map (aka [Downsampl
 
 When applied iteratively and by incorporation of dynamic neighbourhood enrichment, one can simulate land-use change caused by natural processes while minimum demands and/or maximum land-use restrictions (as specified by the claims) are maintained. When applied iteratively with feedback from future (neighbourhood-dependent) yields on the current suitability, one can model a time-consistent market equilibrium.
 
-In the GeoDms, discrete allocation can be done with the function: [discrete alloc](https://github.com/ObjectVision/GeoDMS/wiki/Function-discrete-alloc).
 
 ## applications
 
