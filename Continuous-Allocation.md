@@ -88,10 +88,6 @@ This solution can be considered as the expected amount of land use for each type
 
 In the GeoDms, continuous allocation can be implemented by using the loop or for_each operator. Earlier version of the Land Use Scanner, applied only continuous allocation. Later versions also included [[Discrete Allocation]].
 
-# link(s)
-
-- The [Land Use Scanner: An integrated GIS based model for long term projections of land use in urban and rural areas, M. Hilferink, P. Rietveld](http://www.objectvision.nl/media/GeoDMS/doc/Land%20Use%20Scanner.pdf)
-
 # bibliography
 
 - Borsboom-van Beurden, J. A. M., Boersma, W. T., Bouwman, A. A., Crommentuijn, L. E. M., Dekkers, J. E. C., & Koomen, E. (2005). Ruimtelijke Beelden. Visualisatie van een veranderd Nederland in 2030. RIVM rapport 550016003.
