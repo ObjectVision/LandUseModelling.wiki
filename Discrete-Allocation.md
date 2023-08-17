@@ -16,7 +16,7 @@ In the GeoDms, discrete allocation can be done with the function: [discrete allo
 
 ## applications
 
-### LandUseScanner
+### [[Land Use Scanner]]
 
 
 ### LUISA
