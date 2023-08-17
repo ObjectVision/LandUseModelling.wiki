@@ -26,7 +26,7 @@ subject to:
 
 in which:
 
-- $X_{ij}$ is the amount of land allocated to cell c to be used for land-use type j;  
+- $X_{ij}$ is the amount of land allocated to cell $i$ to be used for land-use type $j$;  
 - $S_{ij}$ is the suitability of cell $i$ for land-use type $j$;  
 - $L_jr$ is the minimum claim for land-use type $j$ in region $r$; and  
 - $H_jr$ is the maximum claim for land-use type $j$ in region $r$.
