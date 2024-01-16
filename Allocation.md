@@ -5,7 +5,7 @@
 
 If the intensity of land use is spatially variant and/or different land use types don't exclude each other (multi-functional land use and/or land functions are (partially) abandoned), one needs quantitative allocation.
 
-Both allocations require a [[suitability]] for each allocation alternative (thus, for each [[land use type | land use types]] there is a map that assigns a [[suitability]] to each land unit.
+Both allocations require a [[suitability]] for each allocation alternative (thus, for each [[land use type | land use types]], there is a map that assigns a [[suitability]] to each land unit.
 
 Furthermore, one can define restrictions per land use type on the total amount of allocated land.
 
