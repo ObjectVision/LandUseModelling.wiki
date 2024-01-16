@@ -1,10 +1,11 @@
-There are many applications that make use of the concepts of land use modelling, such as:
+Many applications make use of the concepts of land use modelling, such as:
 - [[Land Use Scanner]]
    - [[RSlight2021]]
    - [[RuimteScanner L|Ruimtescanner L in formules]]
    - [[Ruimtescanner XL]]
      - [[Ruimtescanner XL in formules]]
    - [[Transformation Potential II]]
+   - [[RSopen]]
 - [[LUISA]]
    - LUISA-BEES
    - LUISA Africa
