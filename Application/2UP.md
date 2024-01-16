@@ -1,5 +1,4 @@
-The 2Up model is a spatially explicit global urbanisation and population
-growth model.
+The 2Up model is a spatially explicit global urbanisation and population growth model.
 
 # indices
 
@@ -17,23 +16,16 @@ Static variables
 
 Dynamic variables
 
--   $\\sideset{^t}{_i}S$: Suitability, a function or combination of
-    spatially explicit suitability factors
--   $\\sideset{^t}{^c}P$: Projected population, source: SSP database -
-    Institute of Applied Systems Analysis (IIASA) -
-    [1](https://tntcat.iiasa.ac.at/SspDb)
--   $\\sideset{^t}{^c}D$: Hyde population density index, source: History
-    Database of the Global Environment - Klein Goldewijk, Dr. ir. C.G.M.
-    (Utrecht University) (2017): Anthropogenic land-use estimates for
-    the Holocene; HYDE 3.2. DANS.
-    [2](https://doi.org/10.17026/dans-25g-gez3)
+-   $\\sideset{^t}{_i}S$: Suitability, a function or combination of spatially explicit suitability factors
+-   $\\sideset{^t}{^c}P$: Projected population, source: SSP database - Institute of Applied Systems Analysis (IIASA) - [1](https://tntcat.iiasa.ac.at/SspDb)
+-   $\\sideset{^t}{^c}D$: Hyde population density index, source: History Database of the Global Environment - Klein Goldewijk, Dr. ir. C.G.M.
+    (Utrecht University) (2017): Anthropogenic land-use estimates for the Holocene; HYDE 3.2. DANS. [2](https://doi.org/10.17026/dans-25g-gez3)
 -   $\\sideset{^t}{^c}C$: Urban Claim
 
 Urban Claim
 
 -   $\\sideset{^t}{^c}U := \\sideset{^{2010}}{^c}U \\cdot {\\sideset{^t}{^c}P \\over \\sideset{^{2010}}{^c}P} \\cdot {\\sideset{^{2010}}{^c}D \\over \\sideset{^t}{^c}D}$
--   $\\sideset{^t}{^c}C := \\min(\\sideset{^t}{^c}U, \\sum\\limits_i{A_i \\cdot I^i_c})$
-    Claim is U, but no more than the available land
+-   $\\sideset{^t}{^c}C := \\min(\\sideset{^t}{^c}U, \\sum\\limits_i{A_i \\cdot I^i_c})$ Claim is U, but no more than the available land
 
 Urban Spatial Allocation
 
