@@ -11,11 +11,11 @@ In the context of [[Land Use Modelling|Home]]:
 
 ## common factors
 
-- physical factors, such as soil type that determine the annual yield of specific production plans.
-- locational factors (usually taken as positive, representing interaction value, although a more physical interpretation related to negative costs of transportation and travel would make sense too).
+- physical factors, such as soil type, determine specific production plans' annual yield.
+- locational factors (usually taken as positive, representing interaction value, although a more physical interpretation related to negative costs of transportation and travel would make sense, too).
     - [accessibility](https://github.com/ObjectVision/AccessibilityModelling/wiki) measures
     - [[neighbourhood enrichment]] or [neighbourhood potential](https://github.com/ObjectVision/GeoDMS/wiki/Neighbourhood-Potential) (AKA [convolution](https://github.com/ObjectVision/GeoDMS/wiki/Convolution)).
-- transition costs of destruction and reconstruction (usually represted as one time costs, which forces a modeler to think on [annualisation](https://en.wikipedia.org/wiki/Rate_of_return) or [capitalisation](https://www.investopedia.com/terms/c/capitalization.asp))
-- location specific subsidies and/or taxes
+- transition costs of destruction and reconstruction (usually represented as one-time costs, which forces a modeller to think on [annualisation](https://en.wikipedia.org/wiki/Rate_of_return) or [capitalisation](https://www.investopedia.com/terms/c/capitalization.asp))
+- location-specific subsidies and/or taxes
 - spatial planning restrictions (sometimes taken separately in _Allow maps_).
-- physical restrictions on transition (which are sometimes time dependent).
+- physical restrictions on transition (which are sometimes time-dependent).
