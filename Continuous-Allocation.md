@@ -8,15 +8,15 @@ The original, continuous model employs a logit-type approach derived from discre
 
 The utility of a location can be interpreted as its suitability for a certain use. This suitability is a combination of positive and negative factors that approximate benefits and costs. The higher the utility or suitability for a land-use type, the higher the probability that the cell will be used. Potential users assess suitability and can also be interpreted as a bid price. After all, the user deriving the highest benefit from a location will offer the highest price. Furthermore, the model is constrained by two conditions: the overall demand for each land-use function and the amount of available land. By imposing these conditions, a doubly constrained logit model is established in which the expected amount of land in cell $i$ that will be used for land-use type $j$ is essentially described by the formula:
 
-- $M_{ij} = a_j ∗ b_i ∗ e^{\beta \cdot S_{ij}}$
+- $M_{ij} = a_j \cdot b_i \cdot e^{\beta \cdot S_{ij}}$
 
 in which:
 
 - $M_{ij}$ is the amount of land in cell $i$ expected to be used for land-use type $j$;
 - $a_j$ is the demand balancing factor (condition 1) that ensures that the total amount of allocated land for land-use type $j$ equals the sector-specific claim;
 - $b_i$ is the supply balancing factor (condition 2) that ensures that the total amount of allocated land in cell $i$ does not exceed the amount of land that is available for that particular cell;
-- $\beta$ is the monetary unit scale factor of suitability. Also known as the inverse of the temperature of the system.
-- $S_{ij}$ is the suitability of cell $i$ for land-use type $j$ based on its physical properties, operative policies and neighbourhood relations. The importance of the suitability value can be set by adjusting the scaling parameter $\beta$.
+- $\beta$ is the monetary scaling factor of suitability. Also known as the inverse of the temperature of the system.
+- $S_{ij}$ is the suitability of cell $i$ for land-use type $j$ based on its physical properties, operative policies and neighbourhood relations. The importance of the suitability value can be set by adjusting the scaling factor $\beta$.
 
 The appropriate $a_j$ values that meet the demand of all land-use types are found in an iterative process, as is also discussed by ([Dekkers & Koomen, 2007](https://doi.org/10.1007/978-1-4020-5648-2_20)). This iterative approach simulates, in fact, a bidding process between competing land users (or, more precisely, land-use classes). Each use will try to satisfy its total demand but may be outbid by another category that derives higher benefits from the land. Thus, it can be said that the model, in a simplified way, mimics the land market. Governmental spatial planning policies restricting the free functioning of the Dutch land market can be included in this process when they are interpreted as either taxes or subsidies that cause an increase or decrease of the local suitability values, respectively. In fact, the simulation process sort of produces shadow prices of land in the cells. This is discussed in more detail in the literature ([Koomen & Buurman, 2002](https://spinlab.vu.nl/wp-content/uploads/2016/09/ECONTHEORY_AGILE2002.pdf)).
 
