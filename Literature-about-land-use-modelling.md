@@ -12,7 +12,7 @@ Some articles mentioning land use models using the GeoDMS.
 
 
 ## Full list of land use scanner documentation
-[Koomen, E., Rijken, B. & Claassens, J., RuimteScanner 2.0](https://hdl.handle.net/1871.1/3dae7a13-f21a-4801-a0d2-091caf23cc69)
+[Koomen, E., Rijken, B., & Claassens, J. (2024). RuimteScanner 2.0: Systeembeschrijving van een exploratief ruimtelijk allocatiemodel voor actoren, objecten en grondgebruik. Spinlab Research Memorandum; SL-24, Vrije Universiteit Amsterdam, Amsterdam, 2024.](https://doi.org/10.13140/RG.2.2.30442.29129)
 
 [Claassens, J., Hilferink, M. T. A., Rijken, B. C., & Koomen, E., The financial feasibility of residential development options in the existing city. Spinlab Research Memorandum; SL-15, Vrije Universiteit Amsterdam, Amsterdam, 2019.](https://research.vu.nl/en/publications/the-financial-feasibility-of-residential-development-options-in-t)
 
