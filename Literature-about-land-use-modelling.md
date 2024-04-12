@@ -10,7 +10,7 @@ Some articles mentioning land use models using the GeoDMS.
 | [[Images/NGS242.jpg]]                                                    | *Ruimtescanner, Nederlandse Geografische Studies, NGS 242, Nederlandse Geografische Studies.*                                                                                                                                                                                                                                                                                                                                                                                         |
 | [[Images/200px-NL_Nater_-_Ruimtescanner.png]] | Nederland Later, Tweede Duurzaamheidsverkenning, deel Fysieke leefomgeving Nederland, PBL, 2007 <https://www.pbl.nl/publicaties/Duurzaamheidsverkenning2Nederlandlater>                                                                                                                                                                                                                                                                                                               |
 | | [RuimteScanner 2.0: Systeembeschrijving van een exploratief ruimtelijk allocatiemodel voor actoren, objecten en grondgebruik, 2024](https://doi.org/10.13140/RG.2.2.30442.29129) |
-|
+
 
 
 ## Full list of land use scanner documentation
