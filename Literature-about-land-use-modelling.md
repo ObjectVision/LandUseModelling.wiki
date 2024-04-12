@@ -1,5 +1,5 @@
 
-## Full list of Land Use Scanner publications
+## Full list of Land Use Scanner related publications
 [Koomen, E., Rijken, B., & Claassens, J. (2024). RuimteScanner 2.0: Systeembeschrijving van een exploratief ruimtelijk allocatiemodel voor actoren, objecten en grondgebruik. Spinlab Research Memorandum; SL-24, Vrije Universiteit Amsterdam, Amsterdam, 2024.](https://doi.org/10.13140/RG.2.2.30442.29129)
 
 [Koomen, E., & Claassens, J. (2022). Ruimte voor werken: Trends en mogelijke ontwikkelingen in ruimtebeslag werken, Spinlab Research Memorandum; SL-20, Vrije Universiteit Amsterdam, Amsterdam, 2022.](https://hdl.handle.net/1871.1/c8d9e98a-42b0-4e91-820b-6b2ff2ad9bc2)
