@@ -16,6 +16,12 @@ Some articles mentioning land use models using the GeoDMS.
 ## Full list of land use scanner documentation
 [Koomen, E., Rijken, B., & Claassens, J. (2024). RuimteScanner 2.0: Systeembeschrijving van een exploratief ruimtelijk allocatiemodel voor actoren, objecten en grondgebruik. Spinlab Research Memorandum; SL-24, Vrije Universiteit Amsterdam, Amsterdam, 2024.](https://doi.org/10.13140/RG.2.2.30442.29129)
 
+[Koomen, E., & Claassens, J. (2022). Ruimte voor werken: Trends en mogelijke ontwikkelingen in ruimtebeslag werken, Spinlab Research Memorandum; SL-20, Vrije Universiteit Amsterdam, Amsterdam, 2022.](https://hdl.handle.net/1871.1/c8d9e98a-42b0-4e91-820b-6b2ff2ad9bc2)
+
+[Koomen, E., Osse, D., & Claassens, J. (2021). De transformatie van werklocaties in Zuid-Holland. SPINlab Research Memorandum; SL-17, Vrije Universiteit Amsterdam.](https://hdl.handle.net/1871.1/282a579d-cf4e-4dc4-a9cb-55678b7e698c)
+
+[Koomen, E., Claassens, J., & König, Y. (2021). Ruimte voor recreatie; trends en mogelijke ontwikkelingen in ruimtebeslag verblijfsrecreatie. SPINlab Research Memorandum; SL-18. Vrije Universiteit.](https://hdl.handle.net/1871.1/59c2afcf-886a-4104-b03e-bf934f886ecb)
+
 [Claassens, J., Hilferink, M. T. A., Rijken, B. C., & Koomen, E., The financial feasibility of residential development options in the existing city. Spinlab Research Memorandum; SL-15, Vrije Universiteit Amsterdam, Amsterdam, 2019.](https://research.vu.nl/en/publications/the-financial-feasibility-of-residential-development-options-in-t)
 
 [Claassens, J., & Koomen, E., Constructing high-resolution housing price indices for the Netherlands: Spinlab Research Memorandum SL-14. Vrije Universiteit Amsterdam, Amsterdam, 2017.](https://research.vu.nl/en/publications/constructing-high-resolution-housing-price-indices-for-the-nether)
