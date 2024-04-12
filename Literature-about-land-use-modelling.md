@@ -71,6 +71,8 @@ Remarks: Click [here](https://github.com/ObjectVision/LandUseModelling/wp-conten
 
 [Loonen, W., Koomen, E., Kuijpers-Linde, M., Calibrating and validating the Land Use Scanner algorithms, in: paper presented at the 15TH European Colloquium on Theoretical and Quantitative Geography, ECTQG 2007, Montreux, Switzerland, 7-11 September, 2007.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Cali_Vali_LUS_ECTQG07.pdf)
 
+[Milieu en Natuur Planbureau (2007) Nederland Later: Tweede Duurzaamheidsverkenning, deel Fysieke leefomgeving Nederland](https://www.pbl.nl/sites/default/files/downloads/500127001_met_kaft.pdf)
+
 Loonen, W., Koomen, E., Verburg, P., Kuijpers-Linde, M., Land Use MOdeling System (LUMOS): A Toolbox for Land Use Modeling. Definitiestudie, Spinlab Research Memorandum SL-03, Amsterdam, 2006.
 
 [Dekkers, J.E.C., Koomen, E., De rol van sectorale inputmodellen in ruimtegebruiksimulatie: Onderzoek naar de modellenketen voor de LUMOS toolbox, Spinlab Research Memorandum SL-05, Amsterdam, 2006.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Dekkers_Koomen_Sectorale_inputmodellen_LUMOS_toolbox.pdf)
