@@ -1,6 +1,6 @@
 ## introduction
 
-Discrete allocation is the [[allocation]] of resources (e.g. land units) to a set of categories (e.g. land use types) based on the suitability of each resource for each category and restrictions on the number of resources that should be allocated to a category.
+Discrete allocation is the [[allocation]] of resources (e.g. land units) to a set of categories (e.g. land use types) based on the suitability of each resource for each category and restrictions on the number of resources that should be allocated to a category. Discussed here is the allocation that maximizes total suitability by offsetting relative suitability differences, this is in contrast with step-by-step allocation where a strict order of land use categories or allocation priorities is defined, or a sorted allocation according to transition potentials that operates as a greedy highest values first allocation that don't take alternatives and their opportunity costs into account.
 
 ## problem formulation
 
