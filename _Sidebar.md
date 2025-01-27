@@ -1,11 +1,10 @@
 ![](https://github.com/ObjectVision/GeoDMS/wiki/images/logo_ov.png)
 
 [[Land use modelling|Home]]
-- [[Theory of land use modelling]]
-  * [[Allocation]]
-    - [[Suitability]]
-    - [[Discrete allocation]]
-    - [[Continuous allocation]]
+- [[Allocation]]
+  * [[Suitability]]
+  * [[Discrete allocation]]
+  * [[Continuous allocation]]
 - [[Literature about land use modelling]]
 - [[Applications]]
   * [[Land Use Scanner]]
