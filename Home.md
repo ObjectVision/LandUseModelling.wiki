@@ -4,7 +4,7 @@ Related concepts: [land use change dynamics](https://en.wikipedia.org/wiki/Land_
 
 ## conceptual
 
-In land use modelling claims at regional/national level are usually allocated to grid cells. Different [[allocation]] methods are in use.
+In land use modelling, claims at the regional/national level are usually allocated to grid cells based on suitability scores. Different [[allocation]] methods are in use: [[[discrete allocation]] and [[continuous allocation]].
 
-Driving factors at the grid cell level influence possible transitions between different [[land use types]]. [Accessibility](https://github.com/ObjectVision/AccessibilityModelling/wiki) is in many models an important driving factor.
+Driving factors at the grid cell level influence possible transitions between different [[land use types]]. [Accessibility](https://github.com/ObjectVision/AccessibilityModelling/wiki) is, in many models, an important driving factor.
 
