@@ -8,7 +8,7 @@ Looking into the future has fascinated mankind for ages. With the advent of suff
 A popular approach to dealing with uncertainties relating to future spatial developments is the use of scenarios. By describing several opposing views on the future, we can simulate a broad range of spatial developments, thus offering a full overview of possible land-use alterations. Each individual outlook on the future will not necessarily contain the most likely prospects, but together, the simulations may provide the bandwidth of possible land-use changes. The individual scenarios should, in fact, not strive to be as probable as possible but should stir the imagination and broaden the view of the future. Important elements are plausible unexpectedness and informational vividness ([Xiang and Clarke, 2003](https://doi.org/10.1068/b2945)).
 
 ## conceptual
-[[Land use]] allocation is the process of assigning land resources for various usage purposes. In land use modelling, claims at the regional/national level are usually allocated to grid cells based on suitability scores. Different allocation methods are in use: 
+[[Land use]] allocation is the process of assigning land resources for various usage purposes. In land use modelling, claims at the regional/national level are usually allocated to grid cells based on [[suitability]] scores. Different allocation methods are in use: 
 
 - The allocation is [[discrete|Discrete Allocation]] when each [[unit of land|land unit]] is allocated to only one out of a limited set of [[land use types]].
 - The allocation is [[continuous|Continuous Allocation]] when each unit of land can have any non-negative amount of land use for each type up to a fixed total.
