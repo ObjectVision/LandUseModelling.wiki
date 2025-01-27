@@ -1,7 +1,6 @@
 ![](https://github.com/ObjectVision/GeoDMS/wiki/images/logo_ov.png)
 
-[[Land use modelling|Home]]
-- [[Allocation]]
+- [[Land use modelling|Home]]
   * [[Suitability]]
   * [[Discrete allocation]]
   * [[Continuous allocation]]
