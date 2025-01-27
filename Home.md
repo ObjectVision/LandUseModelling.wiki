@@ -8,8 +8,18 @@ Looking into the future has fascinated mankind for ages. With the advent of suff
 A popular approach to dealing with uncertainties relating to future spatial developments is the use of scenarios. By describing several opposing views on the future, we can simulate a broad range of spatial developments, thus offering a full overview of possible land-use alterations. Each individual outlook on the future will not necessarily contain the most likely prospects, but together, the simulations may provide the bandwidth of possible land-use changes. The individual scenarios should, in fact, not strive to be as probable as possible but should stir the imagination and broaden the view of the future. Important elements are plausible unexpectedness and informational vividness ([Xiang and Clarke, 2003](https://doi.org/10.1068/b2945)).
 
 ## conceptual
+[[Land use]] allocation is the process of assigning land resources for various usage purposes. In land use modelling, claims at the regional/national level are usually allocated to grid cells based on suitability scores. Different [[allocation]] methods are in use: 
 
-In land use modelling, claims at the regional/national level are usually allocated to grid cells based on suitability scores. Different [[allocation]] methods are in use: [[[discrete allocation]] and [[continuous allocation]].
+- The allocation is [[discrete|Discrete Allocation]] when each [[unit of land|land unit]] is allocated to only one out of a limited set of [[land use types]].
+- The allocation is [[continuous|Continuous Allocation]] when each unit of land can have any non-negative amount of land use for each type up to a fixed total.
+
+If the intensity of land use is spatially variant and/or different land use types don't exclude each other (multi-functional land use and/or land functions are (partially) abandoned), one needs quantitative allocation.
+
+Both allocations require a [[suitability]] for each allocation alternative (thus, for each [[land use type | land use types]], there is a map that assigns a [[suitability]] to each land unit.
+
+Furthermore, one can define restrictions per land use type on the total amount of allocated land.
+
+When facing many land use types, allocation can also be [[nested | nested allocation]] if a type hierarchy makes sense. Sub-typing can also be done as a post-processing step. If the occurrence is also constrained per sub-type, one needs another round of allocation within the space allocated to the primary type. Subtyping can more often be done as unconstrained classification.
 
 Driving factors at the grid cell level influence possible transitions between different [[land use types]]. [Accessibility](https://github.com/ObjectVision/AccessibilityModelling/wiki) is, in many models, an important driving factor.
 
