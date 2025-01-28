@@ -15,11 +15,11 @@ A popular approach to dealing with uncertainties relating to future spatial deve
 
 If the intensity of land use is spatially variant and/or different land use types don't exclude each other (multi-functional land use and/or land functions are (partially) abandoned), one needs quantitative allocation.
 
-Both allocations require a [[suitability]] for each allocation alternative (thus, for each [[land use type | land use types]], there is a map that assigns a [[suitability]] to each land unit.
+Both allocations require suitability for each allocation alternative (thus, for each land use type, there is a map that assigns suitability to each land unit.
 
 Furthermore, one can define restrictions per land use type on the total amount of allocated land.
 
 When facing many land use types, allocation can also be [[nested | nested allocation]] if a type hierarchy makes sense. Sub-typing can also be done as a post-processing step. If the occurrence is also constrained per sub-type, one needs another round of allocation within the space allocated to the primary type. Subtyping can more often be done as unconstrained classification.
 
-Driving factors at the grid cell level influence possible transitions between different [[land use types]]. [Accessibility](https://github.com/ObjectVision/AccessibilityModelling/wiki) is, in many models, an important driving factor.
+Driving factors at the grid cell level influence possible transitions between different land use types. [Accessibility](https://github.com/ObjectVision/AccessibilityModelling/wiki) is, in many models, an important driving factor.
 
