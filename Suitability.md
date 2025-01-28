@@ -1,8 +1,8 @@
-Suitability (aka Transition Potential, Utility, or [[Land Use]] Value) is a combination of factors that express the added value of [[allocating | Allocation]] a resource to a purpose.
+Suitability (aka Transition Potential, Utility, or [[Land Use]] Value) is a combination of factors that express the added value of allocating a resource to a purpose.
 
 In the context of [[Land Use Modelling|Home]]:
 - resources are usually [[land units|land unit]], often organised as a grid of raster-cells.
-- purposes are usually [[land use types]]
+- purposes are usually land use types
 - the added value is expressed as:
     1. ratio (which relates to the use of the pseudonym Transition Potential)
     2. monetary unit of Yield per [[land unit]] or area per unit of duration, say: $\frac{EUR}{m^2 \cdot year^{-1}}$ 
