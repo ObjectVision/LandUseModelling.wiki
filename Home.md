@@ -10,7 +10,7 @@ A popular approach to dealing with uncertainties relating to future spatial deve
 ## conceptual
 [[Land use]] allocation is the process of assigning land resources for various usage purposes. In land use modelling, claims at the regional/national level are usually allocated to grid cells based on [[suitability]] scores. Different allocation methods are in use: 
 
-- The allocation is [[discrete|Discrete Allocation]] when each [[unit of land|land unit]] is allocated to only one out of a limited set of [[land use types]].
+- The allocation is [[discrete|Discrete Allocation]] when each [[unit of land|land unit]] is allocated to only one out of a limited set of land use types.
 - The allocation is [[continuous|Continuous Allocation]] when each unit of land can have any non-negative amount of land use for each type up to a fixed total.
 
 If the intensity of land use is spatially variant and/or different land use types don't exclude each other (multi-functional land use and/or land functions are (partially) abandoned), one needs quantitative allocation.
