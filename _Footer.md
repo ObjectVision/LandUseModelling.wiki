@@ -1,1 +1,1 @@
-_Land use modelling documentation_<div align="right">&copy; Object Vision BV</div>
+_Land use modelling documentation_<div align="right">&copy; Object Vision BV. Documentation under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), except text taken from other publications, which keeps its own terms. Source code under [GNU GPL v3](https://github.com/ObjectVision/LandUseModelling/blob/main/LICENSE).</div>
