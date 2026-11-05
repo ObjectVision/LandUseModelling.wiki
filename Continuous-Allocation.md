@@ -1,43 +1,27 @@
 # problem formulation
 
-*the following text comes from [Koomen & Borsboom-van Beurden (2011)](http://library.oapen.org/handle/20.500.12657/34538)*
+Continuous allocation describes a land unit as a mix: every land use type can get a share of it, rather than one type taking the whole unit. The shares can also be read as the chance that a type ends up at that location, which is why the same approach is also called probabilistic. The first versions of the [[Land Use Scanner]] worked this way.
 
-The original version of the Land Use Scanner model had a 500 m resolution with heterogeneous cells, each describing the relative proportion of all current land-use types. In this form, it is referred to as a continuous model since it uses a continuous description of the amount of land covered by each type of use in a cell. In the past, this approach has also been described as probabilistic to reflect that the outcomes essentially describe the probability that a certain land use will be allocated to a specific location. This is different from most land-use models, which only describe one dominant type of land use per cell.
+The model is a doubly constrained logit model that rests on discrete choice theory (McFadden, 1978). [[Suitability]] takes the place of utility in that theory: the better a land unit suits a type compared with the other types, the larger the share of that type. Because suitability weighs the advantages and disadvantages of a location for a user, it can also be read as the price that user would bid for the land. Two sets of balancing factors then make the outcome fit the land available per land unit and the claim per land use type; see the [specification](#specification).
 
-The original, continuous model employs a logit-type approach derived from discrete choice theory. Nobel prize winner McFadden made important contributions to this approach of modelling the choices made by actors between mutually exclusive alternatives (McFadden, 1978). In this theory, the probability that an individual selects a certain alternative is dependent on the utility of that specific alternative in relation to the total utility of all alternatives. Given its definition, this probability is expressed as a value between 0 and 1, although it will never reach either of these extremes. When translated into land use, this approach explains the probability of a certain type of land use at a certain location based on the utility of that location for that specific type of use in relation to the total utility of all possible uses.
+The balancing factors depend on each other, as the [corollaries](#corollaries) show, so the model finds them by iteration ([Dekkers & Koomen, 2007](https://doi.org/10.1007/978-1-4020-5648-2_20)). In each round a type that falls short raises its bid and a type that gets too much lowers it, which makes the iteration a simple version of a land market. Spatial policy fits this picture as a tax or subsidy on suitability, and the balancing factors give an indication of the price of land per cell ([Koomen & Buurman, 2002](https://spinlab.vu.nl/wp-content/uploads/2016/09/ECONTHEORY_AGILE2002.pdf)). [Hilferink & Rietveld (1999)](https://doi.org/10.1007/s101090050010) give the mathematics of the basic model and its extensions.
 
-The utility of a location can be interpreted as its suitability for a certain use. This suitability is a combination of positive and negative factors that approximate benefits and costs. The higher the utility or suitability for a land-use type, the higher the probability that the cell will be used. Potential users assess suitability and can also be interpreted as a bid price. After all, the user deriving the highest benefit from a location will offer the highest price. Furthermore, the model is constrained by two conditions: the overall demand for each land-use function and the amount of available land. By imposing these conditions, a doubly constrained logit model is established in which the expected amount of land in cell $i$ that will be used for land-use type $j$ is essentially described by the formula:
+Applications usually extend this basic form in four ways:
 
-- $M_{ij} = a_j \cdot b_i \cdot e^{\beta \cdot S_{ij}}$
+- Some land use types, such as infrastructure and water, are read from a map instead of allocated. Planned changes such as a new railway line enter the same way.
+- Claims hold per region, and each land use type can have its own regional division.
+- A claim has a minimum and a maximum, so that the model also finds a solution when the claims together exceed the available land.
+- Suitability maps are expressed in money, with the highest value per land use type tied to a realistic land price, so that urban uses can outbid other uses where a location suits both equally ([Borsboom-van Beurden et al., 2005](http://hdl.handle.net/10029/255782); [Groen, Koomen, Ritsema & Piek, 2004](https://hdl.handle.net/1871/32641); [Dekkers, 2005](https://policycommons.net/artifacts/1820463/mnp-rapport-550016005-grondprijzen-geschiktheidkaarten-en-parameterinstelling-in-de-ruimtescanner/2558593/)).
 
-in which:
+Working with shares has two drawbacks. Small amounts of many types can end up in one cell, mainly when the suitability maps vary little across space. More distinct suitability maps reduce this. A minimum share per type would reduce it too, but then a solution becomes harder to find, as experience with the comparable Natuur Plan Generator shows (Van Eupen & Nieuwenhuizen, 2002). The second drawback appears in maps: showing only the dominant type per cell overstates some types and understates others. [[Discrete allocation]] avoids both because each land unit gets one type.
 
-- $M_{ij}$ is the amount of land in cell $i$ expected to be used for land-use type $j$;
-- $a_j$ is the demand balancing factor (condition 1) that ensures that the total amount of allocated land for land-use type $j$ equals the sector-specific claim;
-- $b_i$ is the supply balancing factor (condition 2) that ensures that the total amount of allocated land in cell $i$ does not exceed the amount of land that is available for that particular cell;
-- $\beta$ is the monetary scaling factor of suitability. Also known as the inverse of the temperature of the system.
-- $S_{ij}$ is the suitability of cell $i$ for land-use type $j$ based on its physical properties, operative policies and neighbourhood relations. The importance of the suitability value can be set by adjusting the scaling factor $\beta$.
-
-The appropriate $a_j$ values that meet the demand of all land-use types are found in an iterative process, as is also discussed by ([Dekkers & Koomen, 2007](https://doi.org/10.1007/978-1-4020-5648-2_20)). This iterative approach simulates, in fact, a bidding process between competing land users (or, more precisely, land-use classes). Each use will try to satisfy its total demand but may be outbid by another category that derives higher benefits from the land. Thus, it can be said that the model, in a simplified way, mimics the land market. Governmental spatial planning policies restricting the free functioning of the Dutch land market can be included in this process when they are interpreted as either taxes or subsidies that cause an increase or decrease of the local suitability values, respectively. In fact, the simulation process sort of produces shadow prices of land in the cells. This is discussed in more detail in the literature ([Koomen & Buurman, 2002](https://spinlab.vu.nl/wp-content/uploads/2016/09/ECONTHEORY_AGILE2002.pdf)).
-
-In reality, the process of allocating use is more complex than this basic description suggests. In brief, the most important extensions to the model are:
-
-- The location of a selected number of land-use types (e.g. infrastructure, water) is considered static and cannot be changed during simulations. Anticipated developments in these land-use types (e.g. the construction of a new railway line) are supplied exogenously to the simulations; that is, they are directly included as simulation results and are not derived from the iterative simulation process;
-- The land-use claims are specified per region, and this regional division may differ per land-use type, thus creating a more complex set of demand constraints;
-- Minimum and maximum claims are introduced to ensure that the model can find a feasible solution. It is possible to allocate more land for land-use types with a minimum claim. With a maximum claim, it is possible to allocate less land. Maximum claims are essential if the total of all land-use claims exceeds the available amount of land;
-- To reflect the fact that urban functions will, in general, outbid other functions at locations that are equally well suited for either type of land use, a monetary scaling of the suitability maps has recently been introduced ([Borsboom-van Beurden et al., 2005](http://hdl.handle.net/10029/255782); [Groen, Koomen, Ritsema & Piek, 2004](https://hdl.handle.net/1871/32641)). In this approach, the maximum suitability value per land-use type is related to a realistic land price, ranging from, for example, 2.5 euros per square metre for nature areas to 35 euros per square metre for residential areas. The merits of this approach are currently being studied by others ([Dekkers, 2005](https://policycommons.net/artifacts/1820463/mnp-rapport-550016005-grondprijzen-geschiktheidkaarten-en-parameterinstelling-in-de-ruimtescanner/2558593/) and [Koomen & Borsboom-van Beurden (2011)](http://library.oapen.org/handle/20.500.12657/34538)).
-
-A more extensive mathematical description of the basic model and its extensions can be found in the literature ([Hilferink & Rietveld, 1999](https://doi.org/10.1007/s101090050010)).
-
-The continuous model directly translates the probability that a cell will be used for a certain type of land use into an amount of land. A probability of 0.4 will thus, in the case of a 500 m × 500 m grid, translate into 10 ha. This straightforward approach is easy to implement and interpret but has the disadvantage of potentially providing very small surface areas for many different land-use types in a cell. This will occur especially if the suitability maps have little geographical variation in their values, a problem that can be solved by making the suitability maps more distinctive and pronounced. Another possible solution for this issue is the inclusion of a threshold value in the translation of probabilities into surface areas. Allocation can then be limited to land-use types that, for example, have a probability of 0.2 or higher. Including such a threshold value calls for an adjustment of the allocation algorithm to ensure that all land-use claims are met. This is feasible, however, and has been applied in the Natuur Plan Generator model that aims to find an optimal spatial allocation of different types of nature within an area (Van Eupen & Nieuwenhuizen, 2002), which is in many ways similar to [[Land Use Scanner]]. Experience with this threshold value shows that insignificant quantities of land use are indeed set to zero, but if the threshold value is increased, the model will have difficulties finding an optimal solution. This is due to the possibility that all probabilities are below the threshold value. The application of a threshold value in land-use simulation with Land Use Scanner remains to be tested and is a topic for further research.
-
-For the visualisation of results, the simulation outcomes are normally aggregated and simplified in such a way that each cell portrays the single dominant category among a number of major categories. This simplification has, however, a substantial influence on the apparent results and may lead to a serious over-representation of some categories and an under-representation of others. To prevent the above-mentioned issues related to the translation and visualisation of the probability-related outcomes, an allocation algorithm was introduced that deals with homogenous cells – see the description of the discrete model in the following paragraphs.
+For the background of this formulation in the Land Use Scanner, see [Koomen, Hilferink & Borsboom-van Beurden (2011)](https://doi.org/10.1007/978-94-007-1822-7_1).
 
 # specification
 
 Continuous [[allocation]] in the context of the GeoDMS is solving the following equation given the [[suitability]] $S_{ij}$ for each land use type $j$ and [[land unit]] $i$: 
 
-- $X_{ij} := a_i * b_j * e^{S_{ij}}$
+- $X_{ij} := a_i * b_j * e^{\\beta S_{ij}}$
 
 subject to:
 
@@ -48,11 +32,14 @@ subject to:
 
 in which:
 
-- $X_{ij}$ is the amount of land allocated to cell $i$ to be used for land-use type $j$;  
-- $S_{ij}$ is the suitability of cell $i$ for land-use type $j$;  
-- $L_{jr}$ is the minimum claim for land-use type $j$ in region $r$;  
-- $H_{jr}$ is the maximum claim for land-use type $j$ in region $r$; and
-- $L_i$ is ?? for cell $i$
+- $X_{ij}$ is the land in cell $i$ that goes to type $j$;  
+- $S_{ij}$ is the suitability of cell $i$ for type $j$;  
+- $\beta$ sets how strongly suitability counts, which makes it the inverse of the temperature in the entropy reading below;  
+- $a_i$ is the balancing factor that makes the land allocated in cell $i$ equal to the land available there;  
+- $b_j$ is the balancing factor that keeps the land allocated to type $j$ within its claims;  
+- $L_{jr}$ is the lower claim of type $j$ in region $r$;  
+- $H_{jr}$ is the upper claim of type $j$ in region $r$; and
+- $L_i$ is the amount of land available in cell $i$.
 
 Compare this with [[discrete allocation]].
 
@@ -101,6 +88,7 @@ In the GeoDms, continuous allocation can be implemented using the loop or for_ea
 - Dekkers, J., & Koomen, E. (2007). Land-use simulation for water management: Application of the Land Use Scanner in two large-scale scenario studies. Modelling land-use change: Progress and applications, 355-374.
 - Groen, J., Koomen, E., Ritsema van Eck, J., & Piek, M. (2004). Scenario's in kaart; Model-en ontwerpbenaderingen voor toekomstig ruimtegebruik.
 - Hilferink, M., & Rietveld, P. (1999). Land Use Scanner: An integrated GIS based model for long term projections of land use in urban and rural areas. Journal of Geographical Systems, 1, 155-177.
+- Koomen, E., Hilferink, M., & Borsboom-van Beurden, J. (2011). Introducing Land Use Scanner. In E. Koomen & J. Borsboom-van Beurden (Eds.), Land-use modelling in planning practice (pp. 3-21). Dordrecht: Springer.
 - Koomen, E., & Borsboom-van Beurden, J. (2011). Land-use modelling in planning practice (p. 214). Springer Nature.
 - Koomen, E., & Buurman, J. (2002, April). Economic theory and land prices in land use modeling. In 5th AGILE Conference on Geographic Information Science, Palma (Balearic Islands Spain) April 25th-27th (Vol. 7).
 - McFadden, D. (1978). Modelling the Choice of Residential Location, Spatial Interact ion Theory and Planning Models (A. Karlqvist et al., eds.).
