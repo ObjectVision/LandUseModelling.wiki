@@ -1,6 +1,6 @@
 The Land Use Scanner demo version is an application of the [[land Use Scanner]] that simulates the Netherlands in a 100m or 500m grid using the [[continuous allocation]] or [[discrete allocation]] model.
 
-The demo version can be used to study how a land use simulation model can be set up. An assignment, including a tutorial, can be found in the [[GeoDMS Academy|https://github.com/ObjectVision/GeoDMS_Academy/wiki/Module-6%2C-Allocating-land-use]].
+The demo version can be used to study how a land use simulation model can be set up. An assignment, including a tutorial, can be found in the [[GeoDMS Academy|https://github.com/ObjectVision/GeoDMS_Academy/wiki/Module-7,-Allocating-land-use]].
 
 Full versions of the land use scanner (the source data and model configuration data) are maintained by the [PBL Netherlands Environmental Assessment Agency](http://www.pbl.nl/en).
 
