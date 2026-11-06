@@ -1,7 +1,5 @@
----
-title: RSLight:SourceData
-permalink: /RSLight:SourceData/
----
+_Archived page, in Dutch. It is kept for reference and not maintained; see the [[Archive]] and the current [[Models]]._
+
 
 ## Actoren
 
@@ -259,9 +257,9 @@ Digitalisering jpg in ARCGIS 10.8 van
 ### BAG
 
 Aanmaak van landelijke dataset voor VerBlijfsObject (VBO) en Pand in
-intern [fss-formaat](FSS "wikilink") voor de situatie op 1 januari 2022
+intern fss-formaat voor de situatie op 1 januari 2022
 met behulp van een snapshot met de
-[BAG-Toolkit](BAG_Toolkit_2.2 "wikilink").
+BAG-Toolkit.
 
 De volgende statussen zijn meegenomen in de dataset voor
 Verblijfsobjecten (VBO's):

@@ -1,7 +1,9 @@
+_Archived page, in Dutch. It is kept for reference and not maintained; see the [[Archive]] and the current [[Models]]._
+
 Transformatie Potentie II is een PBL project waarin de potentie van
 binnenstedelijke transformaties, met name tbv meer woningen, zullen
 worden verkend. Op deze pagina wordt verkend in hoeverre de modelopzet
-en implementatie van [Ruimtescanner L](Ruimtescanner_L "wikilink") kan
+en implementatie van [[Ruimtescanner L|Ruimtescanner-L-in-formules]] kan
 worden ingezet en waar er aanpassingen nodig zijn.
 
 Randvoorwaarden zijn: betaalbaarheid op basis van huidige marktprijzen,
@@ -9,10 +11,8 @@ voorzover de gestelde kwantitatieve claims in (o.a.) aantallen
 huishoudens of woningen nog niet bereikt zijn. In regio's met voldoende
 aanbod bij huidige prijzen, zouden de prijzen kunnen zakken.
 
-Op een aantal specifieke vragen in de agenda mail van Bart dd.
-23-04-2018 zal hier nader worden in gegaan. Voor een definitie van de
-gebruikte symbolen en afkortingen, zie [Ruimtescanner L in
-formules](Ruimtescanner_L_in_formules "wikilink")
+Op een aantal specifieke vragen zal hier nader worden ingegaan. Voor een definitie van de
+gebruikte symbolen en afkortingen, zie [[Ruimtescanner L in formules|Ruimtescanner-L-in-formules]]
 
 # Bouwen buiten de stad
 
@@ -42,8 +42,7 @@ worden gebonden aan een exogene maximum prijs
 $\\sideset{^{ab}_t}{_i}w$ **NIEUW ELEMENT**; exogene data, af te
 leiden uit WOZ en kennis over actor voorkeuren.
 
-Deze restrictie is additioneel aan de Constraints die bij [Ruimtescanner
-L constraints](Ruimtescanner_L_in_formules#constraints "wikilink") zijn
+Deze restrictie is additioneel aan de Constraints die bij [[Ruimtescanner L constraints|Ruimtescanner-L-in-formules#constraints]] zijn
 vermeld.
 
 ## vergelijking met ClueMondo
@@ -174,8 +173,7 @@ prijzen.
 
 Fasering:
 
-1.  biedprijzen worden gebaseerd op schattingen van onderzoek Jip
-    Claassen En Eric Koomen, 2017, dus zonder uitsplitsing naar
+1.  biedprijzen worden gebaseerd op schattingen uit Claassens en Koomen (2017), dus zonder uitsplitsing naar
     Huishoudenstypes (te implementeren als 1 HHT). Per woningtype worden
     attribuut waarden aangenomen die een empirisch bepaalde prijs
     krijgen.
@@ -202,8 +200,7 @@ Bij het bepalen van de maximale redelijke huur speelt (sinds 1-10-2015)
 de WOZ waarde ook een rol. Extra schaarste kan zo tot een verlaging van
 de sociale huurvoorraad leiden.
 
-Een lastig probleem is de [<https://nl.wikipedia.org/wiki/Hysterese>
-Hysterese](https://nl.wikipedia.org/wiki/Hysterese_Hysterese "wikilink")
+Een lastig probleem is de [<https://nl.wikipedia.org/wiki/Hysterese> Hysterese](https://nl.wikipedia.org/wiki/Hysterese)
 of pad-afhankelijkheid van de matching van huishoudens aan woningen.
 Wegens verhuiskosten en huurbescherming zullen bij veranderde
 omstandigheden (schaarste, inkomen, huishoudenssamenstelling) niet

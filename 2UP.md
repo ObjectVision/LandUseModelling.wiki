@@ -1,12 +1,14 @@
-The 2Up model is a spatially explicit global urbanisation and population growth model.
+The 2UP model is a spatially explicit global urbanisation and population growth model ([Koomen et al., 2023](https://doi.org/10.1016/j.compenvurbsys.2022.101935)). It derives a [[regional demand|Regional-demand]] for urban land per country and allocates it with a form of [[discrete allocation|Discrete-Allocation]].
 
-# indices
+2UP is maintained by PBL Netherlands Environmental Assessment Agency, and little development takes place on it now. For new global projections it has been superseded by [CRISP](https://github.com/ObjectVision/CRISP/wiki), a model by Object Vision and the Joint Research Centre of the European Commission that projects built-up land and population on a global grid of 1 km.
+
+# Indices
 
 -   *i*: Land Unit, a 30" x 30" lat long part.
 -   *c*: Country
 -   *t*: Time step: {2010, 2020, 2030, 2040, 2050, 2060, 2070, 2080}
 
-# urban allocation
+# Urban allocation
 
 Static variables
 
@@ -39,7 +41,7 @@ $C^c \\over \\sum\\limits_i A_i \\cdot I^i_c$ th percentile of the land
 units of *c*, descendingly ordered by *S*<sub>*i*</sub> and weighted by
 *A*<sub>*i*</sub>.
 
-# population projection
+# Population projection
 
 Projected population growth
 $\\sideset{^t}{^c}{EP} := \\sideset{^t}{^c}P - \\sideset{^{t-1}}{^c}P$

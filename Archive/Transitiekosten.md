@@ -1,3 +1,5 @@
+_Archived page, in Dutch. It is kept for reference and not maintained; see the [[Archive]] and the current [[Models]]._
+
 Transitiekosten bestaan uit alle kosten die gemoeid gaan met een
 conversie binnen een (portentieel) ontwikkelobject (cel) van
 bebouwingskenmerk A naar bebouwingskenmerk B. Het gaat hier om kosten
@@ -138,7 +140,7 @@ Kengetal totale kosten woonrijp maken (per m2 woonrijp te maken
 plangebied): EUR 35 - EUR 65,-
 
 Deze kosten hangen vooral af van de aard van het project. Deze bepaalt
-in eerste instantie de [[dichtheid]] van bebouwing,
+in eerste instantie de [[dichtheid|Ruimtescanner-XL#dichtheid]] van bebouwing,
 waaronder het aandeel uitgeefbare kavels in het totale plangebied. Hoe
 lager dit aandeel, hoe hoger het aantal vierkante meters plangebied dat
 woonrijp moet worden gemaakt, en dus hoe hoger de kosten. De aard van

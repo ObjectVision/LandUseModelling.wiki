@@ -1,3 +1,5 @@
+_Archived page. It is kept for reference and not maintained; see the [[Archive]] and the current [[Models]]._
+
 Mathematical description of the [[Ruimtescanner XL]].
 
 # indices
@@ -47,7 +49,7 @@ To assess *P*<sub>*c**h*</sub> at *t* = 0, we use Tigris output of the
 initial distribution of Households per type per LMS zone and CBS-Buurt
 statistics on households per neighbourhood *b*.
 
-A specific issue here is to [[estimate a cross table from a series of row- and columntotals]].
+A specific issue here is to estimate a cross table from a series of row- and columntotals.
 
 Known:
 
@@ -70,7 +72,7 @@ thus: $\\sum\\limits_{h}H_{bh} = \\sum\\limits_{j}W_{bj}$
     *P*(*h*\|*b**j*) := *Q*<sub>*b**j**h*</sub>/*W*<sub>*b**j*</sub>
 -   *Q*<sub>*b**j**h*</sub> := *f*<sub>*j*</sub> \* *f*<sub>*h*</sub> \* *P*<sub>*j**h*</sub>
     such that $\\sum\\limits_{h} Q_{bjh} = W_{bj}$ and
-    $\\sum\\limits_{j} Q_{bjh} = H_{bh}$, to be determined by [[Iterative proportional fitting]]
+    $\\sum\\limits_{j} Q_{bjh} = H_{bh}$, to be determined by [Iterative proportional fitting](https://github.com/ObjectVision/GeoDMS/wiki/Iterative-proportional-fitting)
 -   thus: $\\sum\\limits_{h} P(h\|bj) = 1$,
     $f_j = W_{bj} / \\sum\\limits_{h} f_h \* P_{jh}$, and
     $f_h = H_{bh} / \\sum\\limits_{j} f_j \* P_{jh}$.
@@ -190,7 +192,7 @@ and
 \\sum\\limits_g b_f b_g s_{f g h} + \\sum\\limits_i { b_f \\over b_i }
 { N_i \\over N_t } ( m_{f h i} + m_{f i h} ) \] )\\),
 
-which can be solved by [[Iterative Quadratic Fitting]] on
+which can be solved by Iterative Quadratic Fitting on
 
 $b_h = { -B \\pm \\sqrt {B^2-4AC} \\over 2A}$.
 

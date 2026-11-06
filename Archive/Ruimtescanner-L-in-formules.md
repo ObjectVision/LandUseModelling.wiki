@@ -1,3 +1,5 @@
+_Archived page. It is kept for reference and not maintained; see the [[Archive]] and the current [[Models]]._
+
 Mathematical description of the Ruimtescanner L, which is a simplicifation of [[Ruimtescanner XL]]
 
 See also: [[Transformation Potential II]].

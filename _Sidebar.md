@@ -1,13 +1,27 @@
 ![](https://github.com/ObjectVision/GeoDMS/wiki/images/logo_ov.png)
 
-- [[Land use modelling|Home]]
-  * [[Suitability]]
-  * [[Discrete allocation]]
-  * [[Continuous allocation]]
-- [[Literature about land use modelling]]
-- [[Applications]]
+- [[Home]]
+
+### Run the demo
+- [[Land Use Scanner demo|Land-Use-Scanner---demo-version]]
+
+### Understand the method
+- [[Land use modelling|Land-use-modelling]]
+- [[Land use]]
+- [[Suitability]]
+- [[Regional demand|Regional-demand]]
+- [[Allocation]]
+  * [[Continuous allocation|Continuous-Allocation]]
+  * [[Discrete allocation|Discrete-Allocation]]
+- [[Scenarios]]
+- [[Calibration and validation|Calibration-and-validation]]
+
+### Find a model
+- [[Models]]
   * [[Land Use Scanner]]
   * [[LUISA]]
-  * [[EUClueScanner]]
   * [[2UP]]
-- [[Land Use Scanner - demo version]]
+- [[Archive]]
+
+### Find a publication
+- [[Literature|Literature-about-land-use-modelling]]

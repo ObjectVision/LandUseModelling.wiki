@@ -1,3 +1,5 @@
+_Archived page. It is kept for reference and not maintained; see the [[Archive]] and the current [[Models]]._
+
 This topic discusses the estimation of the rehousing behaviour and relocation decisions of households in layer 3 of the Ruimtescanner XL.
 
 The general framework will be the maximum likelihood estimation, or more
@@ -52,5 +54,5 @@ Relevant characteristics related to the combination of i and j.
 
 # links
 
--   [[Logit regression]]
+-   [Logit regression](https://en.wikipedia.org/wiki/Logistic_regression)
 -   [[Ruimtescanner XL]]

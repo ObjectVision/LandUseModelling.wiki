@@ -1,3 +1,5 @@
+_Archived page, in Dutch. It is kept for reference and not maintained; see the [[Archive]] and the current [[Models]]._
+
 Dit werkdocument is een beschrijving van een model in ontwikkeling. Het
 eindproduct waar naartoe wordt gewerkt is een operationeel computermodel
 met de werktitel "RuimteScanner XL Beta". Het beoogde model is een
@@ -38,7 +40,7 @@ De te ondersteunen fasen in beleidscyclus zijn...
 
 De beoogde gebruikers (toepassing/draaien model) zijn...
 
-[<File:RSXL.png>](File:RSXL.png "wikilink")
+_(Figuur ontbreekt: RSXL.png.)_
 
 # Verschillen met RuimteScanner
 
@@ -100,7 +102,7 @@ kapitaalmarkt ervoor zorgen dat vraag en aanbod in balans worden
 gebracht. Het model is dan in evenwicht. Zie figuur 1 voor een visuele
 weergave van dit model.
 
-[<File:4Quadrants_diPasqualeWheaton.jpg>](File:4Quadrants_diPasqualeWheaton.jpg "wikilink")
+_(Figuur ontbreekt: 4Quadrants_diPasqualeWheaton.jpg.)_
 
 ### Demografie, economie en de vraag naar ruimte
 
@@ -165,7 +167,7 @@ De uitsortering die uiteindelijk leidt tot deze optimale allocatie van
 functies aan grond vindt plaats op de onlosmakelijk met elkaar verbonden
 grond- en vastgoedmarkten.
 
-[<File:Bid_rent_curve.jpg>](File:Bid_rent_curve.jpg "wikilink")
+_(Figuur ontbreekt: Bid_rent_curve.jpg.)_
 
 Naast afstand tot CBD zijn er vele andere locatiekenmerken denkbaar
 waarvoor geldt dat voorkeuren (en dus rent) verschillen.
@@ -354,7 +356,7 @@ terug te rekenen naar de bijbehorende potentiële omzet per
 ontwikkelobject (ha). Zie bijvoorbeeld DiPasqale & Wheaton, 1996: pp
 72-82, 85-90).
 
-[<File:sloop.jpg>](File:sloop.jpg "wikilink")
+_(Figuur ontbreekt: sloop.jpg.)_
 
 #### Huur versus koop
 
@@ -443,7 +445,7 @@ De dynamiek in actorlaag \> dynamiek vastgoedlaag \> dynamiek grondlaag
         -   verblijfsfunctie: \[wonen, winkel, kantoor, industrie,
             horeca, onderwijs, gezondheidzorg, bijeenkomst,
             glastuinbouw\]
-    -   [[Dichtheid]] \[#verblijfsobjecten / ha \]
+    -   [Dichtheid](#dichtheid) \[#verblijfsobjecten / ha \]
         = B \* C / A met
         -   A = gebruiksareaal per verblijfsobject
         -   B = hoogte \[gemiddeld \# woonlagen ofwel totaal
@@ -452,22 +454,22 @@ De dynamiek in actorlaag \> dynamiek vastgoedlaag \> dynamiek grondlaag
     -   Kwaliteit \[in nutseenheden (geschiktheid), bij voorkeur in EUR/m2\]
     -   Eigendomssituatie (huur/koop)
 2.  [[Transitiekosten]] per potentieel ontwikkelobject
-3.  [[Huishoudenskenmerken]]
+3.  [Huishoudenskenmerken](#huishoudenskenmerken)
     -   Huishoudensgrootte (#volwassenen en #kinderen)
     -   Inkomen
     -   Huidige woon / werklokatie
 4.  Huishoudensdynamiek
     -   Geboorte / sterfte, gezinsvorming, scheiden
-5.  [[Geschiktheid]] / utility als functie van
+5.  [Geschiktheid](#geschiktheid) / utility als functie van
     geschiktheidsfactoren, zoals:
-    -   [[Bebouwingskenmerken]]
-    -   [[Omgevingskenmerken]]: voorzieningen, sociaal economisch, overstromingsrisico
+    -   Bebouwingskenmerken
+    -   [Omgevingskenmerken](#omgevingskenmerken): voorzieningen, sociaal economisch, overstromingsrisico
     -   Woonlocatie (versus huidige woonlocatie)
     -   Werklocatie
     -   Huishoudenskenmerken
 6.  Huidige mate van (mis)match per verblijfsobject tussen huishoudens
     en verblijfsobjecten (van belang voor de mate van verhuisbehoefte)
-7.  [[Vraag koopwoningen v.s. huurwoningen (laag 1)]],
+7.  Vraag koopwoningen v.s. huurwoningen (laag 1),
     als functie van:
     -   attractiviteit eigenwoningbezit versus huur (gegeven kenmerken
         bebouwing en omgeving, en evt verschillen daarin tussen koop en
@@ -487,12 +489,12 @@ De dynamiek in actorlaag \> dynamiek vastgoedlaag \> dynamiek grondlaag
             -   woningfinancieringsrenteaftrek etc.
             -   huurprijzen
             -   huursubsidie etc.
-8.  [[Aanbod koopwoningen v.s. huurwoningen laag 2]], als functie van (@Needs work):
+8.  Aanbod koopwoningen v.s. huurwoningen laag 2, als functie van (@Needs work):
     -   Net present value van inkomstenstoom uit huur vs. koop vs.
         andere beleggingsobjecten (bepaalt geldstromen op
         beleggingsmarkten)
         -   Beleid t.a.v. sociale huur (via corporaties)
-9.  [[Verhuiskosten]]
+9.  [Verhuiskosten](#verhuiskosten)
     -   Zoekkosten
     -   Transactiekosten
     -   Herinrichtingskosten
@@ -593,7 +595,7 @@ omgevingskenmerken) van huishoudens met bepaalde huishoudenskenmerken.
             transactieprijzen (van zowel origins als destinations). Het
             laatste maakt het mogelijk om utility veranderingen in
             euro's uit te drukken.
-    -   [[arbeidsvraag]] per regio per sector
+    -   arbeidsvraag per regio per sector
         (Tigris XL)
 
 De focus ligt in 2013 op de simulatie van projectontwikkeling (laag 2).
@@ -762,7 +764,52 @@ Een volledige run mag maximaal 15 uur duren, op desktop PC Object Vision
 
 ### Gebruiksvriendelijkheid
 
-Bas moet het model zelfstandig kunnen draaien
+Een gebruiker moet het model zelfstandig kunnen draaien
+
+# Notities per onderwerp
+
+## Dichtheid
+
+Een plangebied bestaat uit: uitgeefbare kavels en openbare ruimte.
+
+Openbare ruimte bestaat uit: verharding, openbaar groen, water.
+
+Kengetal voor het aandeel van het ruimtebeslag van uitgeefbare kavels in een totaal plangebied: tussen 55% (VINEX en stedelijke hoogbouw) en 80% (dorpsranden).
+
+Kengetallen voor woningdichtheid (aantal woningen per ha in totaal plangebied):
+
+| Locatietype                         | Woningdichtheid (#woningen/ha) |
+|-------------------------------------|--------------------------------|
+| landelijk                           | 5-10                           |
+| uitleglocatie met eengezinswoningen | 20-35                          |
+| stedelijk                           | 40-60                          |
+| hoogstedelijk                       | \> 75                          |
+
+Bron: RIGO, 2013, blz. 17.
+
+## Geschiktheid
+
+Het gaat hier om de toegevoegde utiliteit per eenheid van een bepaald kenmerk (omgevingskenmerk, bebouwingskenmerk) voor een huishouden of bedrijf. In de meeste gevallen is er sprake van afnemende meeropbrengsten. Twee badkamers genereren bijvoorbeeld meer utiliteit dan één badkamer, maar de additionele utiliteit van de tweede badkamer is lager dan de additionele utiliteit van de eerste badkamer.
+
+## Huishoudenskenmerken
+
+Relevante huishoudenskenmerken:
+
+1.  aantal kinderen
+2.  inkomen
+3.  aantal werkenden
+4.  leeftijd huishoudenshoofd
+
+## Omgevingskenmerken
+
+Relevante omgevingskenmerken:
+
+1.  nabijheid voorzieningen (horeca, sport, winkels,...)
+2.  nabijheid groen (parken, ...)
+
+## Verhuiskosten
+
+Verhuiskosten zijn mede afhankelijk van onderscheid tussen eigendom/huur. In het geval van huur zijn de verhuiskosten lager. Er moet immers zowel een woning verkocht worden als gekocht. In het geval van sociale huur is daarentegen veelal sprake van wachttijd. Deze is afhankelijk van vraag en aanbod. Over het laatste kan in het model een aanname worden gedaan. Het eerste kan door het model worden gesimuleerd, aangepast voor evt wachttijd als gevolg van laag aanbod.
 
 # Links
 

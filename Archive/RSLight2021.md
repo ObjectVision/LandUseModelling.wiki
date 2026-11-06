@@ -1,8 +1,10 @@
+_Archived page, in Dutch. It is kept for reference and not maintained; see the [[Archive]] and the current [[Models]]._
+
 RSLight2021 is een vereenvoudiging van [[RuimteScanner L (RSL)|Ruimtescanner L in formules]].
 
-This project is commissioned by [PBL](http://www.pbl.nl/) and aims to built a tool to simulate residential development and business land uses. The model is based on earlier [Land Use Scanner](https://github.com/ObjectVision/LandUseModelling/wiki/Land_Use_Scanner) versions such as [Kansen voor Duurzame Verstedelijking](https://github.com/ObjectVision/LandUseModelling/wiki/Kansen_voor_Duurzame_Verstedelijking) and [Transformatie Potentie 2](https://github.com/ObjectVision/LandUseModelling/wiki/Transformatie_Potentie_2). Whereas that focussed only on residential function and green areas. The project started in september 2020.
+This project is commissioned by [PBL](http://www.pbl.nl/) and aims to built a tool to simulate residential development and business land uses. The model is based on earlier [[Land Use Scanner]] versions such as Kansen voor Duurzame Verstedelijking and [[Transformatie Potentie 2|Transformation Potential II]]. Whereas that focussed only on residential function and green areas. The project started in september 2020.
 
-[[RSLight Systeem documentatie (work-in-progress)|RSLight Systeem documentatie]]
+De databronnen staan op [[RSLight SourceData]].
 
 Hierbij korte beschrijving van de allocatieprocedure. De opzet hier van is gestuurd door de wens om een bepaalde volgorde van regio-indelingen en sectoren toe te passen en daarbinnen de sub-sectoren op basis van de meest geschikte aanwijzingen eerst toewijzen (greedy algoritme). De hiernavolgende beschrijving is eerst algoritmisch van aard, en er zal aanvullend een duiding gepoogd worden.
 

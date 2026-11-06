@@ -1,3 +1,4 @@
+This page lists publications on [[Land Use Scanner]] and its applications: [in the Netherlands](#dutch-applications), [in other countries](#international-applications) and [in other fields](#other-applications). Some older reports are only available through the Internet Archive.
 
 ## Full list of Land Use Scanner related publications
 [Koomen, E., Rijken, B., & Claassens, J. (2024). RuimteScanner 2.0: Systeembeschrijving van een exploratief ruimtelijk allocatiemodel voor actoren, objecten en grondgebruik. Spinlab Research Memorandum; SL-24, Vrije Universiteit Amsterdam, Amsterdam, 2024.](https://doi.org/10.13140/RG.2.2.30442.29129)
@@ -12,164 +13,164 @@
 
 [Claassens, J., & Koomen, E., Constructing high-resolution housing price indices for the Netherlands: Spinlab Research Memorandum SL-14. Vrije Universiteit Amsterdam, Amsterdam, 2017.](https://research.vu.nl/en/publications/constructing-high-resolution-housing-price-indices-for-the-nether)
 
-[Diogo, V., Koomen, E, Kuhlman, T. (2015) An economic theory-based explanatory model of agricultural land-use patterns: The Netherlands as a case study. Agricultural Systems 139: 1-16.](http://10.0.3.248/j.agsy.2015.06.002)
+[Diogo, V., Koomen, E, Kuhlman, T. (2015) An economic theory-based explanatory model of agricultural land-use patterns: The Netherlands as a case study. Agricultural Systems 139: 1-16.](https://doi.org/10.1016/j.agsy.2015.06.002)
 
-[Diogo, V., Koomen, E., Kuhlman, T., Implementation of an economic valuation module in the Land Use Scanner model. Report for PBL Netherlands Environmental Assessment Agency., Amsterdam, 2013.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Implementation_of_an_economic_valuation_module_in_LUS.pdf)
+Diogo, V., Koomen, E., Kuhlman, T., Implementation of an economic valuation module in the Land Use Scanner model. Report for PBL Netherlands Environmental Assessment Agency., Amsterdam, 2013.
 
 [Kuhlman, T., Verburg, R., van Dijk, J., Phan-Drost, N., Biomass on peat soils? Feasibility of bio energy production under a climate change scenario. Chapter 6, in: Koomen, E., Borsboom-van Beurden, J. (eds.), Land-use modelling in planning practice. GeoJournal Library Vol. 101, Springer, Dordrecht, 2011.](http://link.springer.com/chapter/10.1007/978-94-007-1822-7_6)
 
-[Koomen, E., Borsboom-van Beurden, J., Land-use modelling in planning practice, GeoJournal Library Vol. 101, Springer, Dordrecht, 2011.](http://www.oapen.org/search?identifier=415792;keyword=modelling)
+[Koomen, E., Borsboom-van Beurden, J., Land-use modelling in planning practice, GeoJournal Library Vol. 101, Springer, Dordrecht, 2011.](https://doi.org/10.1007/978-94-007-1822-7)
 
 [Koomen, E., Hilferink, M., Borsboom-van Beurden, J., Introducing Land Use Scanner. Chapter 1, in: Koomen, E., Borsboom-van Beurden, J. (eds.), Land-use modelling in planning practice. GeoJournal Library Vol. 101, Springer, Dordrecht, 2011.](http://link.springer.com/chapter/10.1007/978-94-007-1822-7_1)
 
-[Koomen, E., Rietveld, P., Dekkers, J.E.C., Towards an integrated approach for incorporating socio-economic and biophysical processes in local scale land-use modelling, Abstract European Regional Science Conference, Barcelona, Spain, 30 August - 3 September, 2011.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/ERSA2011_abstract_Koomen-Rietveld-Dekkers.pdf)
+[Koomen, E., Rietveld, P., Dekkers, J.E.C., Towards an integrated approach for incorporating socio-economic and biophysical processes in local scale land-use modelling, Abstract European Regional Science Conference, Barcelona, Spain, 30 August - 3 September, 2011.](https://web.archive.org/web/20221209222654/https://spinlab.vu.nl/wp-content/uploads/2016/09/ERSA2011_abstract_Koomen-Rietveld-Dekkers.pdf)
 
-[Koomen, E., Rijken, B., Zondag, B., Simulating residential land-use density, Paper presented at the Complex City Workshop, Amsterdam, the Netherlands, 5-6 December, 2011.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/simulating_residential_land_use_density_draft_paper_complex_city_workshop.pdf)
+[Koomen, E., Rijken, B., Zondag, B., Simulating residential land-use density, Paper presented at the Complex City Workshop, Amsterdam, the Netherlands, 5-6 December, 2011.](https://web.archive.org/web/20221209235131/https://spinlab.vu.nl/wp-content/uploads/2016/09/simulating_residential_land_use_density_draft_paper_complex_city_workshop.pdf)
 
 [Koekoek, A., Koomen, E., Loonen, W., van Dijk, J., Simulation of future land use for developing a regional spatial strategy; the case of the Province of Overijssel. Chapter 7, in: Koomen, E., Borsboom-van Beurden, J. (eds.), Land-use modelling in planning practice. GeoJournal Library Vol. 101, Springer, Dordrecht, 2011.](http://link.springer.com/chapter/10.1007/978-94-007-1822-7_7)
 
 [Jacobs-Crisioni, C.G.W., Koomen, E., Bouwman, A., van den Burg, A., Lessons learned from using land-use simulation in regional planning. Chapter 8, in: Koomen, E., Borsboom-van Beurden, J. (eds.), Land-use modelling in planning practice. GeoJournal Library Vol. 101, Springer, Dordrecht, 2011.](http://link.springer.com/chapter/10.1007/978-94-007-1822-7_8)
 
-[Jacobs-Crisioni, C.G.W., De drijvende kracht van mobiliteit, Spinlab Research Memorandum SL-09, Vrije Universiteit, Amsterdam, 2011.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/SL-09_DrijvendeKrachten_mobiliteit_def_v2.pdf)
+[Jacobs-Crisioni, C.G.W., De drijvende kracht van mobiliteit, Spinlab Research Memorandum SL-09, Vrije Universiteit, Amsterdam, 2011.](https://web.archive.org/web/20221209234223/https://spinlab.vu.nl/wp-content/uploads/2016/09/SL-09_DrijvendeKrachten_mobiliteit_def_v2.pdf)
 
-[Jacobs-Crisioni, C.G.W., Integration of present and future accessibility levels as spatially continuous utility factors in Land Use Scanner, Spinlab Research Memorandum SL-10, Vrije Universiteit, Amsterdam, 2011.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/SL-10_Integration_of_presentandfuture_accessibility_levels_v3.pdf)
+[Jacobs-Crisioni, C.G.W., Integration of present and future accessibility levels as spatially continuous utility factors in Land Use Scanner, Spinlab Research Memorandum SL-10, Vrije Universiteit, Amsterdam, 2011.](https://web.archive.org/web/20221209232336/https://spinlab.vu.nl/wp-content/uploads/2016/09/SL-10_Integration_of_presentandfuture_accessibility_levels_v3.pdf)
 
 [Dekkers, J.E.C., Rietveld, P., Explaining land-use transition in a segmented land market; potential input for Land Use Scanner. Chapter 9, in: Koomen, E., Borsboom-van Beurden, J. (eds.), Land-use modelling in planning practice. GeoJournal Library Vol. 101, Springer, Dordrecht, 2011.](http://link.springer.com/chapter/10.1007/978-94-007-1822-7_9)
 
-[Dekkers, J.E.C., Externalities, land use planning and urban expansion, Ph.D. thesis, Vrije Universiteit, Amsterdam, 2010.](http://www.ubvu.vu.nl/)
+Dekkers, J.E.C., Externalities, land use planning and urban expansion, Ph.D. thesis, Vrije Universiteit, Amsterdam, 2010.
 
 [van der Hoeven, E.M.M.M., Aerts, J., van der Klis, H., Koomen, E., An Integrated Discussion Support System for New Dutch Flood Risk Management Strategies. Chapter 8, in: Geertman, S., Stillwell, J.C.H. (eds.), Planning Support Systems: Best Practices and New Methods. GeoJournal library, Springer, Berlin, 2009.](http://www.springer.com/geography/human+geography/book/978-1-4020-8951-0)
 
-[Loonen, W., Koomen, E., Calibration and validation of the Land Use Scanner allocation algorithms, PBL publication number 550026002, Netherlands Environmental Assessment Agency (PBL), Bilthoven, 2009.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/calibration_validation_of_Land_Use_Scanner_PBL_report.pdf)
+[Loonen, W., Koomen, E., Calibration and validation of the Land Use Scanner allocation algorithms, PBL publication number 550026002, Netherlands Environmental Assessment Agency (PBL), Bilthoven, 2009.](https://web.archive.org/web/20221209235553/https://spinlab.vu.nl/wp-content/uploads/2016/09/calibration_validation_of_Land_Use_Scanner_PBL_report.pdf)
 
-[Koomen, E., Hilferink, M., Development of modelling tools for land use projections for large European areas; interim technical report, Vrije Universiteit, Amsterdam, 2009.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Development_of_modelling_tools_model_interim_technical_report.pdf)
+[Koomen, E., Hilferink, M., Development of modelling tools for land use projections for large European areas; interim technical report, Vrije Universiteit, Amsterdam, 2009.](https://web.archive.org/web/20221209222131/https://spinlab.vu.nl/wp-content/uploads/2016/09/Development_of_modelling_tools_model_interim_technical_report.pdf)
 
 [Rodríguez, J., Omtzigt, A.Q.A., Koomen, E., de Blois, F.S., 3D Visualisations in simulations of future land use: exploring the possibilities of new, standard visualisation tools, International Journal of Digital Earth, 1 (1), pp.148-154, 2008.](http://dx.doi.org/10.1080/17538940701782718)
-Remarks: Click [here](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Rodriguez_etal_2008_abstract.pdf) for the abstract.
+Remarks: Click here for the abstract.
 
-[Koomen, E., De evaluatie van landschap in ruimtegebruiksimulatie, Spinlab Research Memorandum SL-08, Vrije Universiteit, Amsterdam, 2008.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Evaluatie_Landschap_in_ruimtegebruiksimulatie.pdf)
+Koomen, E., De evaluatie van landschap in ruimtegebruiksimulatie, Spinlab Research Memorandum SL-08, Vrije Universiteit, Amsterdam, 2008.
 
-[Bubeck, P., Koomen, E., The use of quantitative evaluation measures in land-use change projections. An inventory of indicators available in the Land Use Scanner, Spinlab Research Memorandum SL-07, Amsterdam, 2008.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Bubeck_Koomen_SL07_v2.pdf)
+[Bubeck, P., Koomen, E., The use of quantitative evaluation measures in land-use change projections. An inventory of indicators available in the Land Use Scanner, Spinlab Research Memorandum SL-07, Amsterdam, 2008.](https://web.archive.org/web/20221209233351/https://spinlab.vu.nl/wp-content/uploads/2016/09/Bubeck_Koomen_SL07_v2.pdf)
 
-[Aerts, J., Sprong, T., Bannink, B., Bessembinder, J., Koomen, E., Jacobs-Crisioni, C.G.W., van der Hoeven, E.M.M.M., Huitema, D., van ’t Klooster, S., Veraart, J., Walraven, A., Jonkman, S.N., Maaskant, B., Bouwer, L.M., De Bruijn, K., Oosterveld, E., Schuurman, H., Peters, K., Ottevanger, W., Immerzeel, W., Droogers, P., Kwadijk, J., Kind, J., Voogt, L., Van der Klis, H., Dellink, R., Affolter, F., Bubeck, Ph., van der Meulen, M., de Lange, G., Bregman, B., van den Brink, H., Buiteveld, H., Drijfhout, S., Feijt, A., Hazeleger, W., van den Hurk, B., Katsman, C., Kattenberg, A., Lenderink, G., Meijgaard, E., Siegmund, P., de Wit, M., Naples, M., Aandacht voor Veiligheid, Leven met Water, Klimaat voor Ruimte, DG Water, Rapportnummer: 009/2008, 2008.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Aandacht_Voor_Veiligheid_rapport_010908.pdf)
+[Aerts, J., Sprong, T., Bannink, B., Bessembinder, J., Koomen, E., Jacobs-Crisioni, C.G.W., van der Hoeven, E.M.M.M., Huitema, D., van ’t Klooster, S., Veraart, J., Walraven, A., Jonkman, S.N., Maaskant, B., Bouwer, L.M., De Bruijn, K., Oosterveld, E., Schuurman, H., Peters, K., Ottevanger, W., Immerzeel, W., Droogers, P., Kwadijk, J., Kind, J., Voogt, L., Van der Klis, H., Dellink, R., Affolter, F., Bubeck, Ph., van der Meulen, M., de Lange, G., Bregman, B., van den Brink, H., Buiteveld, H., Drijfhout, S., Feijt, A., Hazeleger, W., van den Hurk, B., Katsman, C., Kattenberg, A., Lenderink, G., Meijgaard, E., Siegmund, P., de Wit, M., Naples, M., Aandacht voor Veiligheid, Leven met Water, Klimaat voor Ruimte, DG Water, Rapportnummer: 009/2008, 2008.](https://web.archive.org/web/20200930095812/https://spinlab.vu.nl/wp-content/uploads/2016/09/Aandacht_Voor_Veiligheid_rapport_010908.pdf)
 
-[Rodríguez, J., Omtzigt, A.Q.A., Koomen, E., de Blois, F.S., 3D Visualisations in simulations of future land use: exploring the possibilities of new, standard visualisation tools. Paper presented at the Joint Workshop on Visualization and Exploration of Geospatial Data, ISPRS/ICA/DGfK, in: ISPRS/ICA/DGfK 2007, Stuttgart, Germany, 27-29 June, 2007.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/ISPRS_Rodriguez_etal.pdf)
+[Rodríguez, J., Omtzigt, A.Q.A., Koomen, E., de Blois, F.S., 3D Visualisations in simulations of future land use: exploring the possibilities of new, standard visualisation tools. Paper presented at the Joint Workshop on Visualization and Exploration of Geospatial Data, ISPRS/ICA/DGfK, in: ISPRS/ICA/DGfK 2007, Stuttgart, Germany, 27-29 June, 2007.](https://web.archive.org/web/20221205205117/https://spinlab.vu.nl/wp-content/uploads/2016/09/ISPRS_Rodriguez_etal.pdf)
 
-[Loonen, W., Koomen, E., Kuijpers-Linde, M., Calibrating and validating the Land Use Scanner algorithms, in: paper presented at the 15TH European Colloquium on Theoretical and Quantitative Geography, ECTQG 2007, Montreux, Switzerland, 7-11 September, 2007.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Cali_Vali_LUS_ECTQG07.pdf)
+[Loonen, W., Koomen, E., Kuijpers-Linde, M., Calibrating and validating the Land Use Scanner algorithms, in: paper presented at the 15TH European Colloquium on Theoretical and Quantitative Geography, ECTQG 2007, Montreux, Switzerland, 7-11 September, 2007.](https://web.archive.org/web/20221205203136/https://spinlab.vu.nl/wp-content/uploads/2016/09/Cali_Vali_LUS_ECTQG07.pdf)
 
 [Milieu en Natuur Planbureau (2007) Nederland Later: Tweede Duurzaamheidsverkenning, deel Fysieke leefomgeving Nederland](https://www.pbl.nl/sites/default/files/downloads/500127001_met_kaft.pdf)
 
 Loonen, W., Koomen, E., Verburg, P., Kuijpers-Linde, M., Land Use MOdeling System (LUMOS): A Toolbox for Land Use Modeling. Definitiestudie, Spinlab Research Memorandum SL-03, Amsterdam, 2006.
 
-[Dekkers, J.E.C., Koomen, E., De rol van sectorale inputmodellen in ruimtegebruiksimulatie: Onderzoek naar de modellenketen voor de LUMOS toolbox, Spinlab Research Memorandum SL-05, Amsterdam, 2006.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Dekkers_Koomen_Sectorale_inputmodellen_LUMOS_toolbox.pdf)
+Dekkers, J.E.C., Koomen, E., De rol van sectorale inputmodellen in ruimtegebruiksimulatie: Onderzoek naar de modellenketen voor de LUMOS toolbox, Spinlab Research Memorandum SL-05, Amsterdam, 2006.
 
-[Dekkers, J.E.C., Grondprijzen, geschiktheidskaarten en instelling van parameters in het ruimtegebruiksimulatiemodel Ruimtescanner - Technisch achtergrondrapport bij het Project Ruimtelijke Beelden, MNP rapport, 550016005, Bilthoven, 2005.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/550016005.pdf)
+[Dekkers, J.E.C., Grondprijzen, geschiktheidskaarten en instelling van parameters in het ruimtegebruiksimulatiemodel Ruimtescanner - Technisch achtergrondrapport bij het Project Ruimtelijke Beelden, MNP rapport, 550016005, Bilthoven, 2005.](https://web.archive.org/web/20221209233907/https://spinlab.vu.nl/wp-content/uploads/2016/09/550016005.pdf)
 
 Rietveld, P., Koomen, E., De “discrete choice” theorie voor ruimtegebruikmodellering, de economische achtergrond van de Ruimtescanner, in: verslag Lumos symposium, Thema: Landgebruiksmodellering voor beleidsondersteuning, Lumos symposium, Bilthoven, 18 February, 2004.
 
-[Koomen, E., De Ruimtescanner verkend; kwaliteitsaspecten van het informatiesysteem Ruimtescanner, Spinlab Research Memorandum SL-01/Ruimtelijk Planbureau, Amsterdam/Den Haag, 2002.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/RUIMTESCANNER_VERKEND_WEBVERSIE_WQ_0.pdf)
+[Koomen, E., De Ruimtescanner verkend; kwaliteitsaspecten van het informatiesysteem Ruimtescanner, Spinlab Research Memorandum SL-01/Ruimtelijk Planbureau, Amsterdam/Den Haag, 2002.](https://web.archive.org/web/20221210000504/https://spinlab.vu.nl/wp-content/uploads/2016/09/RUIMTESCANNER_VERKEND_WEBVERSIE_WQ_0.pdf)
 Remarks: An indepth discussion of data quality and model issues of the Land Use Scanner
 
-[Scholten, H.J., van de Velde, R.J., Borsboom-van Beurden, J.A.M., Ruimtescanner: informatiesysteem voor de lange termijn verkenning van ruimtegebruik, Nederlandse Geografische Studies, Utrecht/Amsterdam, 2001.](https://spinlab.vu.nl/wp-content/uploads/2016/09/NGSDEFINITIEVEVERSIE_AANGEPAST.pdf)
+[Scholten, H.J., van de Velde, R.J., Borsboom-van Beurden, J.A.M., Ruimtescanner: informatiesysteem voor de lange termijn verkenning van ruimtegebruik, Nederlandse Geografische Studies, Utrecht/Amsterdam, 2001.](https://web.archive.org/web/20221205220536/https://spinlab.vu.nl/wp-content/uploads/2016/09/NGSDEFINITIEVEVERSIE_AANGEPAST.pdf)
 Remarks: Comprehensive description of the Land Use Scanner information system, early validation and calibration efforts, the first practical applications and theoretical backgrounds
 
 Hilferink, M., Rietveld, P., Land Use Scanner: an integrated GIS-based model for long term projections of land use in urban and rural areas, Journal of Geographical Systems, 1 (2), pp.155-177, 1999.
 Remarks: This paper describes the structure of the Land Use Scanner, with emphasis on its mathematical formulation.
 
-[Hilferink, M., Rietveld, P., Land Use Scanner: an integrated GIS-based model for long term projections of land use in urban and rural areas, Tinbergen Institute Discussion Paper, Amsterdam/Rotterdam, 1998.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/RS97MB2_BEWERKT.pdf)
+[Hilferink, M., Rietveld, P., Land Use Scanner: an integrated GIS-based model for long term projections of land use in urban and rural areas, Tinbergen Institute Discussion Paper, Amsterdam/Rotterdam, 1998.](https://web.archive.org/web/20221209230744/https://spinlab.vu.nl/wp-content/uploads/2016/09/RS97MB2_BEWERKT.pdf)
 Remarks: This paper describes the structure of the Land Use Scanner, with emphasis on its mathematical formulation.
 
-[Schotten, C.G.J., van de Velde, R.J., Scholten, H.J., Boersma, W.T., Hilferink, M., Ransijn, M., Rietveld, P., Zut, R., De Ruimtescanner, geïntegreerd ruimtelijk informatiesysteem voor de simulatie van toekomstig ruimtegebruik, RIVM rapport, 711901002, Bilthoven, 1997.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/711901002.pdf)
+Schotten, C.G.J., van de Velde, R.J., Scholten, H.J., Boersma, W.T., Hilferink, M., Ransijn, M., Rietveld, P., Zut, R., De Ruimtescanner, geïntegreerd ruimtelijk informatiesysteem voor de simulatie van toekomstig ruimtegebruik, RIVM rapport, 711901002, Bilthoven, 1997.
 
 
 
 # Dutch Applications
 
-[Claassens, J. Koomen, E., Rijken, B. (2020) Linking socio-economic and biophysical dynamics in spatial planning (2020). Chapter 25 in Geertman, S., and Stillwell, J.C.H. (eds.) Handbook on Planning Support Science. Edward Elgar Publishers:383-396.](http://10.0.16.241/9781788971089.00036)
+[Claassens, J. Koomen, E., Rijken, B. (2020) Linking socio-economic and biophysical dynamics in spatial planning (2020). Chapter 25 in Geertman, S., and Stillwell, J.C.H. (eds.) Handbook on Planning Support Science. Edward Elgar Publishers:383-396.](https://doi.org/10.4337/9781788971089.00036)
 
-[Koomen, E., Dekkers, J.E.C., Broitman, D. (2018) Analysing and simulating urban density; Exploring the difference between policy ambitions and actual trends in the Netherlands. Chapter 7 in: Thill, J-C (ed.) Spatial Analysis and Location Modeling in Urban and Regional Systems. Advances in Geographic Information Science Series, Springer, Berlin/Heidelberg: 145-171.](http://10.0.3.239/978-3-642-37896-6_7)
+[Koomen, E., Dekkers, J.E.C., Broitman, D. (2018) Analysing and simulating urban density; Exploring the difference between policy ambitions and actual trends in the Netherlands. Chapter 7 in: Thill, J-C (ed.) Spatial Analysis and Location Modeling in Urban and Regional Systems. Advances in Geographic Information Science Series, Springer, Berlin/Heidelberg: 145-171.](https://doi.org/10.1007/978-3-642-37896-6_7)
 
 [Claassens, J., Koomen, E., & Rijken, B. C., Actualisering landgebruiksimulatie Deltascenario’s: Achtergronddocument bij Ruimtescanner inzet. Spinlab Research Memorandum SL-12, Vrije Universiteit Amsterdam, Amsterdam, 2017.](https://research.vu.nl/en/publications/actualisering-landgebruiksimulatie-deltascenarios-achtergronddocu)
 
-[Koomen, E., Diogo, V. (2017) Assessing potential future urban heat island patterns following climate scenarios, socio-economic developments and spatial planning strategies. Mitigation and Adaptation Strategies for Global Change 22 (2): 287-306](http://10.0.3.239/s11027-015-9646-z)
+[Koomen, E., Diogo, V. (2017) Assessing potential future urban heat island patterns following climate scenarios, socio-economic developments and spatial planning strategies. Mitigation and Adaptation Strategies for Global Change 22 (2): 287-306](https://doi.org/10.1007/s11027-015-9646-z)
 
-[Rijken, B., Bemmel, B. van, Koomen, E., Sink or swim: exploring the social cost and benefits of water management policies in delta regions in the context of climate change, Abstract and presentation at the 55th ERSA congress, 25-28 August 2015, Lisbon, Portugal. 2015.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Sink_or_Swim_ERSA2015.pdf)
+[Rijken, B., Bemmel, B. van, Koomen, E., Sink or swim: exploring the social cost and benefits of water management policies in delta regions in the context of climate change, Abstract and presentation at the 55th ERSA congress, 25-28 August 2015, Lisbon, Portugal. 2015.](https://web.archive.org/web/20221209215530/https://spinlab.vu.nl/wp-content/uploads/2016/09/Sink_or_Swim_ERSA2015.pdf)
 
 [Koomen, E., Diogo, V., Dekkers, J.E.C., Rietveld P., A utility-based suitability framework for integrated local-scale land-use modelling, Computers, Environment and Urban Systems, 50, pp.1-14, 2015.](http://dx.doi.org/10.1016/j.compenvurbsys.2014.10.002)
 
-[Diogo, V., Koomen, E., Integrating utility-based land-use simulation and local cost-benefit analysis tools to support climate change adaptation and regional development strategies, Abstract and presentation at the Brussels Sustainable Development Summit (BSDS), October 19-20 2015, Brussels, Belgium. 2015.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Integrating_utility-based_land-use_simulation_and_local_cost-benefit_analysis_tools_to_support_climate_change_adaptation_BSDS2015.pdf)
+[Diogo, V., Koomen, E., Integrating utility-based land-use simulation and local cost-benefit analysis tools to support climate change adaptation and regional development strategies, Abstract and presentation at the Brussels Sustainable Development Summit (BSDS), October 19-20 2015, Brussels, Belgium. 2015.](https://web.archive.org/web/20221209235139/https://spinlab.vu.nl/wp-content/uploads/2016/09/Integrating_utility-based_land-use_simulation_and_local_cost-benefit_analysis_tools_to_support_climate_change_adaptation_BSDS2015.pdf)
 
-[van Dijk, B.C., Erop of erover; Introductie op het nieuwe waterveiligheidsbeleid, Bachelor thesis Earth and Economics, VU University, Amsterdam, 2014.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Erop_of_erover_BScThesis_BasVanDijk.pdf)
+[van Dijk, B.C., Erop of erover; Introductie op het nieuwe waterveiligheidsbeleid, Bachelor thesis Earth and Economics, VU University, Amsterdam, 2014.](https://web.archive.org/web/20220518202439/https://spinlab.vu.nl/wp-content/uploads/2016/09/Erop_of_erover_BScThesis_BasVanDijk.pdf)
 Remarks: This thesis applies SPINlab output in an assessment of the efficiency of new flood management strategies
 
-[Schaeffer,M., De invloed van het veranderend landgebruik op de hydrologie, Master thesis UNIGIS MSc in Geographical Information Science, VU University, Amsterdam, 2014.](https://spinlab.vu.nl/websites/unigis/downloads/msc/MSc_Scriptie_De_invloed_van_het_veranderend_landgebruik_op_de_hydrologie_20140307.pdf)
+[Schaeffer,M., De invloed van het veranderend landgebruik op de hydrologie, Master thesis UNIGIS MSc in Geographical Information Science, VU University, Amsterdam, 2014.](https://web.archive.org/web/20221209223442/https://spinlab.vu.nl/websites/unigis/downloads/msc/MSc_Scriptie_De_invloed_van_het_veranderend_landgebruik_op_de_hydrologie_20140307.pdf)
 
 [Koomen, E., Rijken, B., Recent applications of a land-use change model in support of sustainable urban development, in: Lee,D.B., Dias,E.S., Scholten,H.J. (eds.), Geodesign by integrating Design and Geospatial Sciences, Springer-Verlag, Heidelberg, 2014.](http://link.springer.com/chapter/10.1007/978-3-319-08299-8_6)
 
-[Olijve, I., Ruimtelijke veranderingen in de glastuinbouw, Bachelor thesis Earth and Economics, VU University Amsterdam, 2013.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Eindversie_Inge_Olijve.pdf)
+Olijve, I., Ruimtelijke veranderingen in de glastuinbouw, Bachelor thesis Earth and Economics, VU University Amsterdam, 2013.
 
 [Kuhlman, T., Diogo, V., Koomen, E., Exploring the potential of reed as a bioenergy crop in the Netherlands, Biomass and Bioenergy, 55, pp.41-52, 2013.](http://dx.doi.org/10.1016/j.biombioe.2012.06.024)
 
-[Olsthoorn, J., Koomen, E., Dekkers, J.E.C., Ruimtelijke verkenning Veenkoloniën 2040, Deelrapport Geodan Next, in opdracht van Stuurgroep Agenda voor de Veenkoloniën, Geodan Next, Amsterdam, 2011.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Veenkolonien_deelrapport_def.pdf)
+[Olsthoorn, J., Koomen, E., Dekkers, J.E.C., Ruimtelijke verkenning Veenkoloniën 2040, Deelrapport Geodan Next, in opdracht van Stuurgroep Agenda voor de Veenkoloniën, Geodan Next, Amsterdam, 2011.](https://web.archive.org/web/20221209222732/https://spinlab.vu.nl/wp-content/uploads/2016/09/Veenkolonien_deelrapport_def.pdf)
 
 [Koomen, E., Koekoek, A., Dijk, E., Simulating Land-use Change in a Regional Planning Context, Applied Spatial Analysis and Policy, 4 (4), pp.223-247, 2011.](http://dx.doi.org/10.1007/s12061-010-9053-5)
 
-[Jacobs-Crisioni, C.G.W., Koomen, E., A GIS-assisted method for defining an integrated vision of a climate proof Groningen, in: Painho, M., Santos, M.Y., Pundt, H. (eds.), Geospatial Thinking; Proceedings of AGILE 2010, The 13th AGILE International Conference on Geographic Information Science, Guimarães, Portugal, 2010.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/A_GIS-assisted_method_for_defining_an_integrated_vision_of_a_climate_proof_Groningen_AGILE2010.pdf)
+[Jacobs-Crisioni, C.G.W., Koomen, E., A GIS-assisted method for defining an integrated vision of a climate proof Groningen, in: Painho, M., Santos, M.Y., Pundt, H. (eds.), Geospatial Thinking; Proceedings of AGILE 2010, The 13th AGILE International Conference on Geographic Information Science, Guimarães, Portugal, 2010.](https://web.archive.org/web/20200930085534/https://spinlab.vu.nl/wp-content/uploads/2016/09/A_GIS-assisted_method_for_defining_an_integrated_vision_of_a_climate_proof_Groningen_AGILE2010.pdf)
 
-[van den Bergh, D., Berendsen, R., Gerritsen, M., Mes, R., van Nistelrooij, H., Koomen, E., Loonen, W., Ruimtelijke klimaatscan; Methodiek ontwikkeling, case Zuid Holland, Xplorelab, provincie Zuid Holland, Den Haag, 2009.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Ruimtelijke_klimaatscan_case_Zuid_Holland.pdf)
+[van den Bergh, D., Berendsen, R., Gerritsen, M., Mes, R., van Nistelrooij, H., Koomen, E., Loonen, W., Ruimtelijke klimaatscan; Methodiek ontwikkeling, case Zuid Holland, Xplorelab, provincie Zuid Holland, Den Haag, 2009.](https://web.archive.org/web/20221209221341/https://spinlab.vu.nl/wp-content/uploads/2016/09/Ruimtelijke_klimaatscan_case_Zuid_Holland.pdf)
 
-[Jacobs-Crisioni, C.G.W., Koomen, E., Roggema, R., Integratie van sectorale adaptatiemaatregelen voor een klimaatbestendige provincie Groningen, in: Abstractbundel PBL Ruimteconferentie 2009, PBL Ruimteconferentie '09, Rotterdam, 3 November, 2009.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Abstract_presentatie_visie_integratie_def.pdf)
+[Jacobs-Crisioni, C.G.W., Koomen, E., Roggema, R., Integratie van sectorale adaptatiemaatregelen voor een klimaatbestendige provincie Groningen, in: Abstractbundel PBL Ruimteconferentie 2009, PBL Ruimteconferentie '09, Rotterdam, 3 November, 2009.](https://web.archive.org/web/20221205221800/https://spinlab.vu.nl/wp-content/uploads/2016/09/Abstract_presentatie_visie_integratie_def.pdf)
 
-[Jacobs-Crisioni, C.G.W., Koomen, E., Roggema, R., Towards an integrated vision of a climateproof Groningen, Report for the province of Groningen, Groningen, 2009.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Def_doc_VU_integratie.pdf)
+[Jacobs-Crisioni, C.G.W., Koomen, E., Roggema, R., Towards an integrated vision of a climateproof Groningen, Report for the province of Groningen, Groningen, 2009.](https://web.archive.org/web/20221209215159/https://spinlab.vu.nl/wp-content/uploads/2016/09/Def_doc_VU_integratie.pdf)
 
-[van der Hoeven, E.M.M.M., Koomen, E., Jacobs-Crisioni, C.G.W., Beknopte beschrijving van sociaaleconomische scenario's voor het jaar 2100, Studie in het kader van het project Aandacht voor Veiligheid, Vrije Universiteit, Amsterdam, 2008.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/VdHoeven_Koomen_Jacobs_Storylines_2100.pdf)
+van der Hoeven, E.M.M.M., Koomen, E., Jacobs-Crisioni, C.G.W., Beknopte beschrijving van sociaaleconomische scenario's voor het jaar 2100, Studie in het kader van het project Aandacht voor Veiligheid, Vrije Universiteit, Amsterdam, 2008.
 
-[GIS magazine](http://www.gismagazine.nl/)[Koomen, E., van der Hoeven, E.M.M.M., De toekomst in kaart; simulaties van veranderend ruimtegebruik, GIS magazine, 6 (1), pp.6-8, 2008.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Koomen_VanderHoeven_GISmagazine_1_2008.pdf)
+[GIS magazine](http://www.gismagazine.nl/)[Koomen, E., van der Hoeven, E.M.M.M., De toekomst in kaart; simulaties van veranderend ruimtegebruik, GIS magazine, 6 (1), pp.6-8, 2008.](https://web.archive.org/web/20221205212033/https://spinlab.vu.nl/wp-content/uploads/2016/09/Koomen_VanderHoeven_GISmagazine_1_2008.pdf)
 
-[AGILE 2008](http://dx.doi.org/10.1007/978-3-540-78946-8)[Koomen, E., Loonen, W., Hilferink, M., Climate-change adaptations in land-use planning; a scenario-based approach, in: Bernard, L., Friis-Christensen, A., Pundt, H. (eds.), The European Information Society; Taking Geoinformation Science One Step Further. Proceedings of the 11th International Conference on Geographic Information Science, Springer, Berlin, 2008.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Climate-change_adaptations_in_land-use_planning_abstract.pdf)
+[AGILE 2008](http://dx.doi.org/10.1007/978-3-540-78946-8)[Koomen, E., Loonen, W., Hilferink, M., Climate-change adaptations in land-use planning; a scenario-based approach, in: Bernard, L., Friis-Christensen, A., Pundt, H. (eds.), The European Information Society; Taking Geoinformation Science One Step Further. Proceedings of the 11th International Conference on Geographic Information Science, Springer, Berlin, 2008.](https://web.archive.org/web/20221205203314/https://spinlab.vu.nl/wp-content/uploads/2016/09/Climate-change_adaptations_in_land-use_planning_abstract.pdf)
 Remarks: Lecture Notes in Geoinformation and Cartography Series
 
-[Koomen, E., van der Hoeven, E.M.M.M., The Netherlands climate proof; what will the country look like in 2040?, Geoinformatics, 11 (5), pp.26-27, 2008.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Netherlands_climate_proof_geoinformatics.pdf)
+Koomen, E., van der Hoeven, E.M.M.M., The Netherlands climate proof; what will the country look like in 2040?, Geoinformatics, 11 (5), pp.26-27, 2008.
 
-[Koomen, E., Loonen, W., Koekoek, A., Beschrijving en uitwisseling regionale Ruimtescanner toepassingen, Geodan Next, Amsterdam, 2008.](https://spinlab.vu.nl/wp-content/uploads/2016/09/Beschrijving_en_uitwisseling_regionale_Ruimtescanner_toepassingen.pdf)
+[Koomen, E., Loonen, W., Koekoek, A., Beschrijving en uitwisseling regionale Ruimtescanner toepassingen, Geodan Next, Amsterdam, 2008.](https://web.archive.org/web/20221209222250/https://spinlab.vu.nl/wp-content/uploads/2016/09/Beschrijving_en_uitwisseling_regionale_Ruimtescanner_toepassingen.pdf)
 
-[Jacobs-Crisioni, C.G.W., Koomen, E., Globale ruimtelijke evaluatie van veiligheidsstrategieën. Achtergrond rapport voor de studie Aandacht voor Veiligheid, Vrije Universiteit, Amsterdam, 2008.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Jacobs_Koomen_Evaluatie_Veiligheidsstrategieen.pdf)
+[Jacobs-Crisioni, C.G.W., Koomen, E., Globale ruimtelijke evaluatie van veiligheidsstrategieën. Achtergrond rapport voor de studie Aandacht voor Veiligheid, Vrije Universiteit, Amsterdam, 2008.](https://web.archive.org/web/20221209215622/https://spinlab.vu.nl/wp-content/uploads/2016/09/Jacobs_Koomen_Evaluatie_Veiligheidsstrategieen.pdf)
 
-[Riedijk, A., van Wilgenburg, R., Koomen, E., Borsboom-van Beurden, J.A.M., Integrated scenarios of socio-economic and climate change; a framework for the ‘Climate changes Spatial Planning’ program, Spinlab Research Memorandum SL-06, Amsterdam, 2007.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Riedijk_etal_2007_LANDS_integrated_scenarios.pdf)
+[Riedijk, A., van Wilgenburg, R., Koomen, E., Borsboom-van Beurden, J.A.M., Integrated scenarios of socio-economic and climate change; a framework for the ‘Climate changes Spatial Planning’ program, Spinlab Research Memorandum SL-06, Amsterdam, 2007.](https://web.archive.org/web/20221209231103/https://spinlab.vu.nl/wp-content/uploads/2016/09/Riedijk_etal_2007_LANDS_integrated_scenarios.pdf)
 
-[Koomen, E., Loonen, W., Kuijpers-Linde, M., Localising the land-use impact of global climate change; integration of sector-specific adaptation measures with the Land Use Scanner, in: Addink, E., Barendregt, A., Ettema, D., Karssenberg, D., de Nijs, T. (eds.), Framing Land Use Dynamics II - abstractbook. International conference, FLUD-II, Utrecht University, the Netherlands, 18-20 April, 2007.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/localising_LU_impact_CC_FLUDII2007.pdf)
+[Koomen, E., Loonen, W., Kuijpers-Linde, M., Localising the land-use impact of global climate change; integration of sector-specific adaptation measures with the Land Use Scanner, in: Addink, E., Barendregt, A., Ettema, D., Karssenberg, D., de Nijs, T. (eds.), Framing Land Use Dynamics II - abstractbook. International conference, FLUD-II, Utrecht University, the Netherlands, 18-20 April, 2007.](https://web.archive.org/web/20221205202213/https://spinlab.vu.nl/wp-content/uploads/2016/09/localising_LU_impact_CC_FLUDII2007.pdf)
 
 [Kuiper, R., Borsboom, J., Bouwman, A., Kuijpers-Linde, M., Loonen, W., Ruimtelijk beeld trendscenario 2040: Waarheen met Nederland?, NovaTerra, 6 (3), pp.26-29, 2006.](http://www.habiforum.nl/?nID=1097)
 
 Kuhlman, T., Tabeau, A., Gaaff, A., van Tongeren, F., Dekkers, J.E.C., Future land-use change in the Netherlands: an analysis based on a chain of models, Agrarwirtschaft, 55 (5/6), pp.238-247, 2006.
 
-[Koomen, E., De toekomstige inrichting van Nederland, Klimaatmagazine, september, pp.27, 2006.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Toekomstige_inrichting_van_NL_klimaatmagazine_sept06.pdf)
+Koomen, E., De toekomstige inrichting van Nederland, Klimaatmagazine, september, pp.27, 2006.
 
-[Kuhlman, T., Tabeau, A., Gaaff, A., van Tongeren, F., Dekkers, J.E.C., Linking models in land use simulation: Application of the Land Use Scanner to changes in agricultural area, in: Proceedings of the 45th congress of the European Regional Science Association, 45th congress of the European Regional Science Association, Amsterdam, 23-27 August, 2005.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Kuhlman_etal_linkingmodels.pdf)
+[Kuhlman, T., Tabeau, A., Gaaff, A., van Tongeren, F., Dekkers, J.E.C., Linking models in land use simulation: Application of the Land Use Scanner to changes in agricultural area, in: Proceedings of the 45th congress of the European Regional Science Association, 45th congress of the European Regional Science Association, Amsterdam, 23-27 August, 2005.](https://web.archive.org/web/20221205210229/https://spinlab.vu.nl/wp-content/uploads/2016/09/Kuhlman_etal_linkingmodels.pdf)
 
-[Koomen, E., De toekomst van Noord-Holland; simulatie van veranderend ruimtegebruik met de Ruimtescanner, Agroinformatica, 2005 (2), pp.17-21, 2005.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Koomen_2005_Agroinformatica.pdf)
+[Koomen, E., De toekomst van Noord-Holland; simulatie van veranderend ruimtegebruik met de Ruimtescanner, Agroinformatica, 2005 (2), pp.17-21, 2005.](https://web.archive.org/web/20221205204459/https://spinlab.vu.nl/wp-content/uploads/2016/09/Koomen_2005_Agroinformatica.pdf)
 
-[Koomen, E., Kuhlman, T., Groen, J., Bouwman, A., Simulating the future of agricultural land use in the Netherlands, Tijdschrift voor Economische en Sociale Geografie, 96 (2), pp.218-224, 2005.](https://doi-org.vu-nl.idm.oclc.org/10.1111/j.1467-9663.2005.00452.x)
+[Koomen, E., Kuhlman, T., Groen, J., Bouwman, A., Simulating the future of agricultural land use in the Netherlands, Tijdschrift voor Economische en Sociale Geografie, 96 (2), pp.218-224, 2005.](https://doi.org/10.1111/j.1467-9663.2005.00452.x)
 
-[Koomen, E., Kuhlman, T., Loonen, W., Ritsema van Eck, J., De Ruimtescanner in ‘Ruimte voor landbouw’; data- en modelaanpassingen, Spinlab Research Memorandum SL-02, Amsterdam, 2005.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Ruimtescanner_in_ruimte_voor_landbouw.pdf)
+[Koomen, E., Kuhlman, T., Loonen, W., Ritsema van Eck, J., De Ruimtescanner in ‘Ruimte voor landbouw’; data- en modelaanpassingen, Spinlab Research Memorandum SL-02, Amsterdam, 2005.](https://web.archive.org/web/20221209224642/https://spinlab.vu.nl/wp-content/uploads/2016/09/Ruimtescanner_in_ruimte_voor_landbouw.pdf)
 
-[Dekkers, J.E.C., Koomen, E., Simulations of Future Land Use for Water Management: Assessing the suitability for scenario-based modelling, in: Proceedings of the 45th congress of the European Regional Science Association, 45th congress of the European Regional Science Association, Amsterdam, 23-27 August, 2005.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/dekkerskoomenLanduseWatermanagement.pdf)
+[Dekkers, J.E.C., Koomen, E., Simulations of Future Land Use for Water Management: Assessing the suitability for scenario-based modelling, in: Proceedings of the 45th congress of the European Regional Science Association, 45th congress of the European Regional Science Association, Amsterdam, 23-27 August, 2005.](https://web.archive.org/web/20221209234645/https://spinlab.vu.nl/wp-content/uploads/2016/09/dekkerskoomenLanduseWatermanagement.pdf)
 
 Borsboom-van Beurden, J.A.M., Boersma, W.T., Bouwman, A.A., Crommentuijn, L.E.M., Dekkers, J.E.C., Koomen, E., Ruimtelijke Beelden - Visualisatie van een veranderd Nederland in 2030, RIVM rapport, 550016003, Bilthoven, 2005.
-Remarks: There are two links: one to the report (RIVM) and one to a [newspaper article](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/NCR_10012005_RB.jpg) related to the report
+Remarks: There are two links: one to the report (RIVM) and one to a newspaper article related to the report
 
 [Rietveld, P., Wagtendonk, A.J., The location of new residential areas and the preservation of open space; experiences in the Netherlands, Environment and Planning A, 11 (46), 2004.](https://web.archive.org/web/20050524140713/http://www.envplan.com:80/epa/abstracts/a36/a36200.html)
 
-[Koomen, E., Evaluating land use simulations: the application of policy related functional indicators in Dutch studies of future land use, in: Integrated Assessment of the Land System; The Future of Land Use, Proceedings of an International Workshop, Department of Environmental Sciences Wageningen University/ Institute for Environmental Studies (IVM) Vrije Universiteit, Amsterdam, the Netherlands, 28-30 October, 2004.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Evaluating_land_use_simulations_LUCCworkshop2004.pdf)
+[Koomen, E., Evaluating land use simulations: the application of policy related functional indicators in Dutch studies of future land use, in: Integrated Assessment of the Land System; The Future of Land Use, Proceedings of an International Workshop, Department of Environmental Sciences Wageningen University/ Institute for Environmental Studies (IVM) Vrije Universiteit, Amsterdam, the Netherlands, 28-30 October, 2004.](https://web.archive.org/web/20221205221830/https://spinlab.vu.nl/wp-content/uploads/2016/09/Evaluating_land_use_simulations_LUCCworkshop2004.pdf)
 Remarks: Report number: W-05/04 Department of Environmental Sciences Wageningen University/ Institute for Environmental Studies (IVM) Vrije Universiteit
 
-[Koomen, E., Groen, J., Toekomstig ruimtegebruik in kaart; model en ontwerpbenaderingen voor het simuleren van ruimtegebruik, Stedebouw en Ruimtelijke Ordening, 85 (4), 2004.](https://spinlab.vu.nl/wp-content/uploads/2016/09/ToekomstigRuimtegebruikOpKaart_SROnr4.pdf)
+[Koomen, E., Groen, J., Toekomstig ruimtegebruik in kaart; model en ontwerpbenaderingen voor het simuleren van ruimtegebruik, Stedebouw en Ruimtelijke Ordening, 85 (4), 2004.](https://web.archive.org/web/20221205210502/https://spinlab.vu.nl/wp-content/uploads/2016/09/ToekomstigRuimtegebruikOpKaart_SROnr4.pdf)
 
 Koomen, E., Groen, J., Evaluating future urbanisation patterns in the Netherlands, in: Proceedings of the 44th congress of the European Regional Science Association, 44th congress of the European Regional Science Association, Porto, 25-29 August, 2004.
 
-[Groen, J., Koomen, E., Ritsema van Eck, J., Piek, M., Scenario's in kaart; Model- en ontwerpbenaderingen voor toekomstig ruimtegebruik, RPB rapport, Nai Uitgevers, Rotterdam, 2004.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/scenarios_in_kaart.pdf)
+[Groen, J., Koomen, E., Ritsema van Eck, J., Piek, M., Scenario's in kaart; Model- en ontwerpbenaderingen voor toekomstig ruimtegebruik, RPB rapport, Nai Uitgevers, Rotterdam, 2004.](https://web.archive.org/web/20221205214619/https://spinlab.vu.nl/wp-content/uploads/2016/09/scenarios_in_kaart.pdf)
 
-[de Nijs, T., Boersma, W., Koomen, E., Validation of the Dutch Land Use MOdelling System (LUMOS), in: Integrated Assessment of the Land System; The Future of Land Use, Proceedings of an International Workshop, Department of Environmental Sciences Wageningen University/ Institute for Environmental Studies (IVM) Vrije Universiteit, Amsterdam, the Netherlands, 28-30 October, 2004.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/validation_LUMOS_abstract_LUCCworkshop2004.pdf)
+[de Nijs, T., Boersma, W., Koomen, E., Validation of the Dutch Land Use MOdelling System (LUMOS), in: Integrated Assessment of the Land System; The Future of Land Use, Proceedings of an International Workshop, Department of Environmental Sciences Wageningen University/ Institute for Environmental Studies (IVM) Vrije Universiteit, Amsterdam, the Netherlands, 28-30 October, 2004.](https://web.archive.org/web/20221205210151/https://spinlab.vu.nl/wp-content/uploads/2016/09/validation_LUMOS_abstract_LUCCworkshop2004.pdf)
 Remarks: Report number: W-05/04 Department of Environmental Sciences Wageningen University/ Institute for Environmental Studies (IVM) Vrije Universiteit
 
 Kuhlman, T., Koomen, E., Groen, J., Bouwman, A., Simulating agricultural land use change in the Netherlands, paper presented at the international workshop "Transition in agriculture and future land use patterns", 1-3 December, 2003.
@@ -178,29 +179,29 @@ Koomen, E., Dekkers, J.E.C., Landgebruikssimulatie voor Droogtestudie RIZA - Aan
 
 Koomen, E., Groen, J., Borsboom-van Beurden, J., Kuhlman, T., Rural land use dynamics, in: Dijst, M., Schot, P., de Jong, K. (eds.), Reviewed abstracts of the Framing Land Use Dynamics conference, Framing Land Use Dynamics, Utrecht, 16-18 April, 2003.
 
-[Groen, J., Kuhlman, J., Koomen, E., Hoofdstuk 4 Landbouw, in: Gordijn, H., Derksen, W., Groen, J., Pálsdóttir, L., Piek, M., Pieterse, N., Snellen, D. (eds.), De ongekende ruimte verkend, Nai Uitgevers, Rotterdam, 2003.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Landbouw_hoofdstuk_in_De_ongekende_ruimte_verkend.pdf)
+[Groen, J., Kuhlman, J., Koomen, E., Hoofdstuk 4 Landbouw, in: Gordijn, H., Derksen, W., Groen, J., Pálsdóttir, L., Piek, M., Pieterse, N., Snellen, D. (eds.), De ongekende ruimte verkend, Nai Uitgevers, Rotterdam, 2003.](https://web.archive.org/web/20221209234209/https://spinlab.vu.nl/wp-content/uploads/2016/09/Landbouw_hoofdstuk_in_De_ongekende_ruimte_verkend.pdf)
 
 Dekkers, J.E.C., Koomen, E., Vlaanderen, N., Peereboom, I., Simulation of future land use for water management, in: Dijst, M., Schot, P., de Jong, K. (eds.), Reviewed abstracts of the Framing Land Use Dynamics conference, Framing Land Use Dynamics, Utrecht, 16-18 April, 2003.
 
 Koomen, E., Dekkers, J.E.C., Landgebruikssimulatie voor Droogtestudie RIZA - Basisscenario-uitwerking, Vrije Universiteit, Amsterdam, 2002.
 
-[Koomen, E., Groen, J., Borsboom, J., Scholten, H.J., Modelling the fragmentation of open space, a framework for assessing the impact of land use change on open space, in: Proceedings of the 42nd congress of the European Regional Science Association, 42nd congress of the European Regional Science Association, Dortmund, Germany, 2002.](https://spinlab.vu.nl/wp-content/uploads/2016/09/MODELLINGTHEFRAGMENTATIONOFOPENSPACE.pdf)
+[Koomen, E., Groen, J., Borsboom, J., Scholten, H.J., Modelling the fragmentation of open space, a framework for assessing the impact of land use change on open space, in: Proceedings of the 42nd congress of the European Regional Science Association, 42nd congress of the European Regional Science Association, Dortmund, Germany, 2002.](https://web.archive.org/web/20221205205356/https://spinlab.vu.nl/wp-content/uploads/2016/09/MODELLINGTHEFRAGMENTATIONOFOPENSPACE.pdf)
 
-[Koomen, E., Buurman, J.J.G., Economic theory and land prices in land use modelling, in: Proceedings of 5th AGILE Conference on Geographic Information Science, 5th AGILE Conference on GIS, Palma Balearic Islands, Spain, 2002.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/ECONTHEORY_AGILE2002.pdf)
+[Koomen, E., Buurman, J.J.G., Economic theory and land prices in land use modelling, in: Proceedings of 5th AGILE Conference on Geographic Information Science, 5th AGILE Conference on GIS, Palma Balearic Islands, Spain, 2002.](https://web.archive.org/web/20221205201815/https://spinlab.vu.nl/wp-content/uploads/2016/09/ECONTHEORY_AGILE2002.pdf)
 Remarks: Comparison of the land prices in the Land Use Scanner model with real world land prices.
 
 Schotten, C.G.J., Goetgeluk, R., Hilferink, M., Rietveld, P., Scholten, H.J., Residential construction, land use and the environment. Simulations for The Netherlands using a GIS-based land use model, Environmental Modeling and Assessment, 6, pp.133-143, 2001.
 
-[Schotten, C.G.J., Goetgeluk, R., Hilferink, M., Rietveld, P., Scholten, H.J., Residential construction, land use and the environment. Simulations for The Netherlands using a GIS-based land use model, Environmental Modeling and Assessment, 6, pp.133-143, 2001.](https://spinlab.vu.nl/wp-content/uploads/2016/09/SPACEENVIRONMENTR1_BEWERKT.pdf)
+[Schotten, C.G.J., Goetgeluk, R., Hilferink, M., Rietveld, P., Scholten, H.J., Residential construction, land use and the environment. Simulations for The Netherlands using a GIS-based land use model, Environmental Modeling and Assessment, 6, pp.133-143, 2001.](https://web.archive.org/web/20221205222500/https://spinlab.vu.nl/wp-content/uploads/2016/09/SPACEENVIRONMENTR1_BEWERKT.pdf)
 Remarks: Describes the simulation of future land use and its possible environmental impact in a reference study for policy development.
 
-[Wagtendonk, A.J., Rietveld, P., Ruimtelijke ontwikkelingen woningbouw Nederland 1980 – 1995; Een historisch-kwantitatieve analyse van de ruimtelijke ontwikkelingen in de woningbouw 1980 – 1995 ter ondersteuning van de Omgevings-effectrapportage Vijfde Nota Ruimtelijke Ordening, internal VU report, Vrije Universiteit, Amsterdam, 2000.](https://spinlab.vu.nl/wp-content/uploads/2016/09/RUIMTELIJKEONTWIKKELINGENWONINGBOUWNL_0.pdf)
+[Wagtendonk, A.J., Rietveld, P., Ruimtelijke ontwikkelingen woningbouw Nederland 1980 – 1995; Een historisch-kwantitatieve analyse van de ruimtelijke ontwikkelingen in de woningbouw 1980 – 1995 ter ondersteuning van de Omgevings-effectrapportage Vijfde Nota Ruimtelijke Ordening, internal VU report, Vrije Universiteit, Amsterdam, 2000.](https://web.archive.org/web/20221205215733/https://spinlab.vu.nl/wp-content/uploads/2016/09/RUIMTELIJKEONTWIKKELINGENWONINGBOUWNL_0.pdf)
 
 [Scholten, H.J., van de Velde, R.J., Rietveld, P., Hilferink, M., Spatial information infrastructure for scenario planning: the development of a land use planner for Holland, in: Stillwell, J.C.H., Geertman, S., Openshaw, S. (eds.), Geographical Information and Planning, Springer-Verlag, Berlin, 1999.](http://www.springer.com/east/home?SGWID=5-102-0-0-0&referer=www.springeronline.com)
 
-[van de Velde, R.J., Schotten, C.G.J., van de Waals, J.F.M., Boersma, W.T., Oude Munnik, J.M., Ransijn, M., De Ruimteclaims en ruimtelijke ontwikkelingen in de zoekgebieden voor de toekomstige nationale luchtvaartinfrastructuur (TNLI); Quick scan met Ruimtescanner, RIVM rapport, 711901024, Bilthoven, 1997.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/tnli.pdf)
+[van de Velde, R.J., Schotten, C.G.J., van de Waals, J.F.M., Boersma, W.T., Oude Munnik, J.M., Ransijn, M., De Ruimteclaims en ruimtelijke ontwikkelingen in de zoekgebieden voor de toekomstige nationale luchtvaartinfrastructuur (TNLI); Quick scan met Ruimtescanner, RIVM rapport, 711901024, Bilthoven, 1997.](https://web.archive.org/web/20221209231234/https://spinlab.vu.nl/wp-content/uploads/2016/09/tnli.pdf)
 
-[Schotten, C.G.J., Boersma, W.T., Groen, J., van de Velde, R.J., Simulatie van de ruimtelijke perspectieven 2030, RIVM rapport, 711901004, Bilthoven, 1997.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/rp2030nl.pdf)
+[Schotten, C.G.J., Boersma, W.T., Groen, J., van de Velde, R.J., Simulatie van de ruimtelijke perspectieven 2030, RIVM rapport, 711901004, Bilthoven, 1997.](https://web.archive.org/web/20221209234355/https://spinlab.vu.nl/wp-content/uploads/2016/09/rp2030nl.pdf)
 
 
 
@@ -210,7 +211,7 @@ Remarks: Describes the simulation of future land use and its possible environmen
 
 [Batista, F., Lavalle, C., Koomen, E., A procedure to obtain a refined European land use/cover map, Journal of Land Use Science, 8 (3), pp.255-283, 2013.](http://dx.doi.org/10.1080/1747423X.2012.667450)
 
-[de Moel. H., Koks, E.E., Dekkers, J.E.C., Lassche, M.R., Bouwer, L.M., Methods for future land-use projections for Flanders, Second Valorisation Report of the CcASPAR Project, Institute for Environmental Studies, Amsterdam, 2012.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/VR2_final_110412.pdf)
+[de Moel. H., Koks, E.E., Dekkers, J.E.C., Lassche, M.R., Bouwer, L.M., Methods for future land-use projections for Flanders, Second Valorisation Report of the CcASPAR Project, Institute for Environmental Studies, Amsterdam, 2012.](https://web.archive.org/web/20221209220513/https://spinlab.vu.nl/wp-content/uploads/2016/09/VR2_final_110412.pdf)
 
 [Verburg, P.H., Lesschen, J.P., Koomen, E., Perez-Soba, M., Simulating land use policies targeted to protect biodiversity in Europe with the CLUE-Scanner model, in: Trisurat, Y., Shrestha, R.P., Alkemade, R. (eds.), Land Use, Climate Change and Biodiversity Modeling: Perspectives and Applications, IGI Global, Hershey, PA, USA, 2011.](http://www.igi-global.com/bookstore/chapter.aspx?titleid=53749)
 
@@ -222,18 +223,20 @@ Remarks: Describes the simulation of future land use and its possible environmen
 
 Koomen, E., Improvement of the land allocation in the EUClueScanner100 model, Final Report to the European Commission, Joint Research Centre, Vrije Universiteit, Amsterdam, 2011.
 
-[Snelder, M., Land use modelling of Austria with the EuClueScanner; Calibration and validation of explanatory factors, Bachelor thesis Earth and Economics, VU University Amsterdam, 2010.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Snelder_Martijn_Land_use_modelling_Austria.pdf)
+[Snelder, M., Land use modelling of Austria with the EuClueScanner; Calibration and validation of explanatory factors, Bachelor thesis Earth and Economics, VU University Amsterdam, 2010.](https://web.archive.org/web/20200930101309/https://spinlab.vu.nl/wp-content/uploads/2016/09/Snelder_Martijn_Land_use_modelling_Austria.pdf)
 
 [Perez-Soba, M., Verburg, P.H., Koomen, E., Hilferink, M., Benito, P., Lesschen, J.P., Banse, M., Woltjer, G., Eickhout, B., Prins, A.-G., Staritsky, I., Land use modelling - implementation; Preserving and enhancing the environmental benefits of land-use services, Final report to the European Commission, DG Environment, Alterra Wageningen UR/ Geodan Next/ Object Vision/ BIOS/ LEI and PBL, Wageningen, 2010.](http://ec.europa.eu/environment/enveco/studies.htm#7)
-Remarks: The executive summary can be found [here](https://spinlab.vu.nl/wp-content/uploads/2016/09/Enveco7_2010_exec_sum_land_use.pdf).
+Remarks: The executive summary can be found [here](https://web.archive.org/web/20190916100619/https://spinlab.vu.nl/wp-content/uploads/2016/09/Enveco7_2010_exec_sum_land_use.pdf).
 
-[Koomen, E., Hilferink, M., Van der Beek, M., Perez-Soba, M., Verburg, P.H., EU-ClueScanner tutorial; using the 1km application for DG Environment, Geodan Next, Amsterdam, 2010.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/EUClueScanner1km_Tutorial.pdf)
+[Koomen, E., Hilferink, M., Van der Beek, M., Perez-Soba, M., Verburg, P.H., EU-ClueScanner tutorial; using the 1km application for DG Environment, Geodan Next, Amsterdam, 2010.](https://web.archive.org/web/20221209222926/https://spinlab.vu.nl/wp-content/uploads/2016/09/EUClueScanner1km_Tutorial.pdf)
 
 Koomen, E., Diogo, V., Hilferink, M., van der Beek, M., EU-ClueScanner100m; model description and validation results. Commissioned by EC-JRC, project reference: IES/H/2008/01/11/NC, Vrije Universiteit, Amsterdam, 2010.
 
-[Hoymann, J., Koomen, E., Dekkers, J.E.C., Phan-Drost, N., Pilz, H., Hewing, M., Manual ElbeScanner. Simulating residential land use changes in scenarios, Report project GLOWA-Elbe III, TU Berlin/VU University, Berlin/Amsterdam, 2010.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Manual_Land_Use_Scanner_Elbe.pdf)
+[Hoymann, J., Goetzke, R., Die Zukunft der Landnutzung in Deutschland: Darstellung eines methodischen Frameworks, Raumforschung und Raumordnung 72(3), 2014.](https://doi.org/10.1007/s13147-014-0290-y)
 
-[Hoymann, J., Dekkers, J.E.C., Koomen, E., Scenarios der Siedlungsflachenentwicklung im Elbeeinzugsgebiet, chapter 2.5, in: Wechsung, F., Hartje, V., Kaden, S., Behrendt, H., Hansjürgens, B., Gräfe, P. (eds.), Wirkungen des globalen Wandels auf den Wasserkreislauf im Elbegebiet–Risiken und Optionen. PIK Report, Potsdam Institute for Climate Impact Research, Potsdam, 2010.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Szenarien_der_Siedlungsflachenentwickelung_im_Elbeeinzugsgebiet.pdf)
+[Hoymann, J., Koomen, E., Dekkers, J.E.C., Phan-Drost, N., Pilz, H., Hewing, M., Manual ElbeScanner. Simulating residential land use changes in scenarios, Report project GLOWA-Elbe III, TU Berlin/VU University, Berlin/Amsterdam, 2010.](https://web.archive.org/web/20221209233926/https://spinlab.vu.nl/wp-content/uploads/2016/09/Manual_Land_Use_Scanner_Elbe.pdf)
+
+[Hoymann, J., Dekkers, J.E.C., Koomen, E., Scenarios der Siedlungsflachenentwicklung im Elbeeinzugsgebiet, chapter 2.5, in: Wechsung, F., Hartje, V., Kaden, S., Behrendt, H., Hansjürgens, B., Gräfe, P. (eds.), Wirkungen des globalen Wandels auf den Wasserkreislauf im Elbegebiet–Risiken und Optionen. PIK Report, Potsdam Institute for Climate Impact Research, Potsdam, 2010.](https://web.archive.org/web/20221205202021/https://spinlab.vu.nl/wp-content/uploads/2016/09/Szenarien_der_Siedlungsflachenentwickelung_im_Elbeeinzugsgebiet.pdf)
 
 [Hoymann, J., Koomen, E., Dekkers, J.E.C., Tool Land Use Scanner. Dokumentation und Hilfe. In: DHI-WASY (Hrsg,): Handbuch der Elbe Expert Toolbox. Manual und Online Hilfe, 2010.](http://www.glowa-elbe.de/pdf/Schlussbericht_Glowa-Elbe_III/Kapitel_3/Anlage_2_EET-Handbuch.pdf)
 
@@ -244,7 +247,7 @@ Remarks: Book can be ordered through the publisher. This book also contains a lo
 
 Stillwell. J.C.H., Scholten, H.J., Land Use Simulation for Europe, GeoJournal Library, ( ), Kluwer, Dordrecht, 2001.
 
-[Schotten, C.G.J., Heunks, C., Wagtendonk, A.J., Buurman, J.J.G., de Zeeuw, C.J., Kramer, H., Boersma, W.T., Simulating Europe in the 21th century, NRSP-2 report 00-22, Delft, 2001.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/FINAL_SIMRAP_BCRS.pdf)
+[Schotten, C.G.J., Heunks, C., Wagtendonk, A.J., Buurman, J.J.G., de Zeeuw, C.J., Kramer, H., Boersma, W.T., Simulating Europe in the 21th century, NRSP-2 report 00-22, Delft, 2001.](https://web.archive.org/web/20221209235436/https://spinlab.vu.nl/wp-content/uploads/2016/09/FINAL_SIMRAP_BCRS.pdf)
 
 [Schotten, C.G.J., Heunks, C., A national planning application of Euroscanner in the Netherlands, in: Stillwell, J.C.H., Scholten, H.J. (eds.), Land use simulation for Europe, Kluwer Academic Publishers, Dordrecht, 2001.](https://doi.org/10.1007/978-94-010-0466-4_17)
 Remarks: Book can be ordered through the publisher. This book also contains a lot of other interesting chapters on the simulations of Europe's land use.
@@ -262,12 +265,12 @@ Buurman, J.J.G., Wagtendonk, A., EuroScanner: Land use simulation in Europe, in:
 
 [Pontius Jr., R.G., Castella, J.-C., De Nijs, T., Duan, Z., Fotsing, E., Goldstein, N., Kok, K., Koomen, E., Lippitt, C.D., McConnell, W., Mohd Sood, A., Pijanowski, B.C., Veldkamp, A.T. and Verburg, P.H. (2018) Lessons and challenges in land change modeling derived from synthesis of cross-case comparisons. Chapter in: Behnisch, M. and Meinel, G. (eds.) Trends in spatial analysis and modelling. Geotechnologies and the Environment Series, vol. 19. Springer Cham, pp.134-164.](https://doi.org/10.1007/978-3-319-52522-8_8)
 
-[van der Beek, M., Lassche, M.R., Molendijk, M.A., Spatial Implications of New Road Infrastructure for the Use of Land and Resources in Suriname: Land use Scanner. Chapter 4, in: van Dijck, P. (eds.), Cuadernos del CEDLA - What is the Future for Amazonia? Socio-Economic and Environmental Transformation and the Role of Road Infrastructure, WWF/CEDLA, 2013.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/What-is-the-Future-for-Amazonia_chapter-4.pdf)
+[van der Beek, M., Lassche, M.R., Molendijk, M.A., Spatial Implications of New Road Infrastructure for the Use of Land and Resources in Suriname: Land use Scanner. Chapter 4, in: van Dijck, P. (eds.), Cuadernos del CEDLA - What is the Future for Amazonia? Socio-Economic and Environmental Transformation and the Role of Road Infrastructure, WWF/CEDLA, 2013.](https://web.archive.org/web/20221205220932/https://spinlab.vu.nl/wp-content/uploads/2016/09/What-is-the-Future-for-Amazonia_chapter-4.pdf)
 
-[Molendijk, M.A., van der Beek, M., Lassche, M.R., Spatial implications on land and resources of new road infrastructure in Suriname: land use scanner, in: van Dijck, P., Wallis, M. (eds.), Handleiding bij seminars en trainingen over planning en beleid voor optimal landgebruik in het kader van grootschalige infrastructurele werken in Suriname, WWF/CEDLA, Amsterdam, the Netherlands, 2013.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Molendijk_vdBeek_Lassche_2013_CEDLAconf.pdf)
+[Molendijk, M.A., van der Beek, M., Lassche, M.R., Spatial implications on land and resources of new road infrastructure in Suriname: land use scanner, in: van Dijck, P., Wallis, M. (eds.), Handleiding bij seminars en trainingen over planning en beleid voor optimal landgebruik in het kader van grootschalige infrastructurele werken in Suriname, WWF/CEDLA, Amsterdam, the Netherlands, 2013.](https://web.archive.org/web/20221205212205/https://spinlab.vu.nl/wp-content/uploads/2016/09/Molendijk_vdBeek_Lassche_2013_CEDLAconf.pdf)
 
-[Lassche, M.R., Molendijk, M.A., Geologie van Suriname, een voorstudie voor Land Use Scanner applicatie, in: van Dijck, P., Wallis, M. (eds.), Handleiding bij seminars en trainingen over planning en beleid voor optimal landgebruik in het kader van grootschalige infrastructurele werken in Suriname, WWF/CEDLA, Amsterdam, the Netherlands, 2013.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Lassche_Molendijk_2013_GeologieSuriname.pdf)
+[Lassche, M.R., Molendijk, M.A., Geologie van Suriname, een voorstudie voor Land Use Scanner applicatie, in: van Dijck, P., Wallis, M. (eds.), Handleiding bij seminars en trainingen over planning en beleid voor optimal landgebruik in het kader van grootschalige infrastructurele werken in Suriname, WWF/CEDLA, Amsterdam, the Netherlands, 2013.](https://web.archive.org/web/20221205204413/https://spinlab.vu.nl/wp-content/uploads/2016/09/Lassche_Molendijk_2013_GeologieSuriname.pdf)
 
 [Koomen, E., Jacobs-Crisioni, C.G.W., Ruimtegebruiksimulatie in de regionale beleidspraktijk, Rooilijn, 44 (4), pp.284-291, 2011.](http://www.rooilijn.nl/)
 
-[Jolly, C.A.G., Ruimtegebruiksmodellen. Een studie naar de impact van wegen in relatie tot verandering in de ruimte in Suriname, Bachelor thesis Earth and Economics, VU University, Amsterdam, 2010.](https://github.com/ObjectVision/LandUseModelling/wp-content/uploads/2016/09/Final_ChristiaanJolly1707736.pdf)
+[Jolly, C.A.G., Ruimtegebruiksmodellen. Een studie naar de impact van wegen in relatie tot verandering in de ruimte in Suriname, Bachelor thesis Earth and Economics, VU University, Amsterdam, 2010.](https://web.archive.org/web/20220702200834/https://spinlab.vu.nl/wp-content/uploads/2016/09/Final_ChristiaanJolly1707736.pdf)

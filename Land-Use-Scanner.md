@@ -1,6 +1,6 @@
-VU University Amsterdam and Object Vision have long-standing experience in integrated land use modelling. Research is done in both a [[national|Literature-about-land-use-modelling#land-use-scanner-documentation]] and an [[international|Literature-about-land-use-modelling#international-applications]] context. Applications include studies into the future of agriculture in the Netherlands, deforestation in Surinam, climate impacts and adaptation measures. Most of this research was carried out for and with an operational land use model that integrates urban and non-urban types of land use, the Land Use Scanner.
+VU University Amsterdam and Object Vision have long-standing experience in integrated land use modelling. Research is done in both a [[national|Literature-about-land-use-modelling#dutch-applications]] and an [[international|Literature-about-land-use-modelling#international-applications]] context. Applications include studies into the future of agriculture in the Netherlands, deforestation in Surinam, climate impacts and adaptation measures. Most of this research was carried out for and with an operational land use model that integrates urban and non-urban types of land use, the Land Use Scanner.
 
-## model outline
+## Model outline
 Land Use Scanner is a GIS-based model for simulating and evaluating future land-use patterns, first described by Hilferink and Rietveld (1999). It treats all land uses together, usually in 10 to 20 classes that run from agriculture and nature to residential and industrial areas.
 
 Each land-use class has two inputs. Suitability maps say per grid cell how attractive the location is for that class, based on local conditions such as the soil and on the surroundings, such as neighbouring land use or facilities within a certain distance. Regional demand says how much land the class needs in a region and usually comes from sector models outside Land Use Scanner. From these inputs the model produces a map of future land use per grid cell.
@@ -17,15 +17,15 @@ Unlike models that focus on urban land use, such as UrbanSim (Waddell, 2002) and
 
 For a fuller account, see [Claassens, J., Koomen, E., & Rijken, B. (2020). Linking socio-economic and physical dynamics in spatial planning. In S. Geertman, & J. Stillwell (Eds.), Handbook of Planning Support Science (pp. 383-396). Edward Elgar Publishing.](https://doi.org/10.4337/9781788971089.00036)
 
-## development
+## Development
 This integrated GIS-based land use model was developed in close cooperation with the Netherlands Environmental Assessment Agency (PBL), Geodan and the Agricultural Economics Research Institute (LEI). It has been under constant development since its conception, and most recently by the Netherlands Environmental Assessment Agency (PBL) and Object Vision for several urbanisation studies (e.g. <a href="https://www.pbl.nl/publicaties/grote-opgaven-in-een-beperkte-ruimte">PBL, 2021</a>).
 
-The [GeoDMS framework](https://github.com/ObjectVision/GeoDMS) underlying Land Use Scanner is developed and maintained by the [Object Vision](www.objectvision.nl) company and also applied in other spatially explicit models. Examples include a land-use modelling framework for the European Commission that covers all member states of the European Union at a 100-metre resolution ([Lavalle et al., 2011](https://doi.org/10.1007/978-3-642-21928-3_5)) and the 2UP model that simulates urban development and population change around the globe ([Koomen et al., 2023](https://doi.org/10.1016/j.compenvurbsys.2022.101935)). A full account of the original Land Use Scanner is provided by [Hilferink and Rietveld (1999)](https://spinlab.vu.nl/wp-content/uploads/2016/09/RS97MB2_BEWERKT.pdf), whereas recent applications are documented in a book by [Koomen and Borsboom-van Beurden (2011)](http://10.1007/978-94-007-1822-7).
+The [GeoDMS framework](https://github.com/ObjectVision/GeoDMS) underlying Land Use Scanner is developed and maintained by the [Object Vision](https://www.objectvision.nl) company and also applied in other spatially explicit models. Examples include a land-use modelling framework for the European Commission that covers all member states of the European Union at a 100-metre resolution ([Lavalle et al., 2011](https://doi.org/10.1007/978-3-642-21928-3_5)) and the 2UP model that simulates urban development and population change around the globe ([Koomen et al., 2023](https://doi.org/10.1016/j.compenvurbsys.2022.101935)). A full account of the original Land Use Scanner is provided by [Hilferink and Rietveld (1999)](https://doi.org/10.1007/s101090050010), whereas recent applications are documented in a book by [Koomen and Borsboom-van Beurden (2011)](https://doi.org/10.1007/978-94-007-1822-7).
 
-This website provides more information on the outline and characteristics of the model. A fully functional demonstration version of the model can be downloaded here.
+A fully functional demonstration version of the model is available as the [[Land Use Scanner demo|Land-Use-Scanner---demo-version]]. The current Dutch version is [RSopen](https://github.com/ObjectVision/RSopen/wiki/Introductie).
 
-## variants
-Over the decades, many versions of the Land Use Scanner have been developed, such as:
+## Variants
+Over the decades, many versions of the Land Use Scanner have been developed. [[Models]] lists the current versions and their status, including those for Germany and Suriname. The [[Archive]] holds earlier versions and designs, such as:
 - [[RSLight2021]]: used for the [Ruimtelijke verkenningen 2023](https://www.pbl.nl/publicaties/ruimtelijke-verkenning-2023-vier-scenarios-voor-de-inrichting-van-nederland-in-2050), and [Grote opgaven in een beperkte ruimte](https://www.pbl.nl/publicaties/grote-opgaven-in-een-beperkte-ruimte)
 - [[Ruimtescanner XL]] (Dutch) differentiates change decisions/events into the layers:
    1. Land structure and infrastructure
@@ -33,7 +33,7 @@ Over the decades, many versions of the Land Use Scanner have been developed, suc
    3. usage of buildings and land (by households, companies, farming, etc.).
 - [[Transformation Potential II]]
 
-## bibliography
+## Bibliography
 
 * Borsboom-van Beurden, J. A. M., & Zondag, B. (2011). Developing a new, market-based land-use model. In E. Koomen & J. Borsboom-van Beurden (Eds.), Land-use modeling in planning practice (pp. 191-209). Dordrecht: Springer. 
 
