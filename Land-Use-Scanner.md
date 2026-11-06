@@ -25,7 +25,7 @@ The [GeoDMS framework](https://github.com/ObjectVision/GeoDMS) underlying Land U
 A fully functional demonstration version of the model is available as the [[Land Use Scanner demo|Land-Use-Scanner---demo-version]]. The current Dutch version is [RSopen](https://github.com/ObjectVision/RSopen/wiki/Introductie).
 
 ## Variants
-Over the decades, many versions of the Land Use Scanner have been developed. [[Models]] lists the current versions and their status, including those for Germany and Suriname. The [[Archive]] holds earlier versions and designs, such as:
+Over the decades, many versions of the Land Use Scanner have been developed. [[Models]] lists the current versions and their status, including those for Germany and Suriname. The [Archive](https://github.com/ObjectVision/LandUseModelling/wiki/Archive) holds earlier versions and designs, such as:
 - [[RSLight2021]]: used for the [Ruimtelijke verkenningen 2023](https://www.pbl.nl/publicaties/ruimtelijke-verkenning-2023-vier-scenarios-voor-de-inrichting-van-nederland-in-2050), and [Grote opgaven in een beperkte ruimte](https://www.pbl.nl/publicaties/grote-opgaven-in-een-beperkte-ruimte)
 - [[Ruimtescanner XL]] (Dutch) differentiates change decisions/events into the layers:
    1. Land structure and infrastructure
