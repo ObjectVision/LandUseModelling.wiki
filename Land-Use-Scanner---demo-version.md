@@ -93,6 +93,10 @@ _Table 4. The main containers in the TreeView._
 
 The container `Evaluation` compares the result with the claims in total and per region, gives difference maps with the current situation and between scenarios, indicators of urbanisation and an estimate of flood risk. These indicators describe a result. They do not test whether its pattern is right; see [[Calibration and validation|Calibration-and-validation]].
 
+## Land Use Scanner Suriname
+
+For variation, there is a second teaching model of the same kind: the [Land Use Scanner Suriname](https://github.com/ObjectVision/LUS_Suriname). It was first built for policy work in Suriname and allocates the land use of 2025 on a grid of 250 m, starting from 2010, for two scenarios, one of which adds a proposed road. It has the same structure as the demo, with `ModelParameters`, continuous and discrete allocation and an `Evaluation` per scenario, and it runs on GeoDMS 17.1 or later. The [README](https://github.com/ObjectVision/LUS_Suriname#readme) describes how to get it running.
+
 ## How this relates to other documentation
 
 This wiki explains the method and the [GeoDMS Academy](https://github.com/ObjectVision/GeoDMS_Academy/wiki/Module-7,-Allocating-land-use) holds the exercises. The [GeoDMS wiki](https://github.com/ObjectVision/GeoDMS/wiki) documents the software. The configuration is licensed under the GNU GPL v3; this license does not cover the maps and other data in `lus_demo/data`.
